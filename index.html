@@ -1,721 +1,90 @@
-<!DOCTYPE html>
-<html lang="ar">
+<!doctype html>
+<html lang="ar-SA" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="احصل على مواقيت الصلاة اليومية في المدن المختلفة في السعودية بدقة عالية مع تحديثات فورية.">
-    <meta name="keywords" content="مواقيت الصلاة, السعودية, أوقات الصلاة في السعودية, صلاة الفجر, صلاة الظهر, صلاة العصر, صلاة المغرب, صلاة العشاء">
-    <title>مواقيت الصلاة في السعودية</title>
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Roboto', sans-serif;
-            background-color: #f4f7f9;
-            color: #333;
-            margin: 0;
-            padding: 0;
-        }
-        header {
-            background-color: #ffffff;
-            padding: 20px 0;
-            border-bottom: 2px solid #ddd;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-            width: 100%;
-            z-index: 1000;
-            margin-top: 1.5rem;
-            margin-bottom: 1.5rem;
-        }
-        header h1 {
-            font-family: 'Cairo', sans-serif;
-            font-size: 2.5rem;
-            color: #343a40;
-            margin: 0;
-        }
-        .hero-section {
-            background: url('images/sa7.jpg') no-repeat center center;
-            background-size: cover;
-            color: #fff;
-            text-align: center;
-            padding: 100px 0;
-            position: relative;
-            overflow: hidden;
-        }
-        .hero-section h2 {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-        }
-        .hero-section::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0, 0, 0, 0.4);
-            z-index: 1;
-        }
-        .hero-section .container {
-            position: relative;
-            z-index: 2;
-        }
-        .search-section {
-            text-align: center;
-            padding: 2rem;
-            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
-            color: #fff;
-        }
-        .search-input {
-            max-width: 500px;
-            margin: 0 auto;
-            padding: 12px 20px;
-            border-radius: 0.75rem;
-            border: none;
-            font-size: 1.1rem;
-            width: 100%;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-        }
-        .city-card {
-            border: none;
-            border-radius: 1rem;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-            margin-bottom: 20px;
-            text-align: center;
-            overflow: hidden;
-            background-color: #fff;
-            transition: transform 0.3s, box-shadow 0.3s;
-            padding: 4px;
-        }
-        .city-card img {
-            border-bottom: 1px solid #ddd;
-            width: 100%;
-            height: auto;
-            transition: transform 0.3s;
-        }
-        .city-card h3 {
-            padding: 20px;
-            font-size: 1.5rem;
-            color: #007bff;
-            margin: 0;
-            background-color: #f8f9fa;
-        }
-        .city-card a {
-            display: block;
-            padding: 15px;
-            background-color: #007bff;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 0 0 1rem 1rem;
-            transition: background-color 0.3s;
-        }
-        .city-card a:hover {
-            background-color: #0056b3;
-        }
-        .city-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
-        }
-        .city-card img:hover {
-            transform: scale(1.05);
-        }
-        footer {
-            background-color: #ffffff;
-            padding: 20px 0;
-            border-top: 2px solid #ddd;
-            box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
-            width: 100%;
-            bottom: 0;
-            left: 0;
-            text-align: center;
-        }
-        footer a {
-            color: #007bff;
-            text-decoration: none;
-            margin: 0 10px;
-        }
-        footer a:hover {
-            text-decoration: underline;
-        }
-        #loadMoreButton {
-            text-align: center;
-            margin: 20px 0;
-        }
-        #loadMoreButton button {
-            background-color: #007bff;
-            color: #fff;
-            border: none;
-            padding: 10px 20px;
-            font-size: 1rem;
-            border-radius: 0.5rem;
-            cursor: pointer;
-            transition: background-color 0.3s;
-        }
-        #loadMoreButton button:hover {
-            background-color: #0056b3;
-        }
-	.row {
-	margin-right: 0px;
-	margin-left: 0px;
-	}
-    </style>
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="manifest" href="/site.webmanifest"><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX6RT8PFP"></script><script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-LKX6RT8PFP'); </script></head>
-<body dir="rtl">
-    <header class="text-center">
-        <h1>مواقيت الصلاة في السعودية</h1>
-    </header>
-    
-    <section class="hero-section">
-        <div class="container">
-            <h2>مواقيت الصلاة في مدن المملكة العربية السعودية</h2>
-            <p>احصل على أحدث المعلومات حول أوقات الصلاة والأذان في مختلف المدن بكل دقة وسهولة.</p>
-        </div>
-    </section>
-    
-    <!-- قسم البحث -->
-    <section class="search-section">
-        <div class="container">
-            <input type="text" id="citySearch" class="search-input" placeholder="ابحث عن مدينة..." oninput="searchCity()">
-        </div>
-    </section>
-
-    <section class="container my-5" id="cityCardsSection">
-        <div class="row" id="cityCardsContainer">
-            <!-- بطاقات المدينة سيتم تحميلها هنا -->
-<div class="col-md-4 mb-4 city-card"  data-city-name="الرياض">
-                    <div class="card">
-                        <img src="images/cities/riyadh.jpg" alt="الرياض">
-                        <h3>الرياض</h3>
-                        <a href="prayer-times-riyadh.html">مواقيت الصلاة في الرياض</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="جدة">
-                    <div class="card">
-                        <img src="images/cities/jeddah.jpg" alt="جدة">
-                        <h3>جدة</h3>
-                        <a href="prayer-times-jeddah.html">مواقيت الصلاة في جدة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الدمام">
-                    <div class="card">
-                        <img src="images/cities/dammam.jpg" alt="الدمام">
-                        <h3>الدمام</h3>
-                        <a href="prayer-times-dammam.html">مواقيت الصلاة في الدمام</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="مكة المكرمة">
-                    <div class="card">
-                        <img src="images/cities/mecca.jpg" alt="مكة المكرمة">
-                        <h3>مكة المكرمة</h3>
-                        <a href="prayer-times-mecca.html">مواقيت الصلاة في مكة المكرمة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="المدينة المنورة">
-                    <div class="card">
-                        <img src="images/cities/medina.jpg" alt="المدينة المنورة">
-                        <h3>المدينة المنورة</h3>
-                        <a href="prayer-times-al-madina.html">مواقيت الصلاة في المدينة المنورة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="تبوك">
-                    <div class="card">
-                        <img src="images/cities/tabuk.jpg" alt="تبوك">
-                        <h3>تبوك</h3>
-                        <a href="prayer-times-tabuk.html">مواقيت الصلاة في تبوك</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الطائف">
-                    <div class="card">
-                        <img src="images/cities/taif.jpg" alt="الطائف">
-                        <h3>الطائف</h3>
-                        <a href="prayer-times-taif.html">مواقيت الصلاة في الطائف</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="بريدة">
-                    <div class="card">
-                        <img src="images/cities/buraidah.jpg" alt="بريدة">
-                        <h3>بريدة</h3>
-                        <a href="prayer-times-buraydah.html">مواقيت الصلاة في بريدة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="ينبع">
-                    <div class="card">
-                        <img src="images/cities/yanbu.jpg" alt="ينبع">
-                        <h3>ينبع</h3>
-                        <a href="prayer-times-yanbu.html">مواقيت الصلاة في ينبع</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الخبر">
-                    <div class="card">
-                        <img src="images/cities/khobar.jpg" alt="الخبر">
-                        <h3>الخبر</h3>
-                        <a href="prayer-times-khobar.html">مواقيت الصلاة في الخبر</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="حائل">
-                    <div class="card">
-                        <img src="images/cities/hail.jpg" alt="حائل">
-                        <h3>حائل</h3>
-                        <a href="prayer-times-hail.html">مواقيت الصلاة في حائل</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أبها">
-                    <div class="card">
-                        <img src="images/cities/abha.jpg" alt="أبها">
-                        <h3>أبها</h3>
-                        <a href="prayer-times-abha.html">مواقيت الصلاة في أبها</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الخرج">
-                    <div class="card">
-                        <img src="images/cities/al-kharj.jpg" alt="الخرج">
-                        <h3>الخرج</h3>
-                        <a href="prayer-times-kharj.html">مواقيت الصلاة في الخرج</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="جازان">
-                    <div class="card">
-                        <img src="images/cities/jazan.jpg" alt="جازان">
-                        <h3>جازان</h3>
-                        <a href="prayer-times-jazan.html">مواقيت الصلاة في جازان</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="حفر الباطن">
-                    <div class="card">
-                        <img src="images/cities/hafr_al_batin.jpg" alt="حفر الباطن">
-                        <h3>حفر الباطن</h3>
-                        <a href="prayer-times-hafar-al-batin.html">مواقيت الصلاة في حفر الباطن</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="عنيزة">
-                    <div class="card">
-                        <img src="images/cities/oonayzah.jpg" alt="عنيزة">
-                        <h3>عنيزة</h3>
-                        <a href="prayer-times-unaizah.html">مواقيت الصلاة في عنيزة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الجبيل">
-                    <div class="card">
-                        <img src="images/cities/jubail.jpg" alt="الجبيل">
-                        <h3>الجبيل</h3>
-                        <a href="prayer-times-jubail.html">مواقيت الصلاة في الجبيل</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="خميس مشيط">
-                    <div class="card">
-                        <img src="images/cities/khamis.jpg" alt="خميس مشيط">
-                        <h3>خميس مشيط</h3>
-                        <a href="prayer-times-khamis-mushayt.html">مواقيت الصلاة في خميس مشيط</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="عرعر">
-                    <div class="card">
-                        <img src="images/cities/afeef.jpg" alt="عرعر">
-                        <h3>عرعر</h3>
-                        <a href="prayer-times-afeef.html">مواقيت الصلاة في عرعر</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="نجران">
-                    <div class="card">
-                        <img src="images/cities/najran.jpg" alt="نجران">
-                        <h3>نجران</h3>
-                        <a href="prayer-times-najran.html">مواقيت الصلاة في نجران</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="القريات">
-                    <div class="card">
-                        <img src="images/cities/al-qurayyat.jpg" alt="القريات">
-                        <h3>القريات</h3>
-                        <a href="prayer-times-al-qurayyat.html">مواقيت الصلاة في القريات</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الزلفي">
-                    <div class="card">
-                        <img src="images/cities/alzulf.jpg" alt="الزلفي">
-                        <h3>الزلفي</h3>
-                        <a href="prayer-times-uzlu.html">مواقيت الصلاة في الزلفي</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="القطيف">
-                    <div class="card">
-                        <img src="images/cities/qatif.jpg" alt="القطيف">
-                        <h3>القطيف</h3>
-                        <a href="prayer-times-qatif.html">مواقيت الصلاة في القطيف</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="العلا">
-                    <div class="card">
-                        <img src="images/cities/al-ula.jpg" alt="العلا">
-                        <h3>العلا</h3>
-                        <a href="prayer-times-al-ula.html">مواقيت الصلاة في العلا</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الدوادمي">
-                    <div class="card">
-                        <img src="images/cities/al-dawadmi.jpg" alt="الدوادمي">
-                        <h3>الدوادمي</h3>
-                        <a href="prayer-times-al-dawadimi.html">مواقيت الصلاة في الدوادمي</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أملج">
-                    <div class="card">
-                        <img src="images/cities/debab.jpg" alt="أملج">
-                        <h3>أملج</h3>
-                        <a href="prayer-times-umluj.html">مواقيت الصلاة في أملج</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="محايل">
-                    <div class="card">
-                        <img src="images/cities/muhayil.jpg" alt="محايل">
-                        <h3>محايل</h3>
-                        <a href="prayer-times-muhayil.html">مواقيت الصلاة في محايل</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="شرورة">
-                    <div class="card">
-                        <img src="images/cities/sharurah.jpg" alt="شرورة">
-                        <h3>شرورة</h3>
-                        <a href="prayer-times-sharurah.html">مواقيت الصلاة في شرورة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="ضباء">
-                    <div class="card">
-                        <img src="images/cities/debab.jpg" alt="ضباء">
-                        <h3>ضباء</h3>
-                        <a href="prayer-times-duba.html">مواقيت الصلاة في ضباء</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="طبرجل">
-                    <div class="card">
-                        <img src="images/cities/tabarjal.jpg" alt="طبرجل">
-                        <h3>طبرجل</h3>
-                        <a href="prayer-times-tabarjal.html">مواقيت الصلاة في طبرجل</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="عفيف">
-                    <div class="card">
-                        <img src="images/cities/afeef.jpg" alt="عفيف">
-                        <h3>عفيف</h3>
-                        <a href="prayer-times-afeef.html">مواقيت الصلاة في عفيف</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="رفحاء">
-                    <div class="card">
-                        <img src="images/cities/rafha.jpg" alt="رفحاء">
-                        <h3>رفحاء</h3>
-                        <a href="prayer-times-rafaah.html">مواقيت الصلاة في رفحاء</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="دومة الجندل">
-                    <div class="card">
-                        <img src="images/cities/duma.jpg" alt="دومة الجندل">
-                        <h3>دومة الجندل</h3>
-                        <a href="prayer-times-dumat-al-jandal.html">مواقيت الصلاة في دومة الجندل</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الظهران">
-                    <div class="card">
-                        <img src="images/cities/dhahran.jpg" alt="الظهران">
-                        <h3>الظهران</h3>
-                        <a href="prayer-times-dhahran.html">مواقيت الصلاة في الظهران</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="بيشة">
-                    <div class="card">
-                        <img src="images/cities/bisha.jpg" alt="بيشة">
-                        <h3>بيشة</h3>
-                        <a href="prayer-times-bisha.html">مواقيت الصلاة في بيشة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أبيار علي">
-                    <div class="card">
-                        <img src="images/cities/abyar_ali.jpg" alt="أبيار علي">
-                        <h3>أبيار علي</h3>
-                        <a href="prayer-times-abyar-ali.html">مواقيت الصلاة في أبيار علي</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الأفلاج">
-                    <div class="card">
-                        <img src="images/cities/alaflaj.jpg" alt="الأفلاج">
-                        <h3>الأفلاج</h3>
-                        <a href="prayer-times-alaflaj.html">مواقيت الصلاة في الأفلاج</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الإحساء">
-                    <div class="card">
-                        <img src="images/cities/alhasa.jpg" alt="الإحساء">
-                        <h3>الإحساء</h3>
-                        <a href="prayer-times-alhasa.html">مواقيت الصلاة في الإحساء</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="القيصومة">
-                    <div class="card">
-                        <img src="images/cities/alqaysumah.jpg" alt="القيصومة">
-                        <h3>القيصومة</h3>
-                        <a href="prayer-times-alqaysumah.html">مواقيت الصلاة في القيصومة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الليث">
-                    <div class="card">
-                        <img src="images/cities/layth.jpg" alt="الليث">
-                        <h3>الليث</h3>
-                        <a href="prayer-times-layth.html">مواقيت الصلاة في الليث</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الهفوف">
-                    <div class="card">
-                        <img src="images/cities/al-hofuf.jpg" alt="الهفوف">
-                        <h3>الهفوف</h3>
-                        <a href="prayer-times-al-hofuf.html">مواقيت الصلاة في الهفوف</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="المبرز">
-                    <div class="card">
-                        <img src="images/cities/al-mubarraz.jpg" alt="المبرز">
-                        <h3>المبرز</h3>
-                        <a href="prayer-times-al-mubarraz.html">مواقيت الصلاة في المبرز</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="سكاكا">
-                    <div class="card">
-                        <img src="images/cities/sakaka.jpg" alt="سكاكا">
-                        <h3>سكاكا</h3>
-                        <a href="prayer-times-sakaka.html">مواقيت الصلاة في سكاكا</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الباحة">
-                    <div class="card">
-                        <img src="images/cities/al-bahah.jpg" alt="الباحة">
-                        <h3>الباحة</h3>
-                        <a href="prayer-times-al-bahah.html">مواقيت الصلاة في الباحة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="سيهات">
-                    <div class="card">
-                        <img src="images/cities/sihaat.jpg" alt="سيهات">
-                        <h3>سيهات</h3>
-                        <a href="prayer-times-sihaat.html">مواقيت الصلاة في سيهات</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="المذنب">
-                    <div class="card">
-                        <img src="images/cities/al-madhnab.jpg" alt="المذنب">
-                        <h3>المذنب</h3>
-                        <a href="prayer-times-al-madhnab.html">مواقيت الصلاة في المذنب</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الخفجي">
-                    <div class="card">
-                        <img src="images/cities/khafji.jpg" alt="الخفجي">
-                        <h3>الخفجي</h3>
-                        <a href="prayer-times-khafji.html">مواقيت الصلاة في الخفجي</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أبو حدرية">
-                    <div class="card">
-                        <img src="images/cities/abu_hadriyah.jpg" alt="أبو حدرية">
-                        <h3>أبو حدرية</h3>
-                        <a href="prayer-times-abu-hadriyah.html">مواقيت الصلاة في أبو حدرية</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أبو عريش">
-                    <div class="card">
-                        <img src="images/cities/abu_arish.jpg" alt="أبو عريش">
-                        <h3>أبو عريش</h3>
-                        <a href="prayer-times-abu-arish.html">مواقيت الصلاة في أبو عريش</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أعيوج">
-                    <div class="card">
-                        <img src="images/cities/ayyuj.jpg" alt="أعيوج">
-                        <h3>أعيوج</h3>
-                        <a href="prayer-times-ayyuj.html">مواقيت الصلاة في أعيوج</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أم رجوم">
-                    <div class="card">
-                        <img src="images/cities/um-rujum.jpg" alt="أم رجوم">
-                        <h3>أم رجوم</h3>
-                        <a href="prayer-times-um-rujum.html">مواقيت الصلاة في أم رجوم</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أم رضمة">
-                    <div class="card">
-                        <img src="images/cities/um-ramah.jpg" alt="أم رضمة">
-                        <h3>أم رضمة</h3>
-                        <a href="prayer-times-um-ramah.html">مواقيت الصلاة في أم رضمة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أم زرب">
-                    <div class="card">
-                        <img src="images/cities/um-zarb.jpg" alt="أم زرب">
-                        <h3>أم زرب</h3>
-                        <a href="prayer-times-um-zarb.html">مواقيت الصلاة في أم زرب</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أم عشر">
-                    <div class="card">
-                        <img src="images/cities/um-ashr.jpg" alt="أم عشر">
-                        <h3>أم عشر</h3>
-                        <a href="prayer-times-um-ashr.html">مواقيت الصلاة في أم عشر</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="أم غور">
-                    <div class="card">
-                        <img src="images/cities/um-ghour.jpg" alt="أم غور">
-                        <h3>أم غور</h3>
-                        <a href="prayer-times-um-ghour.html">مواقيت الصلاة في أم غور</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="إبضة">
-                    <div class="card">
-                        <img src="images/cities/ibdah.jpg" alt="إبضة">
-                        <h3>إبضة</h3>
-                        <a href="prayer-times-ibdah.html">مواقيت الصلاة في إبضة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="إثرة">
-                    <div class="card">
-                        <img src="images/cities/ithrah.jpg" alt="إثرة">
-                        <h3>إثرة</h3>
-                        <a href="prayer-times-ithrah.html">مواقيت الصلاة في إثرة</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="اباء الصبان">
-                    <div class="card">
-                        <img src="images/cities/aba_al_subban.jpg" alt="اباء الصبان">
-                        <h3>اباء الصبان</h3>
-                        <a href="prayer-times-aba-al-subban.html">مواقيت الصلاة في اباء الصبان</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="ابن شرار">
-                    <div class="card">
-                        <img src="images/cities/ibn_sharar.jpg" alt="ابن شرار">
-                        <h3>ابن شرار</h3>
-                        <a href="prayer-times-ibn-sharar.html">مواقيت الصلاة في ابن شرار</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="ابن شريم">
-                    <div class="card">
-                        <img src="images/cities/ibn_sharim.jpg" alt="ابن شريم">
-                        <h3>ابن شريم</h3>
-                        <a href="prayer-times-ibn-sharim.html">مواقيت الصلاة في ابن شريم</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="ابن عائش">
-                    <div class="card">
-                        <img src="images/cities/ibn_ayesh.jpg" alt="ابن عائش">
-                        <h3>ابن عائش</h3>
-                        <a href="prayer-times-ibn-ayesh.html">مواقيت الصلاة في ابن عائش</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="ابوضباع">
-                    <div class="card">
-                        <img src="images/cities/abu_dabaa.jpg" alt="ابوضباع">
-                        <h3>ابوضباع</h3>
-                        <a href="prayer-times-abu-dabaa.html">مواقيت الصلاة في ابوضباع</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="ابيار الماشي">
-                    <div class="card">
-                        <img src="images/cities/abyar_al_mashi.jpg" alt="ابيار الماشي">
-                        <h3>ابيار الماشي</h3>
-                        <a href="prayer-times-abyar-al-mashi.html">مواقيت الصلاة في ابيار الماشي</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الأجفر">
-                    <div class="card">
-                        <img src="images/cities/al_ajfar.jpg" alt="الأجفر">
-                        <h3>الأجفر</h3>
-                        <a href="prayer-times-al-ajfar.html">مواقيت الصلاة في الأجفر</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الأحمر">
-                    <div class="card">
-                        <img src="images/cities/al-ahmar.jpg" alt="الأحمر">
-                        <h3>الأحمر</h3>
-                        <a href="prayer-times-al-ahmar.html">مواقيت الصلاة في الأحمر</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الأرطاوي">
-                    <div class="card">
-                        <img src="images/cities/al_artawi.jpg" alt="الأرطاوي">
-                        <h3>الأرطاوي</h3>
-                        <a href="prayer-times-al-artawi.html">مواقيت الصلاة في الأرطاوي</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الأرطاوية">
-                    <div class="card">
-                        <img src="images/cities/al_artawiyah.jpg" alt="الأرطاوية">
-                        <h3>الأرطاوية</h3>
-                        <a href="prayer-times-al-artawiyah.html">مواقيت الصلاة في الأرطاوية</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الأسامر">
-                    <div class="card">
-                        <img src="images/cities/al_asamir.jpg" alt="الأسامر">
-                        <h3>الأسامر</h3>
-                        <a href="prayer-times-al-asamir.html">مواقيت الصلاة في الأسامر</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الأملح">
-                    <div class="card">
-                        <img src="images/cities/al_amlah.jpg" alt="الأملح">
-                        <h3>الأملح</h3>
-                        <a href="prayer-times-al-amlah.html">مواقيت الصلاة في الأملح</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الاثنين">
-                    <div class="card">
-                        <img src="images/cities/al_ithnain.jpg" alt="الاثنين">
-                        <h3>الاثنين</h3>
-                        <a href="prayer-times-al-ithnain.html">مواقيت الصلاة في الاثنين</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الاكحل">
-                    <div class="card">
-                        <img src="images/cities/al_akhal.jpg" alt="الاكحل">
-                        <h3>الاكحل</h3>
-                        <a href="prayer-times-al-akhal.html">مواقيت الصلاة في الاكحل</a>
-                    </div>
-                </div>
-<div class="col-md-4 mb-4 city-card"  data-city-name="الرس القصيم">
-                    <div class="card">
-                        <img src="images/cities/al_rass_al_qassim.jpg" alt="الرس القصيم">
-                        <h3>الرس القصيم</h3>
-                        <a href="prayer-times-al-rass-al-qassim.html">مواقيت الصلاة في الرس القصيم</a>
-                    </div>
-                </div>
-
-        </div>
-		<!--
-        <div id="loadMoreButton" class="text-center">
-            <button onclick="loadMoreCities()">تحميل المزيد</button>
-        </div>
-		-->
-    </section>
-
-	<footer class="text-center my-4">
-        <p>&copy; 2024 موقع مواقيت الصلاة. جميع الحقوق محفوظة.</p>
-        <a href="./">الرئيسية</a> | 
-        <a href="./blog.html">المدونة</a> | 
-        <a href="./privacy-policy.html">الخصوصية</a> | 
-        <a href="./terms-of-use.html">الاستخدام</a>
-    </footer>
-    
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-<script>
-function searchCity() {
-    const input = document.getElementById('citySearch').value.toLowerCase();
-    const cards = document.querySelectorAll('.city-card');
-
-    cards.forEach(card => {
-        const cityName = card.getAttribute('data-city-name').toLowerCase();
-        card.style.display = cityName.includes(input) ? '' : 'none';
-    });
-}
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مواقيت الصلاة اليوم في السعودية - اذان جميع المدن</title>
+<meta name="description" content="مواقيت الصلاة اليوم في السعودية: اذان الفجر والظهر والعصر والمغرب والعشاء لأكثر من 70 مدينة حسب تقويم أم القرى، مع جدول الشهر لكل مدينة.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://prayertimessaudi.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مواقيت الصلاة">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:title" content="مواقيت الصلاة اليوم في السعودية - اذان جميع المدن">
+<meta property="og:description" content="مواقيت الصلاة اليوم في السعودية: اذان الفجر والظهر والعصر والمغرب والعشاء لأكثر من 70 مدينة حسب تقويم أم القرى، مع جدول الشهر لكل مدينة.">
+<meta property="og:url" content="https://prayertimessaudi.com/">
+<meta property="og:image" content="https://prayertimessaudi.com/assets/og-default.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prayertimessaudi.com/assets/og-default.png">
+<meta name="twitter:title" content="مواقيت الصلاة اليوم في السعودية - اذان جميع المدن">
+<meta name="twitter:description" content="مواقيت الصلاة اليوم في السعودية: اذان الفجر والظهر والعصر والمغرب والعشاء لأكثر من 70 مدينة حسب تقويم أم القرى، مع جدول الشهر لكل مدينة.">
+<link rel="preload" href="/assets/noto-ar-regular.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png"><link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX6RT8PFP"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LKX6RT8PFP');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://prayertimessaudi.com/#website","url":"https://prayertimessaudi.com/","name":"مواقيت الصلاة","inLanguage":"ar-SA","publisher":{"@id":"https://prayertimessaudi.com/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://prayertimessaudi.com/#org","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/","logo":"https://prayertimessaudi.com/android-chrome-512x512.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://prayertimessaudi.com/#webpage","url":"https://prayertimessaudi.com/","name":"مواقيت الصلاة اليوم في السعودية - اذان جميع المدن","description":"مواقيت الصلاة اليوم في السعودية: اذان الفجر والظهر والعصر والمغرب والعشاء لأكثر من 70 مدينة حسب تقويم أم القرى.","inLanguage":"ar-SA","dateModified":"2026-12-01","isPartOf":{"@id":"https://prayertimessaudi.com/#website"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ما مصدر أوقات الصلاة في هذا الموقع؟","acceptedAnswer":{"@type":"Answer","text":"تُحسب جميع الأوقات بتقويم أم القرى المعتمد رسميًا في المملكة العربية السعودية، وتُحدَّث الصفحات يوميًا."}},{"@type":"Question","name":"هل تختلف مواقيت الصلاة من مدينة لأخرى؟","acceptedAnswer":{"@type":"Answer","text":"نعم، تختلف دقائق الأذان من مدينة إلى أخرى بحسب الموقع الجغرافي من خطوط الطول والعرض، لذلك لكل مدينة صفحة خاصة بأوقاتها."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="site-header"><a class="brand" href="/"><img src="/assets/brand-lockup.svg" alt="مواقيت الصلاة - مواقيت الصلاة في السعودية" height="34" width="180"></a><nav aria-label="القائمة الرئيسية"><a href="/">الرئيسية</a><a href="/prayer-times-saudi-arabia.html">مواقيت اليوم في السعودية</a><a href="/blog.html">المدونة</a></nav></header>
+<main id="main">
+<!--TIMES-DATA {"type": "home", "cities": [["riyadh", "الرياض"], ["jeddah", "جدة"], ["mecca", "مكة المكرمة"], ["al-madina", "المدينة المنورة"], ["dammam", "الدمام"], ["taif", "الطائف"], ["buraydah", "بريدة"], ["tabuk", "تبوك"], ["khobar", "الخبر"], ["abha", "أبها"], ["hail", "حائل"], ["jazan", "جازان"]]}-->
+<h1>مواقيت الصلاة اليوم في السعودية</h1>
+<p class="lead">مواقيت الصلاة في مدن المملكة العربية السعودية: احصل على أحدث المعلومات حول أوقات الصلاة والأذان في مختلف المدن بكل دقة وسهولة.</p>
+<p class="date-line">الثلاثاء <time datetime="2026-12-01">1 ديسمبر 2026</time> الموافق 21 جُمادى الآخرة 1448 هـ</p>
+<div class="hero-grid"><section id="today" class="hero-card"><h2>اذان الرياض اليوم</h2><p id="next-prayer" class="next" aria-live="polite"></p><div class="table-wrap"><table><caption>مواقيت الصلاة في الرياض بتاريخ 1 ديسمبر 2026 (تقويم أم القرى)</caption><thead><tr><th scope="col">الصلاة</th><th scope="col">الوقت</th></tr></thead><tbody>
+<tr data-prayer="Fajr" data-name="الفجر" data-t="2026-12-01T04:58:00+03:00"><th scope="row">اذان الفجر</th><td><time datetime="04:58">4:58 ص</time></td></tr>
+<tr><th scope="row">الشروق</th><td><time datetime="06:20">6:20 ص</time></td></tr>
+<tr data-prayer="Dhuhr" data-name="الظهر" data-t="2026-12-01T11:42:00+03:00"><th scope="row">اذان الظهر</th><td><time datetime="11:42">11:42 ص</time></td></tr>
+<tr data-prayer="Asr" data-name="العصر" data-t="2026-12-01T14:44:00+03:00"><th scope="row">اذان العصر</th><td><time datetime="14:44">2:44 م</time></td></tr>
+<tr data-prayer="Maghrib" data-name="المغرب" data-t="2026-12-01T17:04:00+03:00"><th scope="row">اذان المغرب</th><td><time datetime="17:04">5:04 م</time></td></tr>
+<tr data-prayer="Isha" data-name="العشاء" data-t="2026-12-01T18:34:00+03:00"><th scope="row">اذان العشاء</th><td><time datetime="18:34">6:34 م</time></td></tr>
+</tbody></table></div></section>
+<figure class="city-photo hero-photo"><img src="/assets/img/city-al-madina.webp" width="500" height="330" alt="المسجد النبوي ومآذنه في المدينة المنورة" fetchpriority="high"></figure></div>
+<!--TOP:START--><section><h2>اذان اليوم في أهم المدن</h2><div class="table-wrap"><table><caption>مواقيت الصلاة اليوم 1 ديسمبر 2026 في أهم مدن السعودية</caption><thead><tr><th scope="col">المدينة</th><th scope="col">الفجر</th><th scope="col">الشروق</th><th scope="col">الظهر</th><th scope="col">العصر</th><th scope="col">المغرب</th><th scope="col">العشاء</th></tr></thead><tbody>
+<tr><th scope="row"><a href="/prayer-times-riyadh.html">الرياض</a></th><td>4:58 ص</td><td>6:20 ص</td><td>11:42 ص</td><td>2:44 م</td><td>5:04 م</td><td>6:34 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-jeddah.html">جدة</a></th><td>5:24 ص</td><td>6:44 ص</td><td>12:12 م</td><td>3:19 م</td><td>5:40 م</td><td>7:10 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-mecca.html">مكة المكرمة</a></th><td>5:21 ص</td><td>6:42 ص</td><td>12:10 م</td><td>3:16 م</td><td>5:37 م</td><td>7:07 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-al-madina.html">المدينة المنورة</a></th><td>5:26 ص</td><td>6:48 ص</td><td>12:11 م</td><td>3:13 م</td><td>5:33 م</td><td>7:03 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-dammam.html">الدمام</a></th><td>4:46 ص</td><td>6:10 ص</td><td>11:29 ص</td><td>2:27 م</td><td>4:47 م</td><td>6:17 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-taif.html">الطائف</a></th><td>5:18 ص</td><td>6:39 ص</td><td>12:07 م</td><td>3:14 م</td><td>5:35 م</td><td>7:05 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-buraydah.html">بريدة</a></th><td>5:11 ص</td><td>6:35 ص</td><td>11:53 ص</td><td>2:52 م</td><td>5:11 م</td><td>6:41 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-tabuk.html">تبوك</a></th><td>5:43 ص</td><td>7:08 ص</td><td>12:23 م</td><td>3:18 م</td><td>5:37 م</td><td>7:07 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-khobar.html">الخبر</a></th><td>4:46 ص</td><td>6:09 ص</td><td>11:28 ص</td><td>2:27 م</td><td>4:47 م</td><td>6:17 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-abha.html">أبها</a></th><td>5:06 ص</td><td>6:25 ص</td><td>11:59 ص</td><td>3:10 م</td><td>5:33 م</td><td>7:03 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-hail.html">حائل</a></th><td>5:21 ص</td><td>6:46 ص</td><td>12:02 م</td><td>2:59 م</td><td>5:18 م</td><td>6:48 م</td></tr>
+<tr><th scope="row"><a href="/prayer-times-jazan.html">جازان</a></th><td>5:04 ص</td><td>6:23 ص</td><td>11:59 ص</td><td>3:12 م</td><td>5:35 م</td><td>7:05 م</td></tr>
+</tbody></table></div></section><!--TOP:END-->
+<section><h2>اذان المغرب اليوم في السعودية</h2><p>يدخل وقت المغرب عند غروب الشمس. اليوم 1 ديسمبر 2026 يؤذَّن للمغرب في الرياض الساعة 5:04 م، وفي جدة الساعة 5:40 م، وفي مكة المكرمة الساعة 5:37 م، وفي الدمام الساعة 4:47 م، حسب تقويم أم القرى.</p></section>
+<section><h2>اختر مدينتك</h2><ul class="tiles"><li><a class="tile" href="/prayer-times-aba-al-subban.html"><img src="/assets/img/city-aba-al-subban.webp" width="480" height="640" alt="لوحة زخرفية هندسية إسلامية باسم مدينة اباء الصبان" loading="lazy"><span>مواقيت الصلاة في اباء الصبان</span></a></li>
+<li><a class="tile" href="/prayer-times-abha.html"><img src="/assets/img/city-abha.webp" width="500" height="333" alt="منظر من مدينة أبها في السعودية" loading="lazy"><span>مواقيت الصلاة في أبها</span></a></li>
+<li><a class="tile" href="/prayer-times-abu-arish.html"><img src="/assets/img/city-abu-arish.webp" width="500" height="333" alt="منظر من مدينة أبو عريش في السعودية" loading="lazy"><span>مواقيت الصلاة في أبو عريش</span></a></li>
+<li><a class="tile" href="/prayer-times-abu-dabaa.html"><img src="/assets/img/city-abu-dabaa.webp" width="500" height="333" alt="منظر من مدينة ابوضباع في السعودية" loading="lazy"><span>مواقيت الصلاة في ابوضباع</span></a></li>
+<li><a class="tile" href="/prayer-times-abu-hadriyah.html"><img src="/assets/img/city-abu-hadriyah.webp" width="480" height="640" alt="لوحة زخرفية هندسية إسلامية باسم مدينة أبو حدرية" loading="lazy"><span>مواقيت الصلاة في أبو حدرية</span></a></li>
+<li><a class="tile" href="/prayer-times-abyar-al-mashi.html"><img src="/assets/img/city-abyar-al-mashi.webp" width="480" height="640" alt="لوحة زخرفية هندسية إسلامية باسم مدينة ابيار الماشي" loading="lazy"><span>مواقيت الصلاة في ابيار الماشي</span></a></li>
+<li><a class="tile" href="/prayer-times-abyar-ali.html"><img src="/assets/img/city-abyar-ali.webp" width="480" height="640" alt="لوحة زخرفية هندسية إسلامية باسم مدينة أبيار علي" loading="lazy"><span>مواقيت الصلاة في أبيار علي</span></a></li>
+<li><a class="tile" href="/prayer-times-afeef.html"><img src="/assets/img/city-afeef.webp" width="500" height="333" alt="منظر من مدينة عفيف في السعودية" loading="lazy"><span>مواقيت الصلاة في عفيف</span></a></li>
+<li><a class="tile" href="/prayer-times-al-ahmar.html"><img src="/assets/img/city-al-ahmar.webp" width="480" height="640" alt="لوحة زخرفية هندسية إسلامية باسم مدينة الأحمر" loading="lazy"><span>مواقيت الصلاة في الأحمر</span></a></li>
+<li><a class="tile" href="/prayer-times-al-ajfar.html"><img src="/assets/img/city-al-ajfar.webp" width="500" height="333" alt="منظر من مدينة الأجفر في السعودية" loading="lazy"><span>مواقيت الصلاة في الأجفر</span></a></li>
+<li><a class="tile" href="/prayer-times-al-akhal.html"><img src="/assets/img/city-al-akhal.webp" width="480" height="640" alt="لوحة زخرفية هندسية إسلامية باسم مدينة الاكحل" loading="lazy"><span>مواقيت الصلاة في الاكحل</span></a></li>
+<li><a class="tile" href="/prayer-times-al-amlah.html"><img src="/assets/img/city-al-amlah.webp" width="480" height="640" alt="لوحة زخرفية هندسية إسلامية باسم مدينة الأملح" loading="lazy"><span>مواقيت الصلاة في الأملح</span></a></li>
+</ul><p class="more"><a class="btn" href="/prayer-times-saudi-arabia.html">كل المدن (87 مدينة) ←</a></p><h3>مدن أخرى</h3><ul class="links"><li><a href="/prayer-times-artawi-al-raqas.html">مواقيت الصلاة في ارطاوي الرقاص</a></li></ul></section>
+<section><h2>تصفح حسب المنطقة</h2><ul class="links"><li><a href="/region-riyadh.html">منطقة الرياض</a></li><li><a href="/region-makkah.html">منطقة مكة المكرمة</a></li><li><a href="/region-eastern.html">المنطقة الشرقية</a></li><li><a href="/region-madinah.html">منطقة المدينة المنورة</a></li><li><a href="/region-qassim.html">منطقة القصيم</a></li><li><a href="/region-asir.html">منطقة عسير</a></li><li><a href="/region-jazan.html">منطقة جازان</a></li><li><a href="/region-tabuk.html">منطقة تبوك</a></li><li><a href="/region-jouf.html">منطقة الجوف</a></li><li><a href="/region-najran.html">منطقة نجران</a></li><li><a href="/region-hail.html">منطقة حائل</a></li><li><a href="/region-bahah.html">منطقة الباحة</a></li><li><a href="/region-northern.html">منطقة الحدود الشمالية</a></li></ul></section>
+<section id="faq"><h2>أسئلة شائعة</h2><details><summary>ما مصدر أوقات الصلاة في هذا الموقع؟</summary><p>تُحسب جميع الأوقات بتقويم أم القرى المعتمد رسميًا في المملكة العربية السعودية، وتُحدَّث الصفحات يوميًا.</p></details><details><summary>هل تختلف مواقيت الصلاة من مدينة لأخرى؟</summary><p>نعم، تختلف دقائق الأذان من مدينة إلى أخرى بحسب الموقع الجغرافي من خطوط الطول والعرض، لذلك لكل مدينة صفحة خاصة بأوقاتها.</p></details></section>
+<script>(function(){var rows=document.querySelectorAll('[data-prayer]');if(!rows.length)return;
+function p(r){return new Date(r.getAttribute('data-t')).getTime();}
+function tick(){var now=Date.now(),nx=null;for(var i=0;i<rows.length;i++){if(p(rows[i])>now){nx=rows[i];break;}}
+var el=document.getElementById('next-prayer');if(!el)return;if(!nx){el.textContent='انتهت صلوات اليوم، أوقات الغد تظهر بعد منتصف الليل';return;}
+rows.forEach(function(r){r.classList.remove('is-next');});nx.classList.add('is-next');
+var s=Math.max(0,Math.floor((p(nx)-now)/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60);
+function pl(n,f){if(n===1)return f[0];if(n===2)return f[1];if(n>=3&&n<=10)return n+' '+f[2];return n+' '+f[0];}
+function du(n){if(n===1)return 'دقيقة';if(n===2)return 'دقيقتين';if(n>=3&&n<=10)return n+' دقائق';return n+' دقيقة';}
+var txt='الصلاة القادمة: '+nx.getAttribute('data-name')+' بعد ';
+if(h===0){el.textContent=txt+du(m);return;}
+el.textContent=txt+pl(h,['ساعة','ساعتين','ساعات'])+(m?' و'+du(m):'');}
+tick();setInterval(tick,30000);})();</script>
+</main>
+<footer class="site-footer"><nav aria-label="روابط التذييل"><a href="/">الرئيسية</a><a href="/prayer-times-saudi-arabia.html">مواقيت اليوم في السعودية</a><a href="/blog.html">المدونة</a><a href="/privacy-policy.html">سياسة الخصوصية</a><a href="/terms-of-use.html">شروط الاستخدام</a></nav><p>&copy; 2026 مواقيت الصلاة. جميع الحقوق محفوظة.</p></footer>
 </body>
 </html>

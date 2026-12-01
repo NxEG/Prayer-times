@@ -1,51 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://prayertimessaudi.com/blog/article-7.html</loc>
-    <changefreq>weekly</changefreq>
-    <lastmod>2024-10-25</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://prayertimessaudi.com/blog/article-8.html</loc>
-    <changefreq>weekly</changefreq>
-    <lastmod>2024-10-25</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://prayertimessaudi.com/blog/article-1.html</loc>
-    <changefreq>weekly</changefreq>
-    <lastmod>2024-10-25</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://prayertimessaudi.com/blog/article-2.html</loc>
-    <changefreq>weekly</changefreq>
-    <lastmod>2024-10-25</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://prayertimessaudi.com/blog/article-3.html</loc>
-    <changefreq>weekly</changefreq>
-    <lastmod>2024-10-25</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://prayertimessaudi.com/blog/article-4.html</loc>
-    <changefreq>weekly</changefreq>
-    <lastmod>2024-10-25</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://prayertimessaudi.com/blog/article-5.html</loc>
-    <changefreq>weekly</changefreq>
-    <lastmod>2024-10-25</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://prayertimessaudi.com/blog/article-6.html</loc>
-    <changefreq>weekly</changefreq>
-    <lastmod>2024-10-25</lastmod>
-    <priority>0.80</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://prayertimessaudi.com/blog/article-1.html</loc><lastmod>2024-10-25</lastmod></url>
+<url><loc>https://prayertimessaudi.com/blog/article-2.html</loc><lastmod>2024-10-25</lastmod></url>
+<url><loc>https://prayertimessaudi.com/blog/article-3.html</loc><lastmod>2024-10-25</lastmod></url>
+<url><loc>https://prayertimessaudi.com/blog/article-4.html</loc><lastmod>2024-10-25</lastmod></url>
+<url><loc>https://prayertimessaudi.com/blog/article-5.html</loc><lastmod>2024-10-25</lastmod></url>
+<url><loc>https://prayertimessaudi.com/blog/article-6.html</loc><lastmod>2024-10-25</lastmod></url>
+<url><loc>https://prayertimessaudi.com/blog/article-7.html</loc><lastmod>2024-10-25</lastmod></url>
+<url><loc>https://prayertimessaudi.com/blog/article-8.html</loc><lastmod>2024-10-25</lastmod></url>
 </urlset>

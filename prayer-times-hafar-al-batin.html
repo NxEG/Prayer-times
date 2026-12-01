@@ -1,365 +1,87 @@
-<!DOCTYPE html>
-<html lang="ar">
+<!doctype html>
+<html lang="ar-SA" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<!-- start 0 -->
-    <meta name="description" content="اذان حفر الباطن يعرض مواقيت الصلاة في حفر الباطن بدقة عالية مع تحديثات فورية. تعرف على أوقات اذان الفجر، الظهر، العصر، المغرب، والعشاء في حفر الباطن على مدار الساعة.">
-    <meta name="keywords" content="مواقيت الصلاة، اذان حفر الباطن, حفر الباطن, أوقات الصلاة في حفر الباطن, اذان الفجر, اذان صلاة الظهر, صلاة العصر, صلاة المغرب, اذان صلاة العشاء, توقيت الصلاة حفر الباطن، مواعيد الصلاة">
-    <title>اذان حفر الباطن</title>
-	<!-- /start 0 -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
-	<!-- start 1 -->
-    <link rel="canonical" href="https://www.yourwebsite.com/prayer-times-jeddah">
-	<!-- /start 1 -->
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Roboto', sans-serif;
-            background-color: #f4f7f9;
-            color: #333;
-            line-height: 1.6;
-			    direction: rtl; /* نصوص من اليمين لليسار */
-				    justify-content: center;
-
-    align-items: center;
-
-        }
-        header {
-            background-color: #ffffff;
-            padding: 20px 0;
-            border-bottom: 2px solid #ddd;
-            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-        }
-        header h1 {
-            font-family: 'Cairo', sans-serif;
-            font-size: 2.5rem;
-            color: #343a40;
-        }
-        header p {
-            color: #6c757d;
-            font-size: 1.1rem;
-        }
-        footer {
-            background-color: #ffffff;
-            padding: 10px 0;
-            border-top: 2px solid #ddd;
-            box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.1);
-        }
-        footer a {
-            color: #007bff;
-            text-decoration: none;
-            margin: 0 10px;
-        }
-        footer a:hover {
-            text-decoration: underline;
-        }
-        .container {
-            padding: 20px;
-        }
-        .nav-tabs .nav-link {
-            border: 1px solid transparent;
-            border-radius: 0.25rem;
-        }
-        .nav-tabs .nav-link.active {
-            color: #007bff;
-            background-color: #fff;
-            border-color: #dee2e6 #dee2e6 #fff;
-        }
-        .tab-content {
-            border: 1px solid #dee2e6;
-            border-radius: 0.25rem;
-            background-color: #ffffff;
-            padding: 20px;
-        }
-        .table thead th {
-            background-color: #007bff;
-            color: #ffffff;
-            text-align: center;
-        }
-        .table tbody td {
-            text-align: center;
-            font-size: 1.2rem;
-            vertical-align: middle;
-        }
-        .table {
-            margin: 0 auto;
-            width: 100%;
-            max-width: 800px;
-        }
-        .table-responsive {
-            overflow-x: auto;
-        }
-		
-		.table td:nth-child(2), .table th:nth-child(2) {
-    min-width: 120px; /* عدل القيمة حسب الحاجة */
-}
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-        .form-control {
-            border-radius: 0.25rem;
-        }
-        .city-dropdown {
-            max-width: 600px;
-            margin: 20px auto;
-        }
-        .city-dropdown select {
-            background-color: #ffffff;
-            border: 1px solid #ced4da;
-            border-radius: 0.25rem;
-            padding: 5px;
-            font-size: 1rem;
-        }
-        .city-dropdown option {
-            padding: 15px;
-        }
-        .city-option {
-            display: flex;
-            align-items: center;
-            padding: 10px;
-            border-bottom: 1px solid #ddd;
-            cursor: pointer;
-        }
-        .city-option img {
-            max-width: 50px;
-            height: auto;
-            border-radius: 5px;
-            margin-right: 10px;
-        }
-        .city-option:hover {
-            background-color: #f1f1f1;
-        }
-        .icon-col {
-            width: 80px;
-        }
-        .icon-col img {
-
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    border: #0089fe 3px solid;
-        }
-        .icon-text {
-            display: flex;
-            align-items: center;
-            height: 100%;
-            gap: 8px; /* Space between icon and text */
-        }
-		
-		
-#date-section {
-    background-color: #fff;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
-    text-align: center;
-	width: 100%;
-    /* max-width: 500px; */
-    margin: 10px auto;
-}
-.section-background {
-    background-color: #fff;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
-    text-align: center;
-	width: 100%;
-    /* max-width: 500px; */
-    margin: 10px auto;
-}
-
-.date-container {
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.date {
-    font-size: 1.3rem;
-    margin: 6px;
-color: #fff;
-    background: #007bff;
-    padding: 15px;
-    border-radius: 8px;
-    width: 100%;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-}
-
-    </style>
-
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="manifest" href="/site.webmanifest"><!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX6RT8PFP"></script><script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-LKX6RT8PFP'); </script></head>
-<body dir="rtl">
-
-    <div class="container">
-	
-	<!-- start 2 -->
-        <header class="text-center my-4">
-            <h1>مواقيت الصلاة في حفر الباطن</h1>
-            <p>اذان حفر الباطن يوفر لك أوقات الصلاة الدقيقة في مدينة حفر الباطن مع تحديثات فورية لضمان عدم تفويت أي صلاة.</p>
-        </header>
-	<!-- /start 2 -->
-	
-        <!-- خيارات التوقيت -->
-        <section id="settings" class="text-center">
-            <h2>خيارات التوقيت</h2>
-            <div class="form-group">
-                <label for="source">اختر طريقة تحديد أوقات الصلاة:</label>
-                <select id="source" class="form-control">
-<option value="4">جامعة "أم القرى" في مكة المكرمة</option>
-<option value="2">الجمعية الإسلامية لأمريكا الشمالية</option>
-<option value="5">الهيئة العامة المصرية للمساحة</option>
-<option value="7">طريقة حسابية خاصة بمعهد الجيوفيزياء في جامعة طهران</option>
-                </select>
-            </div>
-        </section>
-
-        <!-- تبويب أوقات الصلاة -->
-        <section id="prayer-times" class="text-center">
-            <div class="tabs">
-                <ul class="nav nav-tabs justify-content-center" id="myTab" role="tablist">
-                    <li class="nav-item">
-                        <a class="nav-link active" id="daily-tab" data-toggle="tab" href="#daily" role="tab" aria-controls="daily" aria-selected="true">مواقيت اليوم</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" id="monthly-tab" data-toggle="tab" href="#monthly" role="tab" aria-controls="monthly" aria-selected="false">مواقيت الشهر</a>
-                    </li>
-                </ul>
-                <div class="tab-content" id="myTabContent">
-                    <div class="tab-pane fade show active" id="daily" role="tabpanel" aria-labelledby="daily-tab">
-					
-					<!-- start 3 -->
-                        <h2 class="my-4">اذان حفر الباطن</h2>
-					<!-- /start 3 -->
-                        <div class="table-responsive">
-                            <table class="table table-bordered">
-                                <thead>
-                                    <tr>
-										<th></th>
-                                        <th>الصلاة</th>
-                                        <th>الوقت</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-									                                        <td class="icon-col">
-                                            <img src="images/fjr.jpg" alt="فجر">
-                                        </td>
-                                        <td class="icon-col">
-                                            <div class="icon-text">
-                                                <span>اذان الفجر</span>
-                                            </div>
-                                        </td>
-
-                                        <td id="fajr"></td>
-                                    </tr>
-                                    <tr>
-									    <td class="icon-col">
-                                            <img src="images/zohr.jpg" alt="ظهر">
-                                        </td>
-                                        <td class="icon-col">
-                                            <div class="icon-text">
-                                                <span>اذان الظهر</span>
-                                            </div>
-                                        </td>
-                                    
-                                        <td id="dhuhr"></td>
-                                    </tr>
-                                    <tr>
-									      <td class="icon-col">
-                                            <img src="images/asr.jpg" alt="عصر">
-                                        </td>
-                                        <td class="icon-col">
-                                            <div class="icon-text">
-                                                <span>اذان العصر</span>
-                                            </div>
-                                        </td>
-                                  
-                                        <td id="asr"></td>
-                                    </tr>
-                                    <tr>
-									     <td class="icon-col">
-                                            <img src="images/magrip.jpg" alt="مغرب">
-                                        </td>
-                                        <td class="icon-col">
-                                                <span>اذان المغرب</span>
-                                            </div>
-                                        </td>
-                                   
-                                        <td id="maghrib"></td>
-                                    </tr>
-                                    <tr>
-									      <td class="icon-col">
-                                            <img src="images/eshaa.jpg" alt="عشاء">
-                                        </td>
-                                        <td class="icon-col">
-                                            <div class="icon-text">
-                                                <span>اذان العشاء</span>
-                                            </div>
-                                        </td>
-                                  
-                                        <td id="isha"></td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                    <div class="tab-pane fade" id="monthly" role="tabpanel" aria-labelledby="monthly-tab">
-					
-					<!-- start 4 --> 
-                        <h2 class="my-4">مواقيت الصلاة لهذا الشهر</h2>
-					<!-- /start 4 --> 
-                        <div class="table-responsive">
-                            <table class="table table-bordered">
-                                <thead>
-                                    <tr>
-                                        <th>التاريخ</th>
-                                        <th>الفجر</th>
-                                        <th>الظهر</th>
-                                        <th>العصر</th>
-                                        <th>المغرب</th>
-                                        <th>العشاء</th>
-                                    </tr>
-                                </thead>
-                                <tbody id="monthly-timings">
-                                    <!-- سيتم ملء هذا القسم باستخدام JavaScript -->
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-		<!-- Section عرض التاريخ اليوم  -->
-    <section id="date-section">
-        <div class="date-container">
-		<h2>التاريخ اليوم</h2>
-		<p>التاريخ الهجري: </p>
-		<div class="date" id="hijri-date"></div>
-		<p>التاريخ الميلادي: </p>
-        <div class="date" id="gregorian-date"></div>
-			
-
-</div>
-     
-    </section>
-
-        <section id="about" class="section-background text-center my-4">
-            <h2>حول مواقيت الصلاة</h2>
-            <p>مواقيت الصلاة هي أوقات مخصصة لأداء الصلوات الخمس في اليوم، وهي جزء أساسي من حياة المسلم. تتغير أوقات الصلاة يوميًا بناءً على موقعك الجغرافي والوقت من السنة.</p>
-        </section>
-		
-		<!-- سكشن المساجد -->
-<section class="section-background text-center">
-    <h2>مساجد حفر الباطن</h2>
-    <div class="table-responsive">
-        <table class="table table-bordered table-striped">
-            <thead class="thead-dark">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اذان حفر الباطن اليوم - مواقيت الصلاة في حفر الباطن</title>
+<meta name="description" content="اذان حفر الباطن اليوم: الفجر 5:05 ص، الظهر 11:45 ص، العصر 2:40 م، المغرب 4:59 م، العشاء 6:29 م حسب تقويم أم القرى.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://prayertimessaudi.com/prayer-times-hafar-al-batin.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مواقيت الصلاة">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:title" content="اذان حفر الباطن اليوم - مواقيت الصلاة في حفر الباطن">
+<meta property="og:description" content="اذان حفر الباطن اليوم: الفجر 5:05 ص، الظهر 11:45 ص، العصر 2:40 م، المغرب 4:59 م، العشاء 6:29 م حسب تقويم أم القرى.">
+<meta property="og:url" content="https://prayertimessaudi.com/prayer-times-hafar-al-batin.html">
+<meta property="og:image" content="https://prayertimessaudi.com/assets/og-default.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prayertimessaudi.com/assets/og-default.png">
+<meta name="twitter:title" content="اذان حفر الباطن اليوم - مواقيت الصلاة في حفر الباطن">
+<meta name="twitter:description" content="اذان حفر الباطن اليوم: الفجر 5:05 ص، الظهر 11:45 ص، العصر 2:40 م، المغرب 4:59 م، العشاء 6:29 م حسب تقويم أم القرى.">
+<link rel="preload" href="/assets/noto-ar-regular.woff" as="font" type="font/woff" crossorigin><link rel="stylesheet" href="/assets/site.css"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png"><link rel="icon" type="image/png" sizes="512x512" href="/android-chrome-512x512.png"><link rel="manifest" href="/site.webmanifest"><script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX6RT8PFP"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-LKX6RT8PFP');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://prayertimessaudi.com/prayer-times-hafar-al-batin.html#webpage","url":"https://prayertimessaudi.com/prayer-times-hafar-al-batin.html","name":"اذان حفر الباطن اليوم - مواقيت الصلاة في حفر الباطن","description":"اذان حفر الباطن اليوم: الفجر 5:05 ص، الظهر 11:45 ص، العصر 2:40 م، المغرب 4:59 م، العشاء 6:29 م حسب تقويم أم القرى.","inLanguage":"ar-SA","dateModified":"2026-12-01","isPartOf":{"@id":"https://prayertimessaudi.com/#website"},"breadcrumb":{"@id":"https://prayertimessaudi.com/prayer-times-hafar-al-batin.html#breadcrumb"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://prayertimessaudi.com/prayer-times-hafar-al-batin.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://prayertimessaudi.com/"},{"@type":"ListItem","position":2,"name":"المنطقة الشرقية","item":"https://prayertimessaudi.com/region-eastern.html"},{"@type":"ListItem","position":3,"name":"اذان حفر الباطن","item":"https://prayertimessaudi.com/prayer-times-hafar-al-batin.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"متى أذان الفجر في حفر الباطن اليوم؟","acceptedAnswer":{"@type":"Answer","text":"يؤذَّن للفجر في حفر الباطن اليوم 1 ديسمبر 2026 الساعة 5:05 ص، وتشرق الشمس الساعة 6:31 ص."}},{"@type":"Question","name":"متى أذان المغرب في حفر الباطن اليوم؟","acceptedAnswer":{"@type":"Answer","text":"يؤذَّن للمغرب في حفر الباطن اليوم الساعة 4:59 م، ويؤذَّن للعشاء الساعة 6:29 م."}},{"@type":"Question","name":"ما طريقة حساب أوقات الصلاة في هذه الصفحة؟","acceptedAnswer":{"@type":"Answer","text":"تعتمد الصفحة تقويم أم القرى، وهو التقويم الرسمي في المملكة العربية السعودية. يبدأ الفجر عند زاوية 18.5 درجة تحت الأفق، ويكون العشاء بعد المغرب بتسعين دقيقة، وتصبح المدة مئة وعشرين دقيقة في شهر رمضان."}}]}</script>
+</head>
+<body>
+<!--TIMES-DATA {"type": "city", "slug": "hafar-al-batin", "name": "حفر الباطن", "en": "Hafr Al Batin", "country": "SA", "addr": null}-->
+<!--TIMES-DATA {"type": "city", "slug": "hafar-al-batin", "name": "حفر الباطن", "en": "Hafr Al Batin", "country": "SA", "addr": null}-->
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="site-header"><a class="brand" href="/"><img src="/assets/brand-lockup.svg" alt="مواقيت الصلاة - مواقيت الصلاة في السعودية" height="34" width="180"></a><nav aria-label="القائمة الرئيسية"><a href="/">الرئيسية</a><a href="/prayer-times-saudi-arabia.html">مواقيت اليوم في السعودية</a><a href="/blog.html">المدونة</a></nav></header>
+<main id="main">
+<nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="https://prayertimessaudi.com/">الرئيسية</a></li><li><a href="https://prayertimessaudi.com/region-eastern.html">المنطقة الشرقية</a></li><li aria-current="page">اذان حفر الباطن</li></ol></nav>
+<h1>مواقيت الصلاة في حفر الباطن اليوم</h1>
+<p class="orig-intro">اذان حفر الباطن يوفر لك أوقات الصلاة الدقيقة في مدينة حفر الباطن مع تحديثات فورية لضمان عدم تفويت أي صلاة.</p>
+<!--DAILY:START--><!--DAILY:START--><p class="date-line">الثلاثاء <time datetime="2026-12-01">1 ديسمبر 2026</time> الموافق 21 جُمادى الآخرة 1448 هـ</p>
+<figure class="city-photo"><img src="/assets/img/city-hafar-al-batin.webp" width="500" height="333" alt="منظر من مدينة حفر الباطن في المملكة العربية السعودية" fetchpriority="high"></figure>
+<p class="lead">في حفر الباطن يؤذَّن لصلاة الفجر اليوم 1 ديسمبر 2026 الساعة 5:05 ص، وتشرق الشمس الساعة 6:31 ص، ويؤذَّن للمغرب الساعة 4:59 م، فيكون طول النهار من الشروق إلى الغروب 10 ساعة و28 دقيقة. تُحسب هذه الأوقات بتقويم أم القرى المعتمد في المملكة، وتتغير بضع دقائق من يوم لآخر، ولذلك تُحدَّث الصفحة كل يوم.</p>
+<section id="today"><h2>اذان حفر الباطن</h2><p id="next-prayer" class="next" aria-live="polite"></p><div class="table-wrap"><table><caption>مواقيت الصلاة في حفر الباطن بتاريخ 1 ديسمبر 2026 (تقويم أم القرى)</caption><thead><tr><th scope="col">الصلاة</th><th scope="col">الوقت</th></tr></thead><tbody>
+<tr data-prayer="Fajr" data-name="الفجر" data-t="2026-12-01T05:05:00+03:00"><th scope="row">اذان الفجر</th><td><time datetime="05:05">5:05 ص</time></td></tr>
+<tr><th scope="row">الشروق</th><td><time datetime="06:31">6:31 ص</time></td></tr>
+<tr data-prayer="Dhuhr" data-name="الظهر" data-t="2026-12-01T11:45:00+03:00"><th scope="row">اذان الظهر</th><td><time datetime="11:45">11:45 ص</time></td></tr>
+<tr data-prayer="Asr" data-name="العصر" data-t="2026-12-01T14:40:00+03:00"><th scope="row">اذان العصر</th><td><time datetime="14:40">2:40 م</time></td></tr>
+<tr data-prayer="Maghrib" data-name="المغرب" data-t="2026-12-01T16:59:00+03:00"><th scope="row">اذان المغرب</th><td><time datetime="16:59">4:59 م</time></td></tr>
+<tr data-prayer="Isha" data-name="العشاء" data-t="2026-12-01T18:29:00+03:00"><th scope="row">اذان العشاء</th><td><time datetime="18:29">6:29 م</time></td></tr>
+</tbody></table></div></section>
+<!--DAILY:END-->
+<!--MONTH:START--><!--DAILY:END-->
+<!--MONTH:START--><section id="month"><h2>مواقيت الصلاة في حفر الباطن لشهر ديسمبر 2026</h2><div class="table-wrap"><table><thead><tr><th scope="col">اليوم</th><th scope="col">الفجر</th><th scope="col">الشروق</th><th scope="col">الظهر</th><th scope="col">العصر</th><th scope="col">المغرب</th><th scope="col">العشاء</th></tr></thead><tbody>
+<tr class="is-today"><th scope="row">1 ديسمبر</th><td>5:05 ص</td><td>6:31 ص</td><td>11:45 ص</td><td>2:40 م</td><td>4:59 م</td><td>6:29 م</td></tr>
+<tr><th scope="row">2 ديسمبر</th><td>5:06 ص</td><td>6:32 ص</td><td>11:45 ص</td><td>2:40 م</td><td>4:59 م</td><td>6:29 م</td></tr>
+<tr><th scope="row">3 ديسمبر</th><td>5:07 ص</td><td>6:32 ص</td><td>11:46 ص</td><td>2:40 م</td><td>4:59 م</td><td>6:29 م</td></tr>
+<tr><th scope="row">4 ديسمبر</th><td>5:07 ص</td><td>6:33 ص</td><td>11:46 ص</td><td>2:41 م</td><td>4:59 م</td><td>6:29 م</td></tr>
+<tr><th scope="row">5 ديسمبر</th><td>5:08 ص</td><td>6:34 ص</td><td>11:47 ص</td><td>2:41 م</td><td>4:59 م</td><td>6:29 م</td></tr>
+<tr><th scope="row">6 ديسمبر</th><td>5:09 ص</td><td>6:35 ص</td><td>11:47 ص</td><td>2:41 م</td><td>4:59 م</td><td>6:29 م</td></tr>
+<tr><th scope="row">7 ديسمبر</th><td>5:09 ص</td><td>6:35 ص</td><td>11:47 ص</td><td>2:41 م</td><td>5:00 م</td><td>6:30 م</td></tr>
+<tr><th scope="row">8 ديسمبر</th><td>5:10 ص</td><td>6:36 ص</td><td>11:48 ص</td><td>2:41 م</td><td>5:00 م</td><td>6:30 م</td></tr>
+<tr><th scope="row">9 ديسمبر</th><td>5:11 ص</td><td>6:37 ص</td><td>11:48 ص</td><td>2:41 م</td><td>5:00 م</td><td>6:30 م</td></tr>
+<tr><th scope="row">10 ديسمبر</th><td>5:11 ص</td><td>6:37 ص</td><td>11:49 ص</td><td>2:42 م</td><td>5:00 م</td><td>6:30 م</td></tr>
+<tr><th scope="row">11 ديسمبر</th><td>5:12 ص</td><td>6:38 ص</td><td>11:49 ص</td><td>2:42 م</td><td>5:00 م</td><td>6:30 م</td></tr>
+<tr><th scope="row">12 ديسمبر</th><td>5:12 ص</td><td>6:39 ص</td><td>11:50 ص</td><td>2:42 م</td><td>5:01 م</td><td>6:31 م</td></tr>
+<tr><th scope="row">13 ديسمبر</th><td>5:13 ص</td><td>6:39 ص</td><td>11:50 ص</td><td>2:42 م</td><td>5:01 م</td><td>6:31 م</td></tr>
+<tr><th scope="row">14 ديسمبر</th><td>5:14 ص</td><td>6:40 ص</td><td>11:51 ص</td><td>2:43 م</td><td>5:01 م</td><td>6:31 م</td></tr>
+<tr><th scope="row">15 ديسمبر</th><td>5:14 ص</td><td>6:41 ص</td><td>11:51 ص</td><td>2:43 م</td><td>5:02 م</td><td>6:32 م</td></tr>
+<tr><th scope="row">16 ديسمبر</th><td>5:15 ص</td><td>6:41 ص</td><td>11:52 ص</td><td>2:43 م</td><td>5:02 م</td><td>6:32 م</td></tr>
+<tr><th scope="row">17 ديسمبر</th><td>5:15 ص</td><td>6:42 ص</td><td>11:52 ص</td><td>2:44 م</td><td>5:02 م</td><td>6:32 م</td></tr>
+<tr><th scope="row">18 ديسمبر</th><td>5:16 ص</td><td>6:42 ص</td><td>11:53 ص</td><td>2:44 م</td><td>5:03 م</td><td>6:33 م</td></tr>
+<tr><th scope="row">19 ديسمبر</th><td>5:16 ص</td><td>6:43 ص</td><td>11:53 ص</td><td>2:44 م</td><td>5:03 م</td><td>6:33 م</td></tr>
+<tr><th scope="row">20 ديسمبر</th><td>5:17 ص</td><td>6:44 ص</td><td>11:54 ص</td><td>2:45 م</td><td>5:04 م</td><td>6:34 م</td></tr>
+<tr><th scope="row">21 ديسمبر</th><td>5:17 ص</td><td>6:44 ص</td><td>11:54 ص</td><td>2:45 م</td><td>5:04 م</td><td>6:34 م</td></tr>
+<tr><th scope="row">22 ديسمبر</th><td>5:18 ص</td><td>6:45 ص</td><td>11:55 ص</td><td>2:46 م</td><td>5:05 م</td><td>6:35 م</td></tr>
+<tr><th scope="row">23 ديسمبر</th><td>5:18 ص</td><td>6:45 ص</td><td>11:55 ص</td><td>2:46 م</td><td>5:05 م</td><td>6:35 م</td></tr>
+<tr><th scope="row">24 ديسمبر</th><td>5:19 ص</td><td>6:45 ص</td><td>11:56 ص</td><td>2:47 م</td><td>5:06 م</td><td>6:36 م</td></tr>
+<tr><th scope="row">25 ديسمبر</th><td>5:19 ص</td><td>6:46 ص</td><td>11:56 ص</td><td>2:47 م</td><td>5:06 م</td><td>6:36 م</td></tr>
+<tr><th scope="row">26 ديسمبر</th><td>5:20 ص</td><td>6:46 ص</td><td>11:57 ص</td><td>2:48 م</td><td>5:07 م</td><td>6:37 م</td></tr>
+<tr><th scope="row">27 ديسمبر</th><td>5:20 ص</td><td>6:47 ص</td><td>11:57 ص</td><td>2:48 م</td><td>5:07 م</td><td>6:37 م</td></tr>
+<tr><th scope="row">28 ديسمبر</th><td>5:21 ص</td><td>6:47 ص</td><td>11:58 ص</td><td>2:49 م</td><td>5:08 م</td><td>6:38 م</td></tr>
+<tr><th scope="row">29 ديسمبر</th><td>5:21 ص</td><td>6:47 ص</td><td>11:58 ص</td><td>2:50 م</td><td>5:09 م</td><td>6:39 م</td></tr>
+<tr><th scope="row">30 ديسمبر</th><td>5:21 ص</td><td>6:48 ص</td><td>11:59 ص</td><td>2:50 م</td><td>5:09 م</td><td>6:39 م</td></tr>
+<tr><th scope="row">31 ديسمبر</th><td>5:22 ص</td><td>6:48 ص</td><td>11:59 ص</td><td>2:51 م</td><td>5:10 م</td><td>6:40 م</td></tr>
+</tbody></table></div></section><!--MONTH:END--><!--MONTH:END-->
+<section id="about-city"><h2>حول مدينة حفر الباطن</h2><p>مدينة حفر الباطن هي إحدى المدن الكبرى في المنطقة الشرقية من المملكة العربية السعودية. تقع المدينة في شمال شرق المملكة، وتعتبر نقطة وصل هامة بين الرياض والحدود العراقية. تتميز حفر الباطن بموقعها الاستراتيجي كمركز تجاري وسكني.</p><p>تشتهر المدينة بكونها بوابة للزوار القادمين من الشمال والشرق، وتحتوي على العديد من المرافق والخدمات التي تلبي احتياجات سكانها والزوار. يتميز مناخ حفر الباطن بالصيف الحار والشتاء المعتدل، مما يجعلها وجهة مريحة على مدار العام.</p><p>إذا كنت مقيمًا في حفر الباطن أو تزورها، تأكد من متابعة مواقيت الصلاة لتلبية احتياجاتك الروحية بدقة. المدينة تحتوي على العديد من المساجد التي توفر بيئة هادئة لأداء الصلوات.</p></section>
+<section id="mosques"><h2>مساجد حفر الباطن</h2><div class="table-wrap"><table>
+            <thead>
                 <tr>
                     <th>اسم المسجد</th>
                     <th>الحي</th>
@@ -489,281 +211,23 @@ color: #fff;
                     <td>28.3961209, 45.9949738</td>
                 </tr>
             </tbody>
-        </table>
-    </div>
-</section>
-
-<!-- قسم معلومات المدينة -->
-<section id="city-info" class="section-background text-center my-4">
-    <h2>حول مدينة حفر الباطن</h2>
-    <p>مدينة حفر الباطن هي إحدى المدن الكبرى في المنطقة الشرقية من المملكة العربية السعودية. تقع المدينة في شمال شرق المملكة، وتعتبر نقطة وصل هامة بين الرياض والحدود العراقية. تتميز حفر الباطن بموقعها الاستراتيجي كمركز تجاري وسكني.</p>
-    <p>تشتهر المدينة بكونها بوابة للزوار القادمين من الشمال والشرق، وتحتوي على العديد من المرافق والخدمات التي تلبي احتياجات سكانها والزوار. يتميز مناخ حفر الباطن بالصيف الحار والشتاء المعتدل، مما يجعلها وجهة مريحة على مدار العام.</p>
-    <p>إذا كنت مقيمًا في حفر الباطن أو تزورها، تأكد من متابعة مواقيت الصلاة لتلبية احتياجاتك الروحية بدقة. المدينة تحتوي على العديد من المساجد التي توفر بيئة هادئة لأداء الصلوات.</p>
-</section>
-
-
-<!-- قسم اختيار المدينة -->
-<section id="city-selection" class="text-center my-4">
-    <h2>اختر مدينة أخرى</h2>
-    <div class="city-dropdown">
-        <select id="city-select" class="form-control">
-            <option value="" disabled selected>اختر مدينة</option>
-            <option value="riyadh" data-url="prayer-times-riyadh.html">الرياض</option>
-            <option value="jeddah" data-url="prayer-times-jeddah.html">جده</option>
-            <option value="dammam" data-url="prayer-times-dammam.html">الدمام</option>
-            <option value="mecca" data-url="prayer-times-mecca.html">مكة المكرمة</option>
-            <option value="medina" data-url="prayer-times-al-madina.html">المدينة المنورة</option>
-            <option value="tabuk" data-url="prayer-times-tabuk.html">تبوك</option>
-            <option value="taif" data-url="prayer-times-taif.html">الطائف</option>
-            <option value="buraidah" data-url="prayer-times-buraydah.html">بريدة</option>
-            <option value="yanbu" data-url="prayer-times-yanbu.html">ينبع</option>
-            <option value="khobar" data-url="prayer-times-khobar.html">الخبر</option>
-            <option value="hail" data-url="prayer-times-hail.html">حائل</option>
-            <option value="abha" data-url="prayer-times-abha.html">أبها</option>
-            <option value="al-kharj" data-url="prayer-times-kharj.html">الخرج</option>
-            <option value="jazan" data-url="prayer-times-jazan.html">جازان</option>
-            <option value="hafr_al_batin" data-url="prayer-times-hafar-al-batin.html">حفر الباطن</option>
-            <option value="oonayzah" data-url="prayer-times-unaizah.html">عنيزة</option>
-            <option value="jubail" data-url="prayer-times-jubail.html">الجبيل</option>
-            <option value="khamis" data-url="prayer-times-khamis-mushayt.html">خميس مشيط</option>
-            <option value="afeef" data-url="prayer-times-afeef.html">عفيف</option>
-            <option value="najran" data-url="prayer-times-najran.html">نجران</option>
-            <option value="al-qurayyat" data-url="prayer-times-al-qurayyat.html">القريات</option>
-            <option value="alzulf" data-url="prayer-times-uzlu.html">الزلفي</option>
-            <option value="qatif" data-url="prayer-times-qatif.html">القطيف</option>
-            <option value="al-ula" data-url="prayer-times-al-ula.html">العلا</option>
-            <option value="al-dawadmi" data-url="prayer-times-al-dawadimi.html">الدوادمي</option>
-            <option value="muhayil" data-url="prayer-times-muhayil.html">محايل</option>
-            <option value="sharurah" data-url="prayer-times-sharurah.html">شرورة</option>
-            <option value="debab" data-url="prayer-times-duba.html">ضباء</option>
-            <option value="tabarjal" data-url="prayer-times-tabarjal.html">طبرجل</option>
-            <option value="rafha" data-url="prayer-times-rafaah.html">رفحاء</option>
-            <option value="bisha" data-url="prayer-times-bisha.html">بيشة</option>
-            <option value="duma" data-url="prayer-times-dumat-al-jandal.html">دومة الجندل</option>
-            <option value="dhahran" data-url="prayer-times-dhahran.html">الظهران</option>			
-	<option value="abyar_ali" data-url="prayer-times-abyar-ali.html">أبيار علي</option>
-    <option value="alaflaj" data-url="prayer-times-alaflaj.html">الأفلاج</option>
-    <option value="alhasa" data-url="prayer-times-alhasa.html">الإحساء</option>
-    <option value="alqaysumah" data-url="prayer-times-alqaysumah.html">القيصومة</option>
-    <option value="layth" data-url="prayer-times-layth.html">الليث</option>
-    <option value="al-hofuf" data-url="prayer-times-al-hofuf.html">الهفوف</option>
-    <option value="al-mubarraz" data-url="prayer-times-al-mubarraz.html">المبرز</option>
-    <option value="sakaka" data-url="prayer-times-sakaka.html">سكاكا</option>
-    <option value="al-bahah" data-url="prayer-times-al-bahah.html">الباحة</option>
-    <option value="sihaat" data-url="prayer-times-sihaat.html">سيهات</option>
-    <option value="al-madhnab" data-url="prayer-times-al-madhnab.html">المذنب</option>
-    <option value="khafji" data-url="prayer-times-khafji.html">الخفجي</option>
-    <option value="abu_hadriyah" data-url="prayer-times-abu-hadriyah.html">أبو حدرية</option>
-    <option value="abu_arish" data-url="prayer-times-abu-arish.html">أبو عريش</option>
-    <option value="ayyuj" data-url="prayer-times-ayyuj.html">أعيوج</option>
-    <option value="um-rujum" data-url="prayer-times-um-rujum.html">أم رجوم</option>
-    <option value="um-ramah" data-url="prayer-times-um-ramah.html">أم رضمة</option>
-    <option value="um-zarb" data-url="prayer-times-um-zarb.html">أم زرب</option>
-    <option value="um-ashr" data-url="prayer-times-um-ashr.html">أم عشر</option>
-    <option value="um-ghour" data-url="prayer-times-um-ghour.html">أم غور</option>
-    <option value="ibdah" data-url="prayer-times-ibdah.html">إبضة</option>
-    <option value="ithrah" data-url="prayer-times-ithrah.html">إثرة</option>
-    <option value="aba_al-subban" data-url="prayer-times-aba-al-subban.html">اباء الصبان</option>
-    <option value="ibn_sharar" data-url="prayer-times-ibn-sharar.html">ابن شرار</option>
-    <option value="ibn_sharim" data-url="prayer-times-ibn-sharim.html">ابن شريم</option>
-    <option value="ibn_ayesh" data-url="prayer-times-ibn-ayesh.html">ابن عائش</option>
-    <option value="abu_dabaa" data-url="prayer-times-abu-dabaa.html">ابوضباع</option>
-    <option value="abyar_al_mashi" data-url="prayer-times-abyar-al-mashi.html">ابيار الماشي</option>
-    <option value="al_ajfar" data-url="prayer-times-al-ajfar.html">الأجفر</option>
-    <option value="al_ahmar" data-url="prayer-times-al-ahmar.html">الأحمر</option>
-    <option value="al_artawi" data-url="prayer-times-al-artawi.html">الأرطاوي</option>
-    <option value="al_artawiyah" data-url="prayer-times-al-artawiyah.html">الأرطاوية</option>
-    <option value="al_asamir" data-url="prayer-times-al-asamir.html">الأسامر</option>
-    <option value="al_amlah" data-url="prayer-times-al-amlah.html">الأملح</option>
-    <option value="al_ithnain" data-url="prayer-times-al-ithnain.html">الاثنين</option>
-    <option value="al_akhal" data-url="prayer-times-al-akhal.html">الاكحل</option>
-    <option value="al_rass_al_qassim" data-url="prayer-times-al-rass-al-qassim.html">الرس القصيم</option>
-        </select>
-    </div>
-</section>
-
-    </div>
-	
-	<footer class="text-center my-4">
-        <p>&copy; 2024 موقع مواقيت الصلاة. جميع الحقوق محفوظة.</p>
-        <a href="./">الرئيسية</a> | 
-        <a href="./blog.html">المدونة</a> | 
-        <a href="./privacy-policy.html">الخصوصية</a> | 
-        <a href="./terms-of-use.html">الاستخدام</a>
-    </footer>
-    
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-	  
-	  <!-- CDN عرض التاريخ اليوم -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.4/moment.min.js"></script>
-
-  
-	
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const sourceSelect = document.getElementById('source');
-            const dailyTab = document.getElementById('daily-tab');
-            const monthlyTab = document.getElementById('monthly-tab');
-            const citySelect = document.getElementById('city-select');
-            const apiUrlBase = 'https://api.aladhan.com/v1/timingsByCity?city=Hafr%20Al%20Batin&country=SA&method=';
-
-            function updatePrayerTimes() {
-                const method = sourceSelect.value;
-                const url = apiUrlBase + method;
-
-                fetch(url)
-                    .then(response => response.json())
-                    .then(data => {
-                        if (data.code === 200) {
-                            const timings = data.data.timings;
-
-                            document.getElementById('fajr').textContent = formatTime(timings.Fajr);
-                            document.getElementById('dhuhr').textContent = formatTime(timings.Dhuhr);
-                            document.getElementById('asr').textContent = formatTime(timings.Asr);
-                            document.getElementById('maghrib').textContent = formatTime(timings.Maghrib);
-                            document.getElementById('isha').textContent = formatTime(timings.Isha);
-                        } else {
-                            console.error('Error fetching prayer times:', data.status);
-                        }
-                    })
-                    .catch(error => {
-                        console.error('Error fetching prayer times:', error);
-                    });
-            }
-
-            function loadMonthlyTimings() {
-                const method = sourceSelect.value;
-                const url = `https://api.aladhan.com/v1/calendarByCity?city=Hafr%20Al%20Batin&country=SA&method=${method}&year=${new Date().getFullYear()}&month=${new Date().getMonth() + 1}`;
-
-                fetch(url)
-                    .then(response => response.json())
-                    .then(data => {
-                        if (data.code === 200) {
-                            const timings = data.data;
-                            const tbody = document.getElementById('monthly-timings');
-                            tbody.innerHTML = ''; // Clear previous data
-
-                            timings.forEach(day => {
-                                const tr = document.createElement('tr');
-                                tr.innerHTML = `
-                                    <td>${day.date.gregorian.date}</td>
-                                    <td>${formatTime(day.timings.Fajr)}</td>
-                                    <td>${formatTime(day.timings.Dhuhr)}</td>
-                                    <td>${formatTime(day.timings.Asr)}</td>
-                                    <td>${formatTime(day.timings.Maghrib)}</td>
-                                    <td>${formatTime(day.timings.Isha)}</td>
-                                `;
-                                tbody.appendChild(tr);
-                            });
-                        } else {
-                            console.error('Error fetching monthly prayer times:', data.status);
-                        }
-                    })
-                    .catch(error => {
-                        console.error('Error fetching monthly prayer times:', error);
-                    });
-            }
-
-            function formatTime(time) {
-                if (!time) return '';
-                const [hours, minutes] = time.split(':');
-                const hour = parseInt(hours, 10);
-                const ampm = hour >= 12 ? 'م' : 'ص';
-                const formattedHour = hour % 12 || 12;
-                return `${formattedHour}:${minutes} ${ampm}`;
-            }
-
-            sourceSelect.addEventListener('change', updatePrayerTimes);
-
-            dailyTab.addEventListener('click', function() {
-                updatePrayerTimes();
-            });
-
-            monthlyTab.addEventListener('click', function() {
-                loadMonthlyTimings();
-            });
-
-            citySelect.addEventListener('change', function() {
-                const selectedOption = citySelect.options[citySelect.selectedIndex];
-                const url = selectedOption.getAttribute('data-url');
-                if (url) {
-                    window.location.href = url;
-                }
-            });
-
-            // تحديث أوقات الصلاة عند تحميل الصفحة
-            updatePrayerTimes();
-        });
-		
-    </script>
-
-	<!-- سكريبت عرض التاريخ اليوم -->
-	    <script>
-        // دالة لتحويل التاريخ الميلادي إلى هجري
-        function gregorianToHijri(gregorianDate) {
-            const hijriMonths = [
-                "محرم", "صفر", "ربيع الأول", "ربيع الآخر", 
-                "جمادى الأولى", "جمادى الآخرة", "رجب", "شعبان", 
-                "رمضان", "شوال", "ذو القعدة", "ذو الحجة"
-            ];
-
-            const hijriDate = new Intl.DateTimeFormat('ar-TN-u-ca-islamic', {
-                day: 'numeric',
-                month: 'long',
-                year: 'numeric'
-            }).format(gregorianDate);
-
-            return hijriDate;
-        }
-
-        // الحصول على التاريخ الحالي
-        const today = new Date();
-
-        // تحويل التاريخ الميلادي إلى هجري
-        const hijriDate = gregorianToHijri(today);
-
-        // عرض التاريخ الهجري على الصفحة
-        document.getElementById('hijri-date').textContent = hijriDate;
-    </script>
-	<script>
-document.addEventListener('DOMContentLoaded', function() {
-    const gregorianDateElement = document.getElementById('gregorian-date');
-    const hijriDateElement = document.getElementById('hijri-date');
-
-    function getArabicDate() {
-        const days = [
-            'الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'
-        ];
-        const months = [
-            'يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 
-            'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'
-        ];
-
-        const hijriMonths = [
-            'محرم', 'صفر', 'ربيع الأول', 'ربيع الآخر', 'جمادى الأولى', 'جمادى الآخرة', 
-            'رجب', 'شعبان', 'رمضان', 'شوال', 'ذو القعدة', 'ذو الحجة'
-        ];
-
-        const now = moment();
-
-        // التاريخ الميلادي
-        const dayOfWeek = days[now.day()];
-        const dayOfMonth = now.date();
-        const monthOfYear = months[now.month()];
-        const year = now.year();
-        const gregorianDate = `${dayOfWeek}، ${dayOfMonth} ${monthOfYear} ${year}`;
-
-
-        gregorianDateElement.textContent = `${gregorianDate}`;
-    }
-
-    getArabicDate();
-});
-
-	</script>
-
-	
+        </table></div></section>
+<section id="faq"><h2>أسئلة شائعة عن مواقيت الصلاة في حفر الباطن</h2><!--FAQ:START--><details><summary>متى أذان الفجر في حفر الباطن اليوم؟</summary><p>يؤذَّن للفجر في حفر الباطن اليوم 1 ديسمبر 2026 الساعة 5:05 ص، وتشرق الشمس الساعة 6:31 ص.</p></details><details><summary>متى أذان المغرب في حفر الباطن اليوم؟</summary><p>يؤذَّن للمغرب في حفر الباطن اليوم الساعة 4:59 م، ويؤذَّن للعشاء الساعة 6:29 م.</p></details><details><summary>ما طريقة حساب أوقات الصلاة في هذه الصفحة؟</summary><p>تعتمد الصفحة تقويم أم القرى، وهو التقويم الرسمي في المملكة العربية السعودية. يبدأ الفجر عند زاوية 18.5 درجة تحت الأفق، ويكون العشاء بعد المغرب بتسعين دقيقة، وتصبح المدة مئة وعشرين دقيقة في شهر رمضان.</p></details><!--FAQ:END--></section>
+<section id="nearby"><h2>مدن أخرى في المنطقة الشرقية</h2><ul class="links"><li><a href="/prayer-times-dammam.html">اذان الدمام</a></li><li><a href="/prayer-times-khobar.html">اذان الخبر</a></li><li><a href="/prayer-times-dhahran.html">اذان الظهران</a></li><li><a href="/prayer-times-qatif.html">اذان القطيف</a></li><li><a href="/prayer-times-jubail.html">اذان الجبيل</a></li><li><a href="/prayer-times-alhasa.html">اذان الإحساء</a></li><li><a href="/prayer-times-al-hofuf.html">اذان الهفوف</a></li><li><a href="/prayer-times-al-mubarraz.html">اذان المبرز</a></li><li><a href="/prayer-times-khafji.html">اذان الخفجي</a></li><li><a href="/prayer-times-sihaat.html">اذان سيهات</a></li></ul></section>
+<section id="popular"><h2>أوقات الصلاة في مدن أخرى</h2><ul class="links"><li><a href="/prayer-times-riyadh.html">اذان الرياض</a></li><li><a href="/prayer-times-jeddah.html">اذان جدة</a></li><li><a href="/prayer-times-mecca.html">اذان مكة المكرمة</a></li><li><a href="/prayer-times-al-madina.html">اذان المدينة المنورة</a></li><li><a href="/prayer-times-dammam.html">اذان الدمام</a></li><li><a href="/prayer-times-taif.html">اذان الطائف</a></li><li><a href="/prayer-times-buraydah.html">اذان بريدة</a></li><li><a href="/prayer-times-tabuk.html">اذان تبوك</a></li><li><a href="/prayer-times-khobar.html">اذان الخبر</a></li><li><a href="/prayer-times-abha.html">اذان أبها</a></li><li><a href="/prayer-times-hail.html">اذان حائل</a></li><li><a href="/prayer-times-jazan.html">اذان جازان</a></li></ul></section>
+<script>(function(){var rows=document.querySelectorAll('[data-prayer]');if(!rows.length)return;
+function p(r){return new Date(r.getAttribute('data-t')).getTime();}
+function tick(){var now=Date.now(),nx=null;for(var i=0;i<rows.length;i++){if(p(rows[i])>now){nx=rows[i];break;}}
+var el=document.getElementById('next-prayer');if(!el)return;if(!nx){el.textContent='انتهت صلوات اليوم، أوقات الغد تظهر بعد منتصف الليل';return;}
+rows.forEach(function(r){r.classList.remove('is-next');});nx.classList.add('is-next');
+var s=Math.max(0,Math.floor((p(nx)-now)/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60);
+function pl(n,f){if(n===1)return f[0];if(n===2)return f[1];if(n>=3&&n<=10)return n+' '+f[2];return n+' '+f[0];}
+function du(n){if(n===1)return 'دقيقة';if(n===2)return 'دقيقتين';if(n>=3&&n<=10)return n+' دقائق';return n+' دقيقة';}
+var txt='الصلاة القادمة: '+nx.getAttribute('data-name')+' بعد ';
+if(h===0){el.textContent=txt+du(m);return;}
+el.textContent=txt+pl(h,['ساعة','ساعتين','ساعات'])+(m?' و'+du(m):'');}
+tick();setInterval(tick,30000);})();</script>
+</main>
+<footer class="site-footer"><nav aria-label="روابط التذييل"><a href="/">الرئيسية</a><a href="/prayer-times-saudi-arabia.html">مواقيت اليوم في السعودية</a><a href="/blog.html">المدونة</a><a href="/privacy-policy.html">سياسة الخصوصية</a><a href="/terms-of-use.html">شروط الاستخدام</a></nav><p>&copy; 2026 مواقيت الصلاة. جميع الحقوق محفوظة.</p></footer>
 </body>
 </html>

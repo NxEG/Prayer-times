@@ -1,0 +1,506 @@
+{
+ "aba-al-subban": {
+  "name": "اباء الصبان",
+  "en": "Abaa As Sabban",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة حائل"
+ },
+ "abha": {
+  "name": "أبها",
+  "en": "Abha",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة عسير"
+ },
+ "abu-arish": {
+  "name": "أبو عريش",
+  "en": "Abu Arish",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة جازان"
+ },
+ "abu-dabaa": {
+  "name": "ابوضباع",
+  "en": "Abu Dhiba",
+  "country": "SA",
+  "addr": null,
+  "region": null
+ },
+ "abu-hadriyah": {
+  "name": "أبو حدرية",
+  "en": "Abu Hadriyah",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "abyar-al-mashi": {
+  "name": "ابيار الماشي",
+  "en": "Abyar Al Mashi",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة مكة المكرمة"
+ },
+ "abyar-ali": {
+  "name": "أبيار علي",
+  "en": "Abyar Ali",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة المدينة المنورة"
+ },
+ "afeef": {
+  "name": "عفيف",
+  "en": "Afif",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الرياض"
+ },
+ "al-ahmar": {
+  "name": "الأحمر",
+  "en": "Al Ahmar",
+  "country": "SA",
+  "addr": null,
+  "region": null
+ },
+ "al-ajfar": {
+  "name": "الأجفر",
+  "en": "Al Ajfar",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة حائل"
+ },
+ "al-akhal": {
+  "name": "الاكحل",
+  "en": "Al Akhal",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة المدينة المنورة"
+ },
+ "al-amlah": {
+  "name": "الأملح",
+  "en": "Al Amlah",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة مكة المكرمة"
+ },
+ "al-artawi": {
+  "name": "الأرطاوي",
+  "en": "Al Artawi",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الرياض"
+ },
+ "al-artawiyah": {
+  "name": "الأرطاوية",
+  "en": "Al Artawiyah",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الرياض"
+ },
+ "al-asamir": {
+  "name": "الأسامر",
+  "en": "Al Asamir",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة القصيم"
+ },
+ "al-bahah": {
+  "name": "الباحة",
+  "en": "Al Bahah",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الباحة"
+ },
+ "al-dawadimi": {
+  "name": "الدوادمي",
+  "en": "Al Dawadmi",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الرياض"
+ },
+ "al-hofuf": {
+  "name": "الهفوف",
+  "en": "Al Hofuf",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "al-ithnain": {
+  "name": "الاثنين",
+  "en": "Al Ithnayn",
+  "country": "SA",
+  "addr": "Al Ithnain, Saudi Arabia",
+  "region": "منطقة عسير"
+ },
+ "al-madhnab": {
+  "name": "المذنب",
+  "en": "Al Midhnab",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة القصيم"
+ },
+ "al-madina": {
+  "name": "المدينة المنورة",
+  "en": "Medina",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة المدينة المنورة"
+ },
+ "al-mubarraz": {
+  "name": "المبرز",
+  "en": "Al Mubarraz",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "al-qurayyat": {
+  "name": "القريات",
+  "en": "Al Qurayyat",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الجوف"
+ },
+ "al-rass-al-qassim": {
+  "name": "الرس القصيم",
+  "en": "Al Rass",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة القصيم"
+ },
+ "al-ula": {
+  "name": "العلا",
+  "en": "Al Ula",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة المدينة المنورة"
+ },
+ "alaflaj": {
+  "name": "الأفلاج",
+  "en": "Al Aflaj",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الرياض"
+ },
+ "alhasa": {
+  "name": "الإحساء",
+  "en": "Al Ahsa",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "alqaysumah": {
+  "name": "القيصومة",
+  "en": "Qaisumah",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "artawi-al-raqas": {
+  "name": "ارطاوي الرقاص",
+  "en": "Artawee Al Raqas",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الرياض"
+ },
+ "ayyuj": {
+  "name": "أعيوج",
+  "en": "Ayyuj",
+  "country": "SA",
+  "addr": "Ayyuj, Saudi Arabia",
+  "region": null
+ },
+ "bisha": {
+  "name": "بيشة",
+  "en": "Bisha",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة عسير"
+ },
+ "buraydah": {
+  "name": "بريدة",
+  "en": "Buraydah",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة القصيم"
+ },
+ "dammam": {
+  "name": "الدمام",
+  "en": "Dammam",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "dhahran": {
+  "name": "الظهران",
+  "en": "Dhahran",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "duba": {
+  "name": "ضباء",
+  "en": "Duba",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة تبوك"
+ },
+ "dumat-al-jandal": {
+  "name": "دومة الجندل",
+  "en": "Dawmat al Jandal",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الجوف"
+ },
+ "hafar-al-batin": {
+  "name": "حفر الباطن",
+  "en": "Hafr Al Batin",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "hail": {
+  "name": "حائل",
+  "en": "Hail",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة حائل"
+ },
+ "ibdah": {
+  "name": "إبضة",
+  "en": "Ibda",
+  "country": "SA",
+  "addr": "Ibdah, Saudi Arabia",
+  "region": "منطقة حائل"
+ },
+ "ibn-ayesh": {
+  "name": "ابن عائش",
+  "en": "Ibn Aish",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الحدود الشمالية"
+ },
+ "ibn-sharar": {
+  "name": "ابن شرار",
+  "en": "Ibn Sharar",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "ibn-sharim": {
+  "name": "ابن شريم",
+  "en": "Ibn Shuraym",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الحدود الشمالية"
+ },
+ "ithrah": {
+  "name": "إثرة",
+  "en": "Ithrah",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الجوف"
+ },
+ "jazan": {
+  "name": "جازان",
+  "en": "Jazan",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة جازان"
+ },
+ "jeddah": {
+  "name": "جدة",
+  "en": "Jeddah",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة مكة المكرمة"
+ },
+ "jubail": {
+  "name": "الجبيل",
+  "en": "Jubail",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "khafji": {
+  "name": "الخفجي",
+  "en": "Khafji",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "khamis-mushayt": {
+  "name": "خميس مشيط",
+  "en": "Khamis Mushait",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة عسير"
+ },
+ "kharj": {
+  "name": "الخرج",
+  "en": "Al Kharj",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الرياض"
+ },
+ "khobar": {
+  "name": "الخبر",
+  "en": "Khobar",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "layth": {
+  "name": "الليث",
+  "en": "Al Lith",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة مكة المكرمة"
+ },
+ "mecca": {
+  "name": "مكة المكرمة",
+  "en": "Mecca",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة مكة المكرمة"
+ },
+ "muhayil": {
+  "name": "محايل",
+  "en": "Muhayil",
+  "country": "SA",
+  "addr": "Muhayil, Saudi Arabia",
+  "region": "منطقة عسير"
+ },
+ "najran": {
+  "name": "نجران",
+  "en": "Najran",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة نجران"
+ },
+ "qatif": {
+  "name": "القطيف",
+  "en": "Qatif",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "rafaah": {
+  "name": "رفحاء",
+  "en": "Rafha",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الحدود الشمالية"
+ },
+ "riyadh": {
+  "name": "الرياض",
+  "en": "Riyadh",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الرياض"
+ },
+ "sakaka": {
+  "name": "سكاكا",
+  "en": "Sakaka",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الجوف"
+ },
+ "sharurah": {
+  "name": "شرورة",
+  "en": "Sharurah",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة نجران"
+ },
+ "sihaat": {
+  "name": "سيهات",
+  "en": "Saihat",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "tabarjal": {
+  "name": "طبرجل",
+  "en": "Tabarjal",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الجوف"
+ },
+ "tabuk": {
+  "name": "تبوك",
+  "en": "Tabuk",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة تبوك"
+ },
+ "taif": {
+  "name": "الطائف",
+  "en": "Taif",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة مكة المكرمة"
+ },
+ "um-ashr": {
+  "name": "أم عشر",
+  "en": "Um Ashar",
+  "country": "SA",
+  "addr": null,
+  "region": "المنطقة الشرقية"
+ },
+ "um-ghour": {
+  "name": "أم غور",
+  "en": "Um Ghor",
+  "country": "SA",
+  "addr": "Um Ghour, Saudi Arabia",
+  "region": "المنطقة الشرقية"
+ },
+ "um-ramah": {
+  "name": "أم رضمة",
+  "en": "Um Ramah",
+  "country": "SA",
+  "addr": "Umm Ramah, Saudi Arabia",
+  "region": null
+ },
+ "um-rujum": {
+  "name": "أم رجوم",
+  "en": "Um Rujum",
+  "country": "SA",
+  "addr": null,
+  "region": null
+ },
+ "um-zarb": {
+  "name": "أم زرب",
+  "en": "Um Zarb",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة المدينة المنورة"
+ },
+ "unaizah": {
+  "name": "عنيزة",
+  "en": "Oonayzah",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة القصيم"
+ },
+ "uzlu": {
+  "name": "الزلفي",
+  "en": "Az Zulfi",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة الرياض"
+ },
+ "yanbu": {
+  "name": "ينبع",
+  "en": "Yanbu",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة المدينة المنورة"
+ },
+ "umluj": {
+  "name": "أملج",
+  "en": "Umluj",
+  "country": "SA",
+  "addr": null,
+  "region": "منطقة تبوك"
+ }
+}
