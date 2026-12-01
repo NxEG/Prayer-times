@@ -80,3 +80,13 @@ article h2,article h3{color:var(--terra-d)}
 .more .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 24px;border:2px solid var(--green);border-radius:999px;color:var(--green);text-decoration:none;font-weight:700;background:transparent}
 .more .btn:hover{background:var(--green);color:var(--cream)}
 @media(max-width:480px){table tr.is-next th,table tr.is-next td{color:var(--cream)}table tr.is-next td::before{color:var(--cream);opacity:.85}}
+
+/* images never exceed their container (fixes sideways scroll on phones) */
+img{max-width:100%;height:auto}
+/* article cards inside city pages (pages that load only site.css); zero specificity so pt-theme.css wins where it is loaded */
+:where(.related-articles) .posts{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+:where(.related-articles) .post{min-width:0}
+:where(.related-articles) .post>a{display:block;color:inherit;text-decoration:none}
+:where(.related-articles) .post img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:12px}
+:where(.related-articles) .post h2{font-size:1.05rem;margin:.6rem 0 .3rem}
+:where(.related-articles) .post p{margin:0 0 .5rem}
