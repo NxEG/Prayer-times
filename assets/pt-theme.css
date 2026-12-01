@@ -171,3 +171,60 @@ textarea,input,select,button{font-family:inherit}
 .site-footer .fc a{display:flex;align-items:center}
 .site-footer nav a{display:inline-flex}
 select{text-overflow:ellipsis;min-height:44px;padding-inline:12px}
+
+/* ===== site-wide fixes 2026-12-01 (appended by task agent; do not overwrite) ===== */
+main>article>h1:first-child,main h1:first-child{margin-top:.6rem}
+main,article,section,[id]{scroll-margin-top:96px}
+html{scroll-padding-top:96px}
+.more-cities{margin-top:1rem}.more-cities summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;color:var(--terra-d)}
+.more-cities ul{columns:2;column-gap:18px;padding:0;list-style:none}.more-cities li{break-inside:avoid}
+.more-cities a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:520px){.more-cities ul{columns:1}}
+.site-footer .fg{min-width:0}.site-footer .fg>*,.site-footer .fc{min-width:0;overflow-wrap:anywhere}
+@media(max-width:700px){.site-footer .fg{grid-template-columns:1fr!important}.site-footer .fc.rg{columns:1;grid-template-columns:1fr!important}}
+@media(max-width:560px){.hero-grid{grid-template-columns:1fr}.hero-photo{max-width:260px;margin-inline:auto}}
+/* ===== end site-wide fixes ===== */
+
+/* ===== QA round 2 (2026-12-01, task agent) ===== */
+/* prominent prayer times in the daily card */
+#today .table-wrap td{font-size:1.65rem;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
+#today .table-wrap td time{font-weight:800}
+#today .table-wrap th[scope=row]{font-size:1.05rem}
+@media(max-width:480px){
+ #today table tr{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;min-height:56px;padding:8px 16px}
+ #today table tr th{grid-column:auto;text-align:start;padding:0;font-size:1.05rem}
+ #today table tr td{padding:0;text-align:end;font-size:1.65rem;font-weight:800;line-height:1.2}
+ #today table tr.is-next th,#today table tr.is-next td{color:#fff}
+ /* multi-time cards: labels above times, bolder times */
+ table tr td[data-l]{font-size:1.02rem;font-weight:700;color:var(--ink)}
+ table tr td[data-l]::before{font-size:.72rem;color:#6b6254;font-weight:600}
+}
+/* home photo: full card width with caption */
+.hero-photo{margin:0;background:var(--cream);border:1px solid #e6d3ac;border-radius:22px;box-shadow:var(--sh);overflow:hidden;max-width:none!important}
+.hero-photo img{display:block;width:100%!important;height:auto;aspect-ratio:5/3;object-fit:cover;border-radius:0!important;border:0!important}
+.hero-photo figcaption{padding:10px 16px;font-size:.95rem;color:var(--muted);text-align:center}
+/* breadcrumb: one line, ellipsis on last item */
+.breadcrumb ol{display:flex;flex-wrap:nowrap;min-width:0;margin:0;padding:0;list-style:none}
+.breadcrumb li{flex:0 0 auto;white-space:nowrap}
+.breadcrumb li:last-child{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+/* link chips 44px */
+ul.links{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:.8rem 0}
+ul.links li a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #e6d3ac;border-radius:99px;background:#fffaf0}
+.more-cities ul.links li a{border:0;background:none;padding:0}
+/* ===== end QA round 2 ===== */
+/* QA round 2b */
+.table-wrap tr.is-next th,.table-wrap tr.is-next td,.table-wrap tbody tr.is-next th[scope=row]{background:var(--terra)!important;color:#fff!important}
+@media(min-width:861px){section>.city-photo:not(.hero-photo) img,.city-photo:not(.hero-photo) img{max-height:420px;width:100%;object-fit:cover}}
+/* QA round 3 */
+html:has(link[rel=canonical][href*="/blog/article-"]) main>article{max-width:760px;margin-inline:auto}
+html:has(link[rel=canonical][href*="/blog/article-"]) main>article>img:first-of-type{width:100%;height:auto;border-radius:22px;aspect-ratio:1200/630;object-fit:cover}
+.breadcrumb li:last-child{display:block;line-height:32px;white-space:nowrap}
+.breadcrumb li:not(:last-child){flex:0 0 auto}
+/* QA round 4 */
+.city-photo:not(.hero-photo){text-align:center}
+.city-photo:not(.hero-photo) img,section>.city-photo:not(.hero-photo) img{display:block;margin-inline:auto;width:auto!important;max-width:min(100%,500px);height:auto;max-height:none!important;object-fit:contain}
+.breadcrumb ol{align-items:center}
+.breadcrumb li{display:flex;align-items:center;min-height:32px;line-height:32px}
+.breadcrumb li:last-child{display:block}
+.breadcrumb li a{line-height:32px}
+/* end QA round 4 */

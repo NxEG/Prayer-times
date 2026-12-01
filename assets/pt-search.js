@@ -12,3 +12,4 @@ q.addEventListener('input',function(){load(render)});
 q.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){e.preventDefault();mark(act+1)}else if(e.key==='ArrowUp'){e.preventDefault();mark(act-1)}else if(e.key==='Enter'){var a=ul.querySelector('li.on a')||ul.querySelector('li[role=option] a');if(a){e.preventDefault();location.href=a.href}}else if(e.key==='Escape'){q.value='';ul.hidden=true;q.blur()}});
 document.addEventListener('click',function(e){if(!f.contains(e.target))ul.hidden=true});
 document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'){e.preventDefault();q.focus()}})})();
+;(function(){try{if(window.matchMedia&&matchMedia('(hover:none)').matches){document.querySelectorAll('input[placeholder]').forEach(function(i){i.placeholder=i.placeholder.replace(/\s*\(\s*\/\s*\)\s*/,'').trim()})}}catch(e){}})();
