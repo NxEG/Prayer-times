@@ -4,7 +4,7 @@
 # Fetches the current month from Aladhan (calendarByCity, method 4 = Umm al-Qura)
 # and rewrites the marked blocks in the static pages, then the workflow commits.
 # No secrets needed: read-only public API + GITHUB_TOKEN for the push.
-import json, os, re, sys, time, urllib.request, urllib.parse, datetime
+import json, os, re, sys, time, hashlib, urllib.request, urllib.parse, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 META = json.load(open(os.path.join(ROOT, "scripts", "cities-meta.json"), encoding="utf-8"))
@@ -13,6 +13,90 @@ TODAY = NOW.date()
 ARM = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"]
 KEYS = ("Fajr","Sunrise","Dhuhr","Asr","Maghrib","Isha")
 AR = {"Fajr":"الفجر","Sunrise":"الشروق","Dhuhr":"الظهر","Asr":"العصر","Maghrib":"المغرب","Isha":"العشاء"}
+
+
+# ---- local Umm al-Qura calculation (one path; verified against the official table) ----
+# Port of the imsakiya script served on ramadan-imsakiya.html: Fajr 18.5 deg, Isha Maghrib+90
+# (Maghrib+120 during Ramadan), Asr at shadow = 1x + noon shadow.
+import math
+
+def _rad(d): return d * math.pi / 180.0
+def _deg(r): return r * 180.0 / math.pi
+
+def _jd(y, m, d):
+    if m <= 2:
+        y -= 1; m += 12
+    A = y // 100; B = 2 - A + A // 4
+    return math.floor(365.25 * (y + 4716)) + math.floor(30.6001 * (m + 1)) + d + B - 1524.5
+
+def _sun(J):
+    D = J - 2451545.0
+    g = (357.529 + 0.98560028 * D) % 360
+    q = (280.459 + 0.98564736 * D) % 360
+    L = (q + 1.915 * math.sin(_rad(g)) + 0.020 * math.sin(_rad(2 * g))) % 360
+    e = 23.439 - 0.00000036 * D
+    RA = _deg(math.atan2(math.cos(_rad(e)) * math.sin(_rad(L)), math.cos(_rad(L)))) / 15
+    RA = ((RA % 24) + 24) % 24
+    dec = _deg(math.asin(math.sin(_rad(e)) * math.sin(_rad(L))))
+    EqT = q / 15 - RA
+    EqT = ((EqT + 12) % 24 + 24) % 24 - 12
+    return {"dec": dec, "eqt": EqT}
+
+def _times(y, m, d, lat, lon, tz):
+    noon = _jd(y, m, d) + 0.5
+    s0 = _sun(noon)
+    dhuhr = 12 + tz - lon / 15 - s0["eqt"]
+    def at(angle, direction):
+        t = dhuhr
+        for _ in range(3):
+            sv = _jd(y, m, d) + t / 24 - tz / 24
+            sd = _sun(sv)
+            cosH = (-math.sin(_rad(angle)) - math.sin(_rad(lat)) * math.sin(_rad(sd["dec"]))) / (math.cos(_rad(lat)) * math.cos(_rad(sd["dec"])))
+            if cosH > 1 or cosH < -1:
+                return None
+            t = dhuhr + direction * _deg(math.acos(cosH)) / 15
+        return t
+    fajr = at(18.5, -1); sunrise = at(0.833, -1); maghrib = at(0.833, 1)
+    sa = _sun(_jd(y, m, d) + dhuhr / 24 - tz / 24)
+    alt = _deg(math.atan(1 / (1 + math.tan(_rad(abs(lat - sa["dec"]))))))
+    asr = dhuhr
+    for _ in range(3):
+        sv = _jd(y, m, d) + asr / 24 - tz / 24
+        sd = _sun(sv)
+        cosH = (math.sin(_rad(alt)) - math.sin(_rad(lat)) * math.sin(_rad(sd["dec"]))) / (math.cos(_rad(lat)) * math.cos(_rad(sd["dec"])))
+        asr = dhuhr + _deg(math.acos(cosH)) / 15
+    return {"fajr": fajr, "sunrise": sunrise, "dhuhr": dhuhr, "asr": asr, "maghrib": maghrib}
+
+def _hm(t, add=0):
+    if t is None: return "--:--"
+    t += (add or 0) / 60.0
+    tot = int(round(t * 60)) % 1440
+    return "%02d:%02d" % (tot // 60, tot % 60)
+
+def _aladhan_dates(y, m):
+    """Hijri/gregorian day mapping only. Times are never taken from the API."""
+    url = ("https://api.aladhan.com/v1/calendar/%d/%d?latitude=24.67&longitude=46.69&method=4&timezonestring=Asia/Riyadh" % (y, m))
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=30) as r:
+                return json.load(r)["data"]
+        except Exception as e:
+            print("retry dates", e); time.sleep(3)
+    raise SystemExit("date source failed")
+
+def city_days(c, y, m, dates):
+    lat, lon = c.get("lat"), c.get("lon")
+    if lat is None or lon is None:
+        raise SystemExit("no coordinates for " + str(c.get("name")))
+    out = []
+    for dm in dates:
+        day = int(dm["date"]["gregorian"]["day"])
+        t = _times(y, m, day, lat, lon, 3)
+        ramadan = int(dm["date"]["hijri"]["month"]["number"]) == 9
+        tm = {"Fajr": _hm(t["fajr"]), "Sunrise": _hm(t["sunrise"]), "Dhuhr": _hm(t["dhuhr"]),
+              "Asr": _hm(t["asr"]), "Maghrib": _hm(t["maghrib"]), "Isha": _hm(t["maghrib"], 120 if ramadan else 90)}
+        out.append({"date": dm["date"], "timings": tm})
+    return out
 
 def fetch(slug, c):
     base = "https://api.aladhan.com/v1/calendarByCity/%d/%d?country=%s&method=4" % (TODAY.year, TODAY.month, urllib.parse.quote(c.get("country") or "SA"))
@@ -40,13 +124,14 @@ def f12(hhmm):
 
 def mins(t): return int(t[:2])*60 + int(t[3:5])
 
+DATES = _aladhan_dates(TODAY.year, TODAY.month)
+PRE = {fn: hashlib.sha256(open(os.path.join(ROOT, fn), "rb").read()).hexdigest() for fn in os.listdir(ROOT) if fn.endswith(".html")}
 DATA = {}
 for slug, c in META.items():
-    days = fetch(slug, c)
+    days = city_days(c, TODAY.year, TODAY.month, DATES)
     td = days[TODAY.day-1]
-    DATA[slug] = {"t": {k: td["timings"][k][:5] for k in KEYS}, "days": days,
+    DATA[slug] = {"t": {k: td["timings"][k] for k in KEYS}, "days": days,
                   "hijri": td["date"]["hijri"], "wd": td["date"]["hijri"]["weekday"]["ar"]}
-    time.sleep(0.4)
 greg = "%d %s %d" % (TODAY.day, ARM[TODAY.month-1], TODAY.year)
 iso = TODAY.isoformat()
 HJ = DATA["riyadh"]["hijri"]; WD = DATA["riyadh"]["wd"]
@@ -207,11 +292,25 @@ for fn in os.listdir(ROOT):
     s2 = re.sub(r'"dateModified":"\d{4}-\d{2}-\d{2}"', '"dateModified":"%s"' % iso, s2)
     open(p, "w", encoding="utf-8").write(s2)
 
-# sitemap lastmod for daily pages
-for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml"):
+# sitemap lastmod: only URLs whose page content actually changed in this run
+changed_files = set()
+for fn in os.listdir(ROOT):
+    if not fn.endswith(".html"): continue
+    h = hashlib.sha256(open(os.path.join(ROOT, fn), "rb").read()).hexdigest()
+    if PRE.get(fn) != h:
+        changed_files.add(fn)
+for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "articles.xml"):
     p = os.path.join(ROOT, sm)
-    if os.path.exists(p):
-        s = open(p, encoding="utf-8").read()
-        s = re.sub(r"<lastmod>\d{4}-\d{2}-\d{2}</lastmod>", "<lastmod>%s</lastmod>" % iso, s)
-        open(p, "w", encoding="utf-8").write(s)
+    if not os.path.exists(p): continue
+    s = open(p, encoding="utf-8").read()
+    def stamp(m):
+        block = m.group(0)
+        loc = re.search(r"<loc>([^<]*)</loc>", block)
+        if not loc: return block
+        fn = loc.group(1).rstrip("/").split("/")[-1] or "index.html"
+        if fn not in changed_files: return block
+        return re.sub(r"<lastmod>\d{4}-\d{2}-\d{2}</lastmod>", "<lastmod>%s</lastmod>" % iso, block)
+    s = re.sub(r"<url>.*?</url>", stamp, s, flags=re.S)
+    open(p, "w", encoding="utf-8").write(s)
+print("lastmod stamped for", len(changed_files), "changed pages")
 print("done", iso)

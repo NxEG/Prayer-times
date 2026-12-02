@@ -228,3 +228,7 @@ html:has(link[rel=canonical][href*="/blog/article-"]) main>article>img:first-of-
 .breadcrumb li:last-child{display:block}
 .breadcrumb li a{line-height:32px}
 /* end QA round 4 */
+
+/* ramadan print header */
+.print-head{display:none}
+@media print{.print-head{display:block!important;font-size:14pt;font-weight:700;margin:0 0 10px;padding-bottom:4px;border-bottom:1px solid #000}}
