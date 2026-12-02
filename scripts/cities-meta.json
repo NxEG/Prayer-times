@@ -1,650 +1,650 @@
 {
- "aba-al-subban": {
-  "name": "اباء الصبان",
-  "en": "Abaa As Sabban",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة حائل",
-  "lat": 25.7322,
-  "lon": 40.4414
- },
- "abha": {
-  "name": "أبها",
-  "en": "Abha",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة عسير",
-  "lat": 18.22,
-  "lon": 42.51
- },
- "abu-arish": {
-  "name": "أبو عريش",
-  "en": "Abu Arish",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة جازان",
-  "lat": 16.97,
-  "lon": 42.83
- },
- "abu-dabaa": {
-  "name": "ابوضباع",
-  "en": "Abu Dhiba",
-  "country": "SA",
-  "addr": null,
-  "region": null,
-  "lat": 23.2036617,
-  "lon": 39.5487316
- },
- "abu-hadriyah": {
-  "name": "أبو حدرية",
-  "en": "Abu Hadriyah",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 27.352489,
-  "lon": 48.9405209
- },
- "abyar-al-mashi": {
-  "name": "ابيار الماشي",
-  "en": "Abyar Al Mashi",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة مكة المكرمة",
-  "lat": 24.217,
-  "lon": 39.55
- },
- "abyar-ali": {
-  "name": "أبيار علي",
-  "en": "Abyar Ali",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة المدينة المنورة",
-  "lat": 24.4136,
-  "lon": 39.5455
- },
- "afeef": {
-  "name": "عفيف",
-  "en": "Afif",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الرياض",
-  "lat": 23.91,
-  "lon": 42.92
- },
- "al-ahmar": {
-  "name": "الأحمر",
-  "en": "Al Ahmar",
-  "country": "SA",
-  "addr": null,
-  "region": null,
-  "lat": 22.4328922,
-  "lon": 46.1804618
- },
- "al-ajfar": {
-  "name": "الأجفر",
-  "en": "Al Ajfar",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة حائل",
-  "lat": 27.4741,
-  "lon": 42.9928
- },
- "al-akhal": {
-  "name": "الاكحل",
-  "en": "Al Akhal",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة المدينة المنورة",
-  "lat": 23.3000429,
-  "lon": 39.8476236
- },
- "al-amlah": {
-  "name": "الأملح",
-  "en": "Al Amlah",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة مكة المكرمة",
-  "lat": 21.166584,
-  "lon": 42.7100546
- },
- "al-artawi": {
-  "name": "الأرطاوي",
-  "en": "Al Artawi",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الرياض",
-  "lat": 25.3787739,
-  "lon": 44.4960179
- },
- "al-artawiyah": {
-  "name": "الأرطاوية",
-  "en": "Al Artawiyah",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الرياض",
-  "lat": 26.5017588,
-  "lon": 45.3463405
- },
- "al-asamir": {
-  "name": "الأسامر",
-  "en": "Al Asamir",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة القصيم",
-  "lat": 25.64,
-  "lon": 43.22
- },
- "al-bahah": {
-  "name": "الباحة",
-  "en": "Al Bahah",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الباحة",
-  "lat": 20.01,
-  "lon": 41.47
- },
- "al-dawadimi": {
-  "name": "الدوادمي",
-  "en": "Al Dawadmi",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الرياض",
-  "lat": 24.5,
-  "lon": 44.38
- },
- "al-hofuf": {
-  "name": "الهفوف",
-  "en": "Al Hofuf",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 25.408,
-  "lon": 49.6132
- },
- "al-ithnain": {
-  "name": "الاثنين",
-  "en": "Al Ithnayn",
-  "country": "SA",
-  "addr": "Al Ithnain, Saudi Arabia",
-  "region": "منطقة عسير",
-  "lat": 18.0313,
-  "lon": 42.754
- },
- "al-madhnab": {
-  "name": "المذنب",
-  "en": "Al Midhnab",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة القصيم",
-  "lat": 25.87,
-  "lon": 44.21
- },
- "al-madina": {
-  "name": "المدينة المنورة",
-  "en": "Medina",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة المدينة المنورة",
-  "lat": 24.54,
-  "lon": 39.63
- },
- "al-mubarraz": {
-  "name": "المبرز",
-  "en": "Al Mubarraz",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 25.405807,
-  "lon": 49.548469
- },
- "al-qurayyat": {
-  "name": "القريات",
-  "en": "Al Qurayyat",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الجوف",
-  "lat": 31.33,
-  "lon": 37.34
- },
- "al-rass-al-qassim": {
-  "name": "الرس القصيم",
-  "en": "Al Rass",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة القصيم",
-  "lat": 25.867,
-  "lon": 43.5
- },
- "al-ula": {
-  "name": "العلا",
-  "en": "Al Ula",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة المدينة المنورة",
-  "lat": 26.55,
-  "lon": 37.96
- },
- "alaflaj": {
-  "name": "الأفلاج",
-  "en": "Al Aflaj",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الرياض",
-  "lat": 22.22,
-  "lon": 46.656
- },
- "alhasa": {
-  "name": "الإحساء",
-  "en": "Al Ahsa",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 24.1389,
-  "lon": 49.4277
- },
- "alqaysumah": {
-  "name": "القيصومة",
-  "en": "Qaisumah",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 28.3056714,
-  "lon": 46.1201776
- },
- "artawi-al-raqas": {
-  "name": "ارطاوي الرقاص",
-  "en": "Artawee Al Raqas",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الرياض",
-  "lat": 25.0653984,
-  "lon": 44.7029603
- },
- "ayyuj": {
-  "name": "أعيوج",
-  "en": "Ayyuj",
-  "country": "SA",
-  "addr": "Ayyuj, Saudi Arabia",
-  "region": null,
-  "lat": 28.8175,
-  "lon": 44.0413
- },
- "bisha": {
-  "name": "بيشة",
-  "en": "Bisha",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة عسير",
-  "lat": 20.0,
-  "lon": 42.6
- },
- "buraydah": {
-  "name": "بريدة",
-  "en": "Buraydah",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة القصيم",
-  "lat": 26.35,
-  "lon": 43.96
- },
- "dammam": {
-  "name": "الدمام",
-  "en": "Dammam",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 26.44,
-  "lon": 50.1
- },
- "dhahran": {
-  "name": "الظهران",
-  "en": "Dhahran",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 26.239291,
-  "lon": 50.040259
- },
- "duba": {
-  "name": "ضباء",
-  "en": "Duba",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة تبوك",
-  "lat": 27.35,
-  "lon": 35.69
- },
- "dumat-al-jandal": {
-  "name": "دومة الجندل",
-  "en": "Dawmat al Jandal",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الجوف",
-  "lat": 29.81,
-  "lon": 39.87
- },
- "hafar-al-batin": {
-  "name": "حفر الباطن",
-  "en": "Hafr Al Batin",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 28.4,
-  "lon": 45.97
- },
- "hail": {
-  "name": "حائل",
-  "en": "Hail",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة حائل",
-  "lat": 27.52,
-  "lon": 41.7
- },
- "ibdah": {
-  "name": "إبضة",
-  "en": "Ibda",
-  "country": "SA",
-  "addr": "Ibdah, Saudi Arabia",
-  "region": "منطقة حائل",
-  "lat": 26.9653478,
-  "lon": 42.3483313
- },
- "ibn-ayesh": {
-  "name": "ابن عائش",
-  "en": "Ibn Aish",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الحدود الشمالية",
-  "lat": 30.2996,
-  "lon": 42.3496
- },
- "ibn-sharar": {
-  "name": "ابن شرار",
-  "en": "Ibn Sharar",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 27.8285578,
-  "lon": 46.4152785
- },
- "ibn-sharim": {
-  "name": "ابن شريم",
-  "en": "Ibn Shuraym",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الحدود الشمالية",
-  "lat": 29.9490456,
-  "lon": 43.36566639999999
- },
- "ithrah": {
-  "name": "إثرة",
-  "en": "Ithrah",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الجوف",
-  "lat": 31.3859799,
-  "lon": 37.62402420000001
- },
- "jazan": {
-  "name": "جازان",
-  "en": "Jazan",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة جازان",
-  "lat": 16.89,
-  "lon": 42.54
- },
- "jeddah": {
-  "name": "جدة",
-  "en": "Jeddah",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة مكة المكرمة",
-  "lat": 21.5,
-  "lon": 39.17
- },
- "jubail": {
-  "name": "الجبيل",
-  "en": "Jubail",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 27.0,
-  "lon": 49.66
- },
- "khafji": {
-  "name": "الخفجي",
-  "en": "Khafji",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 28.42,
-  "lon": 48.49
- },
- "khamis-mushayt": {
-  "name": "خميس مشيط",
-  "en": "Khamis Mushait",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة عسير",
-  "lat": 18.31,
-  "lon": 42.73
- },
- "kharj": {
-  "name": "الخرج",
-  "en": "Al Kharj",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الرياض",
-  "lat": 24.15,
-  "lon": 47.32
- },
- "khobar": {
-  "name": "الخبر",
-  "en": "Khobar",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 26.26,
-  "lon": 50.21
- },
- "layth": {
-  "name": "الليث",
-  "en": "Al Lith",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة مكة المكرمة",
-  "lat": 20.15,
-  "lon": 40.28
- },
- "mecca": {
-  "name": "مكة المكرمة",
-  "en": "Mecca",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة مكة المكرمة",
-  "lat": 21.426666,
-  "lon": 39.831666
- },
- "muhayil": {
-  "name": "محايل",
-  "en": "Muhayil",
-  "country": "SA",
-  "addr": "Muhayil, Saudi Arabia",
-  "region": "منطقة عسير",
-  "lat": 18.55,
-  "lon": 42.05
- },
- "najran": {
-  "name": "نجران",
-  "en": "Najran",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة نجران",
-  "lat": 17.52,
-  "lon": 44.2
- },
- "qatif": {
-  "name": "القطيف",
-  "en": "Qatif",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 26.56,
-  "lon": 50.0
- },
- "rafaah": {
-  "name": "رفحاء",
-  "en": "Rafha",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الحدود الشمالية",
-  "lat": 29.63,
-  "lon": 43.5
- },
- "riyadh": {
-  "name": "الرياض",
-  "en": "Riyadh",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الرياض",
-  "lat": 24.67,
-  "lon": 46.69
- },
- "sakaka": {
-  "name": "سكاكا",
-  "en": "Sakaka",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الجوف",
-  "lat": 29.97,
-  "lon": 40.2
- },
- "sharurah": {
-  "name": "شرورة",
-  "en": "Sharurah",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة نجران",
-  "lat": 17.49,
-  "lon": 47.11
- },
- "sihaat": {
-  "name": "سيهات",
-  "en": "Saihat",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 26.4889047,
-  "lon": 50.0282166
- },
- "tabarjal": {
-  "name": "طبرجل",
-  "en": "Tabarjal",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الجوف",
-  "lat": 30.50098005,
-  "lon": 38.22183997
- },
- "tabuk": {
-  "name": "تبوك",
-  "en": "Tabuk",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة تبوك",
-  "lat": 28.4,
-  "lon": 36.58
- },
- "taif": {
-  "name": "الطائف",
-  "en": "Taif",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة مكة المكرمة",
-  "lat": 21.25,
-  "lon": 40.4
- },
- "um-ashr": {
-  "name": "أم عشر",
-  "en": "Um Ashar",
-  "country": "SA",
-  "addr": null,
-  "region": "المنطقة الشرقية",
-  "lat": 27.7157,
-  "lon": 45.0607
- },
- "um-ghour": {
-  "name": "أم غور",
-  "en": "Um Ghor",
-  "country": "SA",
-  "addr": "Um Ghour, Saudi Arabia",
-  "region": "المنطقة الشرقية",
-  "lat": 27.0678,
-  "lon": 47.0899
- },
- "um-ramah": {
-  "name": "أم رضمة",
-  "en": "Um Ramah",
-  "country": "SA",
-  "addr": "Umm Ramah, Saudi Arabia",
-  "region": null,
-  "lat": 24.6898,
-  "lon": 43.6957
- },
- "um-rujum": {
-  "name": "أم رجوم",
-  "en": "Um Rujum",
-  "country": "SA",
-  "addr": null,
-  "region": null,
-  "lat": 26.1509486,
-  "lon": 46.1589532
- },
- "um-zarb": {
-  "name": "أم زرب",
-  "en": "Um Zarb",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة المدينة المنورة",
-  "lat": 25.635,
-  "lon": 38.4481
- },
- "unaizah": {
-  "name": "عنيزة",
-  "en": "Oonayzah",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة القصيم",
-  "lat": 26.09,
-  "lon": 43.97
- },
- "uzlu": {
-  "name": "الزلفي",
-  "en": "Az Zulfi",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة الرياض",
-  "lat": 26.3,
-  "lon": 44.82
- },
- "yanbu": {
-  "name": "ينبع",
-  "en": "Yanbu",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة المدينة المنورة",
-  "lat": 24.09,
-  "lon": 38.07
- },
- "umluj": {
-  "name": "أملج",
-  "en": "Umluj",
-  "country": "SA",
-  "addr": null,
-  "region": "منطقة تبوك",
-  "lat": 25.03,
-  "lon": 37.26
- }
+  "aba-al-subban": {
+    "name": "اباء الصبان",
+    "en": "Abaa As Sabban",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة حائل",
+    "lat": 25.7322,
+    "lon": 40.4414
+  },
+  "abha": {
+    "name": "أبها",
+    "en": "Abha",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة عسير",
+    "lat": 18.22,
+    "lon": 42.51
+  },
+  "abu-arish": {
+    "name": "أبو عريش",
+    "en": "Abu Arish",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة جازان",
+    "lat": 16.97,
+    "lon": 42.83
+  },
+  "abu-dabaa": {
+    "name": "ابوضباع",
+    "en": "Abu Dhiba",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة المدينة المنورة",
+    "lat": 23.2036617,
+    "lon": 39.5487316
+  },
+  "abu-hadriyah": {
+    "name": "أبو حدرية",
+    "en": "Abu Hadriyah",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 27.352489,
+    "lon": 48.9405209
+  },
+  "abyar-al-mashi": {
+    "name": "ابيار الماشي",
+    "en": "Abyar Al Mashi",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة مكة المكرمة",
+    "lat": 24.217,
+    "lon": 39.55
+  },
+  "abyar-ali": {
+    "name": "أبيار علي",
+    "en": "Abyar Ali",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة المدينة المنورة",
+    "lat": 24.4136,
+    "lon": 39.5455
+  },
+  "afeef": {
+    "name": "عفيف",
+    "en": "Afif",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 23.91,
+    "lon": 42.92
+  },
+  "al-ahmar": {
+    "name": "الأحمر",
+    "en": "Al Ahmar",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 22.4328922,
+    "lon": 46.1804618
+  },
+  "al-ajfar": {
+    "name": "الأجفر",
+    "en": "Al Ajfar",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة حائل",
+    "lat": 27.4741,
+    "lon": 42.9928
+  },
+  "al-akhal": {
+    "name": "الاكحل",
+    "en": "Al Akhal",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة المدينة المنورة",
+    "lat": 23.3000429,
+    "lon": 39.8476236
+  },
+  "al-amlah": {
+    "name": "الأملح",
+    "en": "Al Amlah",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة مكة المكرمة",
+    "lat": 21.166584,
+    "lon": 42.7100546
+  },
+  "al-artawi": {
+    "name": "الأرطاوي",
+    "en": "Al Artawi",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 25.3787739,
+    "lon": 44.4960179
+  },
+  "al-artawiyah": {
+    "name": "الأرطاوية",
+    "en": "Al Artawiyah",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 26.5017588,
+    "lon": 45.3463405
+  },
+  "al-asamir": {
+    "name": "الأسامر",
+    "en": "Al Asamir",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة القصيم",
+    "lat": 25.64,
+    "lon": 43.22
+  },
+  "al-bahah": {
+    "name": "الباحة",
+    "en": "Al Bahah",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الباحة",
+    "lat": 20.01,
+    "lon": 41.47
+  },
+  "al-dawadimi": {
+    "name": "الدوادمي",
+    "en": "Al Dawadmi",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 24.5,
+    "lon": 44.38
+  },
+  "al-hofuf": {
+    "name": "الهفوف",
+    "en": "Al Hofuf",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 25.408,
+    "lon": 49.6132
+  },
+  "al-ithnain": {
+    "name": "الاثنين",
+    "en": "Al Ithnayn",
+    "country": "SA",
+    "addr": "Al Ithnain, Saudi Arabia",
+    "region": "منطقة عسير",
+    "lat": 18.0313,
+    "lon": 42.754
+  },
+  "al-madhnab": {
+    "name": "المذنب",
+    "en": "Al Midhnab",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة القصيم",
+    "lat": 25.87,
+    "lon": 44.21
+  },
+  "al-madina": {
+    "name": "المدينة المنورة",
+    "en": "Medina",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة المدينة المنورة",
+    "lat": 24.54,
+    "lon": 39.63
+  },
+  "al-mubarraz": {
+    "name": "المبرز",
+    "en": "Al Mubarraz",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 25.405807,
+    "lon": 49.548469
+  },
+  "al-qurayyat": {
+    "name": "القريات",
+    "en": "Al Qurayyat",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الجوف",
+    "lat": 31.33,
+    "lon": 37.34
+  },
+  "al-rass-al-qassim": {
+    "name": "الرس القصيم",
+    "en": "Al Rass",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة القصيم",
+    "lat": 25.867,
+    "lon": 43.5
+  },
+  "al-ula": {
+    "name": "العلا",
+    "en": "Al Ula",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة المدينة المنورة",
+    "lat": 26.55,
+    "lon": 37.96
+  },
+  "alaflaj": {
+    "name": "الأفلاج",
+    "en": "Al Aflaj",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 22.22,
+    "lon": 46.656
+  },
+  "alhasa": {
+    "name": "الإحساء",
+    "en": "Al Ahsa",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 24.1389,
+    "lon": 49.4277
+  },
+  "alqaysumah": {
+    "name": "القيصومة",
+    "en": "Qaisumah",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 28.3056714,
+    "lon": 46.1201776
+  },
+  "artawi-al-raqas": {
+    "name": "ارطاوي الرقاص",
+    "en": "Artawee Al Raqas",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 25.0653984,
+    "lon": 44.7029603
+  },
+  "ayyuj": {
+    "name": "أعيوج",
+    "en": "Ayyuj",
+    "country": "SA",
+    "addr": "Ayyuj, Saudi Arabia",
+    "region": "منطقة الحدود الشمالية",
+    "lat": 28.8175,
+    "lon": 44.0413
+  },
+  "bisha": {
+    "name": "بيشة",
+    "en": "Bisha",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة عسير",
+    "lat": 20.0,
+    "lon": 42.6
+  },
+  "buraydah": {
+    "name": "بريدة",
+    "en": "Buraydah",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة القصيم",
+    "lat": 26.35,
+    "lon": 43.96
+  },
+  "dammam": {
+    "name": "الدمام",
+    "en": "Dammam",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 26.44,
+    "lon": 50.1
+  },
+  "dhahran": {
+    "name": "الظهران",
+    "en": "Dhahran",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 26.239291,
+    "lon": 50.040259
+  },
+  "duba": {
+    "name": "ضباء",
+    "en": "Duba",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة تبوك",
+    "lat": 27.35,
+    "lon": 35.69
+  },
+  "dumat-al-jandal": {
+    "name": "دومة الجندل",
+    "en": "Dawmat al Jandal",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الجوف",
+    "lat": 29.81,
+    "lon": 39.87
+  },
+  "hafar-al-batin": {
+    "name": "حفر الباطن",
+    "en": "Hafr Al Batin",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 28.4,
+    "lon": 45.97
+  },
+  "hail": {
+    "name": "حائل",
+    "en": "Hail",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة حائل",
+    "lat": 27.52,
+    "lon": 41.7
+  },
+  "ibdah": {
+    "name": "إبضة",
+    "en": "Ibda",
+    "country": "SA",
+    "addr": "Ibdah, Saudi Arabia",
+    "region": "منطقة حائل",
+    "lat": 26.9653478,
+    "lon": 42.3483313
+  },
+  "ibn-ayesh": {
+    "name": "ابن عائش",
+    "en": "Ibn Aish",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الحدود الشمالية",
+    "lat": 30.2996,
+    "lon": 42.3496
+  },
+  "ibn-sharar": {
+    "name": "ابن شرار",
+    "en": "Ibn Sharar",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 27.8285578,
+    "lon": 46.4152785
+  },
+  "ibn-sharim": {
+    "name": "ابن شريم",
+    "en": "Ibn Shuraym",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الحدود الشمالية",
+    "lat": 29.9490456,
+    "lon": 43.36566639999999
+  },
+  "ithrah": {
+    "name": "إثرة",
+    "en": "Ithrah",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الجوف",
+    "lat": 31.3859799,
+    "lon": 37.62402420000001
+  },
+  "jazan": {
+    "name": "جازان",
+    "en": "Jazan",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة جازان",
+    "lat": 16.89,
+    "lon": 42.54
+  },
+  "jeddah": {
+    "name": "جدة",
+    "en": "Jeddah",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة مكة المكرمة",
+    "lat": 21.5,
+    "lon": 39.17
+  },
+  "jubail": {
+    "name": "الجبيل",
+    "en": "Jubail",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 27.0,
+    "lon": 49.66
+  },
+  "khafji": {
+    "name": "الخفجي",
+    "en": "Khafji",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 28.42,
+    "lon": 48.49
+  },
+  "khamis-mushayt": {
+    "name": "خميس مشيط",
+    "en": "Khamis Mushait",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة عسير",
+    "lat": 18.31,
+    "lon": 42.73
+  },
+  "kharj": {
+    "name": "الخرج",
+    "en": "Al Kharj",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 24.15,
+    "lon": 47.32
+  },
+  "khobar": {
+    "name": "الخبر",
+    "en": "Khobar",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 26.26,
+    "lon": 50.21
+  },
+  "layth": {
+    "name": "الليث",
+    "en": "Al Lith",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة مكة المكرمة",
+    "lat": 20.15,
+    "lon": 40.28
+  },
+  "mecca": {
+    "name": "مكة المكرمة",
+    "en": "Mecca",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة مكة المكرمة",
+    "lat": 21.426666,
+    "lon": 39.831666
+  },
+  "muhayil": {
+    "name": "محايل",
+    "en": "Muhayil",
+    "country": "SA",
+    "addr": "Muhayil, Saudi Arabia",
+    "region": "منطقة عسير",
+    "lat": 18.55,
+    "lon": 42.05
+  },
+  "najran": {
+    "name": "نجران",
+    "en": "Najran",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة نجران",
+    "lat": 17.52,
+    "lon": 44.2
+  },
+  "qatif": {
+    "name": "القطيف",
+    "en": "Qatif",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 26.56,
+    "lon": 50.0
+  },
+  "rafaah": {
+    "name": "رفحاء",
+    "en": "Rafha",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الحدود الشمالية",
+    "lat": 29.63,
+    "lon": 43.5
+  },
+  "riyadh": {
+    "name": "الرياض",
+    "en": "Riyadh",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 24.67,
+    "lon": 46.69
+  },
+  "sakaka": {
+    "name": "سكاكا",
+    "en": "Sakaka",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الجوف",
+    "lat": 29.97,
+    "lon": 40.2
+  },
+  "sharurah": {
+    "name": "شرورة",
+    "en": "Sharurah",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة نجران",
+    "lat": 17.49,
+    "lon": 47.11
+  },
+  "sihaat": {
+    "name": "سيهات",
+    "en": "Saihat",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 26.4889047,
+    "lon": 50.0282166
+  },
+  "tabarjal": {
+    "name": "طبرجل",
+    "en": "Tabarjal",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الجوف",
+    "lat": 30.50098005,
+    "lon": 38.22183997
+  },
+  "tabuk": {
+    "name": "تبوك",
+    "en": "Tabuk",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة تبوك",
+    "lat": 28.4,
+    "lon": 36.58
+  },
+  "taif": {
+    "name": "الطائف",
+    "en": "Taif",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة مكة المكرمة",
+    "lat": 21.25,
+    "lon": 40.4
+  },
+  "um-ashr": {
+    "name": "أم عشر",
+    "en": "Um Ashar",
+    "country": "SA",
+    "addr": null,
+    "region": "المنطقة الشرقية",
+    "lat": 27.7157,
+    "lon": 45.0607
+  },
+  "um-ghour": {
+    "name": "أم غور",
+    "en": "Um Ghor",
+    "country": "SA",
+    "addr": "Um Ghour, Saudi Arabia",
+    "region": "المنطقة الشرقية",
+    "lat": 27.0678,
+    "lon": 47.0899
+  },
+  "um-ramah": {
+    "name": "أم رضمة",
+    "en": "Um Ramah",
+    "country": "SA",
+    "addr": "Umm Ramah, Saudi Arabia",
+    "region": "منطقة الرياض",
+    "lat": 24.6898,
+    "lon": 43.6957
+  },
+  "um-rujum": {
+    "name": "أم رجوم",
+    "en": "Um Rujum",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 26.1509486,
+    "lon": 46.1589532
+  },
+  "um-zarb": {
+    "name": "أم زرب",
+    "en": "Um Zarb",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة المدينة المنورة",
+    "lat": 25.635,
+    "lon": 38.4481
+  },
+  "unaizah": {
+    "name": "عنيزة",
+    "en": "Oonayzah",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة القصيم",
+    "lat": 26.09,
+    "lon": 43.97
+  },
+  "uzlu": {
+    "name": "الزلفي",
+    "en": "Az Zulfi",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة الرياض",
+    "lat": 26.3,
+    "lon": 44.82
+  },
+  "yanbu": {
+    "name": "ينبع",
+    "en": "Yanbu",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة المدينة المنورة",
+    "lat": 24.09,
+    "lon": 38.07
+  },
+  "umluj": {
+    "name": "أملج",
+    "en": "Umluj",
+    "country": "SA",
+    "addr": null,
+    "region": "منطقة تبوك",
+    "lat": 25.03,
+    "lon": 37.26
+  }
 }
