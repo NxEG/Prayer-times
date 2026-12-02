@@ -232,3 +232,21 @@ html:has(link[rel=canonical][href*="/blog/article-"]) main>article>img:first-of-
 /* ramadan print header */
 .print-head{display:none}
 @media print{.print-head{display:block!important;font-size:14pt;font-weight:700;margin:0 0 10px;padding-bottom:4px;border-bottom:1px solid #000}}
+
+/* ===== mobile horizontal-overflow guard + photo corners (2026-12-02) ===== */
+/* A single child wider than the screen used to widen the layout viewport on
+   phones, which shifted the whole page sideways: headline and table cut at one
+   edge, a blank strip at the other. Clip the horizontal overflow at the root so
+   no child can do that, and keep every container able to shrink. clip is used
+   instead of hidden so the sticky header keeps working. */
+html{overflow-x:clip}
+@supports not (overflow-x:clip){html{overflow-x:hidden}}
+body{max-width:100%}
+main,.site-header,.site-footer,section,figure,.table-wrap,.hero-grid,.tiles,.fg,.fc{min-width:0;max-width:100%}
+.hero-grid>*,.tiles>li,.fg>*{min-width:0}
+#csearch,#csearch input{min-width:0;max-width:100%}
+#csearch ul{min-width:0;width:100%}
+/* the prayer tables scroll inside their own box, never the page */
+.table-wrap{max-width:100%}
+/* real photographs read as photographs: drop the mihrab arch from the figure */
+.city-photo:not(.hero-photo) img{border-radius:16px}
