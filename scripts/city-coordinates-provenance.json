@@ -1,0 +1,484 @@
+{
+ "aba-al-subban": {
+  "lat": 25.7322,
+  "lon": 40.4414,
+  "tier": "LOW",
+  "src": "single geocode, sources disagree with Aladhan fit and each other",
+  "aladhan_fit_km": 78
+ },
+ "abha": {
+  "lat": 18.22,
+  "lon": 42.51,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: أبها",
+  "aladhan_fit_km": 3
+ },
+ "abu-arish": {
+  "lat": 16.97,
+  "lon": 42.83,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: أبو عريش",
+  "aladhan_fit_km": 4
+ },
+ "abu-dabaa": {
+  "lat": 23.2036617,
+  "lon": 39.5487316,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 8km"
+ },
+ "abu-hadriyah": {
+  "lat": 27.352489,
+  "lon": 48.9405209,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 5km"
+ },
+ "abyar-al-mashi": {
+  "lat": 24.217,
+  "lon": 39.55,
+  "tier": "verified",
+  "src": "wikipedia(ur)+aladhan fit agree"
+ },
+ "abyar-ali": {
+  "lat": 24.4136,
+  "lon": 39.5455,
+  "tier": "verified",
+  "src": "geocode+geonames+wikipedia agree"
+ },
+ "afeef": {
+  "lat": 23.91,
+  "lon": 42.92,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: عفيف",
+  "aladhan_fit_km": 3
+ },
+ "al-ahmar": {
+  "lat": 22.4328922,
+  "lon": 46.1804618,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 10km"
+ },
+ "al-ajfar": {
+  "lat": 27.4741,
+  "lon": 42.9928,
+  "tier": "verified",
+  "src": "geocode+geonames agree"
+ },
+ "al-akhal": {
+  "lat": 23.3000429,
+  "lon": 39.8476236,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 2km"
+ },
+ "al-amlah": {
+  "lat": 21.166584,
+  "lon": 42.7100546,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 7km"
+ },
+ "al-artawi": {
+  "lat": 25.3787739,
+  "lon": 44.4960179,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 2km"
+ },
+ "al-artawiyah": {
+  "lat": 26.5017588,
+  "lon": 45.3463405,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 3km"
+ },
+ "al-asamir": {
+  "lat": 25.64,
+  "lon": 43.22,
+  "tier": "LOW",
+  "src": "single geocode, sources disagree with Aladhan fit and each other",
+  "aladhan_fit_km": 354
+ },
+ "al-bahah": {
+  "lat": 20.01,
+  "lon": 41.47,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الباحة",
+  "aladhan_fit_km": 5
+ },
+ "al-dawadimi": {
+  "lat": 24.5,
+  "lon": 44.38,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الدوادمي",
+  "aladhan_fit_km": 12
+ },
+ "al-hofuf": {
+  "lat": 25.408,
+  "lon": 49.6132,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الهفوف",
+  "aladhan_fit_km": 91
+ },
+ "al-ithnain": {
+  "lat": 18.0313,
+  "lon": 42.754,
+  "tier": "LOW",
+  "src": "single geocode, sources disagree with Aladhan fit and each other",
+  "aladhan_fit_km": 103
+ },
+ "al-madhnab": {
+  "lat": 25.87,
+  "lon": 44.21,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: المذنب",
+  "aladhan_fit_km": 276
+ },
+ "al-madina": {
+  "lat": 24.54,
+  "lon": 39.63,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: المدينة المنورة",
+  "aladhan_fit_km": 5
+ },
+ "al-mubarraz": {
+  "lat": 25.405807,
+  "lon": 49.548469,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: المبرز",
+  "aladhan_fit_km": 883
+ },
+ "al-qurayyat": {
+  "lat": 31.33,
+  "lon": 37.34,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: القريات",
+  "aladhan_fit_km": 8
+ },
+ "al-rass-al-qassim": {
+  "lat": 25.867,
+  "lon": 43.5,
+  "tier": "verified",
+  "src": "geocode+geonames+wikipedia agree"
+ },
+ "al-ula": {
+  "lat": 26.55,
+  "lon": 37.96,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: العلا",
+  "aladhan_fit_km": 16
+ },
+ "alaflaj": {
+  "lat": 22.22,
+  "lon": 46.656,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الأفلاج",
+  "aladhan_fit_km": 15
+ },
+ "alhasa": {
+  "lat": 24.1389,
+  "lon": 49.4277,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الأحساء",
+  "aladhan_fit_km": 145
+ },
+ "alqaysumah": {
+  "lat": 28.3056714,
+  "lon": 46.1201776,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 6km"
+ },
+ "artawi-al-raqas": {
+  "lat": 25.0653984,
+  "lon": 44.7029603,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 5km"
+ },
+ "ayyuj": {
+  "lat": 28.8175,
+  "lon": 44.0413,
+  "tier": "verified",
+  "src": "geocode+geonames agree"
+ },
+ "bisha": {
+  "lat": 20.0,
+  "lon": 42.6,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: بيشة",
+  "aladhan_fit_km": 9
+ },
+ "buraydah": {
+  "lat": 26.35,
+  "lon": 43.96,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: بريدة",
+  "aladhan_fit_km": 4
+ },
+ "dammam": {
+  "lat": 26.44,
+  "lon": 50.1,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الدمام",
+  "aladhan_fit_km": 3
+ },
+ "dhahran": {
+  "lat": 26.239291,
+  "lon": 50.040259,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الظهران",
+  "aladhan_fit_km": 13
+ },
+ "duba": {
+  "lat": 27.35,
+  "lon": 35.69,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: ضباء",
+  "aladhan_fit_km": 4
+ },
+ "dumat-al-jandal": {
+  "lat": 29.81,
+  "lon": 39.87,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: دومة الجندل",
+  "aladhan_fit_km": 301
+ },
+ "hafar-al-batin": {
+  "lat": 28.4,
+  "lon": 45.97,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: حفر الباطن",
+  "aladhan_fit_km": 0
+ },
+ "hail": {
+  "lat": 27.52,
+  "lon": 41.7,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: حائل",
+  "aladhan_fit_km": 15
+ },
+ "ibdah": {
+  "lat": 26.9653478,
+  "lon": 42.3483313,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 4km"
+ },
+ "ibn-ayesh": {
+  "lat": 30.2996,
+  "lon": 42.3496,
+  "tier": "LOW",
+  "src": "single geocode, sources disagree with Aladhan fit and each other",
+  "aladhan_fit_km": 701
+ },
+ "ibn-sharar": {
+  "lat": 27.8285578,
+  "lon": 46.4152785,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 2km"
+ },
+ "ibn-sharim": {
+  "lat": 29.9490456,
+  "lon": 43.36566639999999,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 1km"
+ },
+ "ithrah": {
+  "lat": 31.3859799,
+  "lon": 37.62402420000001,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 2km"
+ },
+ "jazan": {
+  "lat": 16.89,
+  "lon": 42.54,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: جازان",
+  "aladhan_fit_km": 7
+ },
+ "jeddah": {
+  "lat": 21.5,
+  "lon": 39.17,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: جدة",
+  "aladhan_fit_km": 4
+ },
+ "jubail": {
+  "lat": 27.0,
+  "lon": 49.66,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الجبيل",
+  "aladhan_fit_km": 1372
+ },
+ "khafji": {
+  "lat": 28.42,
+  "lon": 48.49,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الخفجي",
+  "aladhan_fit_km": 2
+ },
+ "khamis-mushayt": {
+  "lat": 18.31,
+  "lon": 42.73,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: خميس مشيط",
+  "aladhan_fit_km": 833
+ },
+ "kharj": {
+  "lat": 24.15,
+  "lon": 47.32,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الخرج",
+  "aladhan_fit_km": 7
+ },
+ "khobar": {
+  "lat": 26.26,
+  "lon": 50.21,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الخبر",
+  "aladhan_fit_km": 2
+ },
+ "layth": {
+  "lat": 20.15,
+  "lon": 40.28,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الليث",
+  "aladhan_fit_km": 5
+ },
+ "mecca": {
+  "lat": 21.426666,
+  "lon": 39.831666,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: مكة المكرمة",
+  "aladhan_fit_km": 2
+ },
+ "muhayil": {
+  "lat": 18.55,
+  "lon": 42.05,
+  "tier": "verified",
+  "src": "geocode+openadmindata agree"
+ },
+ "najran": {
+  "lat": 17.52,
+  "lon": 44.2,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: نجران",
+  "aladhan_fit_km": 8
+ },
+ "qatif": {
+  "lat": 26.56,
+  "lon": 50.0,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: القطيف",
+  "aladhan_fit_km": 131
+ },
+ "rafaah": {
+  "lat": 29.63,
+  "lon": 43.5,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: رفحاء",
+  "aladhan_fit_km": 1
+ },
+ "riyadh": {
+  "lat": 24.67,
+  "lon": 46.69,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الرياض",
+  "aladhan_fit_km": 6
+ },
+ "sakaka": {
+  "lat": 29.97,
+  "lon": 40.2,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: سكاكا",
+  "aladhan_fit_km": 1035
+ },
+ "sharurah": {
+  "lat": 17.49,
+  "lon": 47.11,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: شرورة",
+  "aladhan_fit_km": 3
+ },
+ "sihaat": {
+  "lat": 26.4889047,
+  "lon": 50.0282166,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 2km"
+ },
+ "tabarjal": {
+  "lat": 30.50098005,
+  "lon": 38.22183997,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: طبرجل",
+  "aladhan_fit_km": 2
+ },
+ "tabuk": {
+  "lat": 28.4,
+  "lon": 36.58,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: تبوك",
+  "aladhan_fit_km": 7
+ },
+ "taif": {
+  "lat": 21.25,
+  "lon": 40.4,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الطائف",
+  "aladhan_fit_km": 9
+ },
+ "um-ashr": {
+  "lat": 27.7157,
+  "lon": 45.0607,
+  "tier": "verified",
+  "src": "geocode+geonames agree"
+ },
+ "um-ghour": {
+  "lat": 27.0678,
+  "lon": 47.0899,
+  "tier": "LOW",
+  "src": "single geocode, sources disagree with Aladhan fit and each other",
+  "aladhan_fit_km": 255
+ },
+ "um-ramah": {
+  "lat": 24.6898,
+  "lon": 43.6957,
+  "tier": "LOW",
+  "src": "single geocode, sources disagree with Aladhan fit and each other",
+  "aladhan_fit_km": 362
+ },
+ "um-rujum": {
+  "lat": 26.1509486,
+  "lon": 46.1589532,
+  "tier": "verified",
+  "src": "geocode agrees with independent Aladhan-fit within 0km"
+ },
+ "um-zarb": {
+  "lat": 25.635,
+  "lon": 38.4481,
+  "tier": "LOW",
+  "src": "single geocode, sources disagree with Aladhan fit and each other",
+  "aladhan_fit_km": 1778
+ },
+ "unaizah": {
+  "lat": 26.09,
+  "lon": 43.97,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: عنيزة",
+  "aladhan_fit_km": 9
+ },
+ "uzlu": {
+  "lat": 26.3,
+  "lon": 44.82,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: الزلفي",
+  "aladhan_fit_km": 4
+ },
+ "yanbu": {
+  "lat": 24.09,
+  "lon": 38.07,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: ينبع",
+  "aladhan_fit_km": 6
+ },
+ "umluj": {
+  "lat": 25.03,
+  "lon": 37.26,
+  "tier": "official",
+  "src": "ummulqura.org.sa cities.json: أملج",
+  "aladhan_fit_km": 523
+ }
+}

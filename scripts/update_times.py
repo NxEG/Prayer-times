@@ -16,7 +16,10 @@ AR = {"Fajr":"الفجر","Sunrise":"الشروق","Dhuhr":"الظهر","Asr":"�
 
 def fetch(slug, c):
     base = "https://api.aladhan.com/v1/calendarByCity/%d/%d?country=%s&method=4" % (TODAY.year, TODAY.month, urllib.parse.quote(c.get("country") or "SA"))
-    if c.get("addr"):
+    if c.get("lat") is not None and c.get("lon") is not None:
+        # real coordinates (official Umm al-Qura city list or cross-checked geocode); never geocode by name
+        url = "https://api.aladhan.com/v1/calendar/%d/%d?latitude=%s&longitude=%s&method=4&timezonestring=Asia/Riyadh" % (TODAY.year, TODAY.month, c["lat"], c["lon"])
+    elif c.get("addr"):
         url = "https://api.aladhan.com/v1/calendarByAddress/%d/%d?address=%s&method=4" % (TODAY.year, TODAY.month, urllib.parse.quote(c["addr"]))
     else:
         url = base + "&city=" + urllib.parse.quote(c.get("en") or c["name"])
