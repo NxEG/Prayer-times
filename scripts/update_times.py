@@ -328,29 +328,6 @@ for fn in os.listdir(ROOT):
     open(p, "w", encoding="utf-8").write(s2)
 
 
-# seasonal nav entry: present 1 Jan 2027 through the end of Ramadan 1448 (8 Mar 2027)
-SEASON_FROM = datetime.date(2027, 1, 1)
-SEASON_TO = datetime.date(2027, 3, 8)
-NAV_LINK = ('<a href="/ramadan-imsakiya.html"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg>'
-            '<span>إمساكية رمضان</span></a>')
-NAV_RE = re.compile(r'<a href="/ramadan-imsakiya\.html"><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><span>إمساكية رمضان</span></a>')
-
-def seasonal_nav(path):
-    s = open(path, encoding="utf-8").read()
-    want = SEASON_FROM <= TODAY <= SEASON_TO
-    has = bool(NAV_RE.search(s))
-    if want and not has:
-        i = s.find('</nav></header>')
-        if i < 0:
-            return False
-        s = s[:i] + NAV_LINK + s[i:]
-    elif not want and has:
-        s = NAV_RE.sub('', s)
-    else:
-        return False
-    open(path, "w", encoding="utf-8").write(s)
-    return True
-
 # sitemap lastmod: only URLs whose page content actually changed in this run
 changed_files = set()
 for fn in os.listdir(ROOT):
@@ -372,6 +349,4 @@ for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "artic
     s = re.sub(r"<url>.*?</url>", stamp, s, flags=re.S)
     open(p, "w", encoding="utf-8").write(s)
 print("lastmod stamped for", len(changed_files), "changed pages")
-nav_changed = sum(1 for fn in os.listdir(ROOT) if fn.endswith(".html") and seasonal_nav(os.path.join(ROOT, fn)))
-print("seasonal nav updated on", nav_changed, "pages")
 print("done", iso)
