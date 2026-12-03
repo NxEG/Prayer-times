@@ -160,7 +160,17 @@ def f12(hhmm):
 def mins(t): return int(t[:2])*60 + int(t[3:5])
 
 DATES = _month_dates(TODAY.year, TODAY.month)
-PRE = {fn: hashlib.sha256(open(os.path.join(ROOT, fn), "rb").read()).hexdigest() for fn in os.listdir(ROOT) if fn.endswith(".html")}
+def _site_pages():
+    """Every HTML page that can appear in a sitemap: root pages and blog/*.html."""
+    out = []
+    for dirpath, dirnames, filenames in os.walk(ROOT):
+        dirnames[:] = [d for d in dirnames if not d.startswith(".") and d not in ("deploy", "assets", "images", "node_modules")]
+        for fn in filenames:
+            if fn.endswith(".html"):
+                out.append(os.path.relpath(os.path.join(dirpath, fn), ROOT).replace(os.sep, "/"))
+    return sorted(out)
+
+PRE = {fn: hashlib.sha256(open(os.path.join(ROOT, fn), "rb").read()).hexdigest() for fn in _site_pages()}
 DATA = {}
 for slug, c in META.items():
     days = city_days(c, TODAY.year, TODAY.month, DATES)
@@ -393,8 +403,7 @@ if os.path.exists(jp):
 
 # sitemap lastmod: only URLs whose page content actually changed in this run
 changed_files = set()
-for fn in os.listdir(ROOT):
-    if not fn.endswith(".html"): continue
+for fn in _site_pages():
     h = hashlib.sha256(open(os.path.join(ROOT, fn), "rb").read()).hexdigest()
     if PRE.get(fn) != h:
         changed_files.add(fn)
@@ -406,8 +415,12 @@ for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "artic
         block = m.group(0)
         loc = re.search(r"<loc>([^<]*)</loc>", block)
         if not loc: return block
-        fn = loc.group(1).rstrip("/").split("/")[-1] or "index.html"
-        if fn not in changed_files: return block
+        # URL -> path relative to the site root, so blog/*.html is matched too
+        rel = loc.group(1).split("://", 1)[-1]
+        rel = rel.split("/", 1)[1] if "/" in rel else ""
+        if rel.endswith("/") or rel == "":
+            rel = rel + "index.html"
+        if rel not in changed_files: return block
         return re.sub(r"<lastmod>\d{4}-\d{2}-\d{2}</lastmod>", "<lastmod>%s</lastmod>" % iso, block)
     s = re.sub(r"<url>.*?</url>", stamp, s, flags=re.S)
     open(p, "w", encoding="utf-8").write(s)
