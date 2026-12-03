@@ -4,7 +4,7 @@
 # Fetches the current month from Aladhan (calendarByCity, method 4 = Umm al-Qura)
 # and rewrites the marked blocks in the static pages, then the workflow commits.
 # No secrets needed: read-only public API + GITHUB_TOKEN for the push.
-import json, os, re, sys, time, hashlib, urllib.request, urllib.parse, datetime
+import json, os, re, sys, time, hashlib, subprocess, urllib.request, urllib.parse, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 META = json.load(open(os.path.join(ROOT, "scripts", "cities-meta.json"), encoding="utf-8"))
@@ -407,6 +407,18 @@ for fn in _site_pages():
     h = hashlib.sha256(open(os.path.join(ROOT, fn), "rb").read()).hexdigest()
     if PRE.get(fn) != h:
         changed_files.add(fn)
+def _git_date(rel):
+    """Last commit date (YYYY-MM-DD) for one page, or None when git cannot answer."""
+    try:
+        probe = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=ROOT,
+                               capture_output=True, text=True, timeout=20)
+        if probe.stdout.strip() == "true":
+            return None  # shallow clone: every file would report the HEAD date
+        out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", rel], cwd=ROOT,
+                             capture_output=True, text=True, timeout=20).stdout.strip()
+        return out if re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", out) else None
+    except Exception:
+        return None
 for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "articles.xml"):
     p = os.path.join(ROOT, sm)
     if not os.path.exists(p): continue
@@ -420,8 +432,13 @@ for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "artic
         rel = rel.split("/", 1)[1] if "/" in rel else ""
         if rel.endswith("/") or rel == "":
             rel = rel + "index.html"
-        if rel not in changed_files: return block
-        return re.sub(r"<lastmod>\d{4}-\d{2}-\d{2}</lastmod>", "<lastmod>%s</lastmod>" % iso, block)
+        # changed by this run -> today; otherwise the page's own last commit date
+        want = iso if rel in changed_files else _git_date(rel)
+        if not want: return block
+        cur = re.search(r"<lastmod>[0-9]{4}-[0-9]{2}-[0-9]{2}</lastmod>", block)
+        if not cur: return block
+        if cur.group(0) == "<lastmod>%s</lastmod>" % want: return block
+        return block.replace(cur.group(0), "<lastmod>%s</lastmod>" % want)
     s = re.sub(r"<url>.*?</url>", stamp, s, flags=re.S)
     open(p, "w", encoding="utf-8").write(s)
 print("lastmod stamped for", len(changed_files), "changed pages")
