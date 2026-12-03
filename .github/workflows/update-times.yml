@@ -8,6 +8,8 @@ on:
     - cron: "45 0 * * *"
     - cron: "45 3 * * *"
   workflow_dispatch:
+  repository_dispatch:
+    types: [daily-refresh]
 permissions:
   contents: write
 jobs:
