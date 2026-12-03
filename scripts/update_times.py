@@ -322,10 +322,21 @@ for fn in os.listdir(ROOT):
     s2 = open(p, encoding="utf-8").read()
     for pat in (r'(<meta name="description" content="[^"]*?)\d{1,2} \S+ \d{4}',
                 r'(<meta property="og:description" content="[^"]*?)\d{1,2} \S+ \d{4}',
-                r'(<meta name="twitter:description" content="[^"]*?)\d{1,2} \S+ \d{4}'):
+                r'(<meta name="twitter:description" content="[^"]*?)\d{1,2} \S+ \d{4}',
+                # JSON-LD WebPage description carries the same date as the meta tags;
+                # one "description": per region page, and [^"]*? keeps the match inside it
+                r'("description":"[^"]*?)\d{1,2} \S+ \d{4}'):
         s2 = re.sub(pat, lambda m: m.group(1) + greg, s2)
     s2 = re.sub(r'"dateModified":"\d{4}-\d{2}-\d{2}"', '"dateModified":"%s"' % iso, s2)
     open(p, "w", encoding="utf-8").write(s2)
+
+# legacy redirect stub (jedah.html): keep its date line and dateModified current too
+jp = os.path.join(ROOT, "jedah.html")
+if os.path.exists(jp):
+    retime_dates(jp)
+    s = open(jp, encoding="utf-8").read()
+    s = re.sub(r'"dateModified":"\d{4}-\d{2}-\d{2}"', '"dateModified":"%s"' % iso, s)
+    open(jp, "w", encoding="utf-8").write(s)
 
 
 # sitemap lastmod: only URLs whose page content actually changed in this run

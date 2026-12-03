@@ -1,7 +1,12 @@
 name: update-prayer-times
 on:
   schedule:
+    # 00:45, 03:45 and 06:45 Asia/Riyadh. GitHub's scheduler can run hours late,
+    # so three attempts per day; the script is idempotent and writes nothing
+    # when the pages are already current, so an extra run makes no commit.
     - cron: "45 21 * * *"
+    - cron: "45 0 * * *"
+    - cron: "45 3 * * *"
   workflow_dispatch:
 permissions:
   contents: write
