@@ -279,6 +279,55 @@ for slug, c in META.items():
         open(p, "w", encoding="utf-8").write(s)
 print("city pages updated:", changed)
 
+# about-city prose carries today's date, times and the Riyadh comparison: rebuild it,
+# and drop the duplicated section some pages got at generation time
+ABOUT_SENT = (r'يؤذَّن لصلاة الفجر في [^<]*?اليوم \d{1,2} \S+ \d{4} الساعة [^<]*?، وتشرق الشمس الساعة [^<]*?، '
+              r'ويؤذَّن لصلاة المغرب الساعة [^<]*?، فيبلغ طول النهار من الشروق إلى الغروب [^<]*?\. '
+              r'وبالنظر إلى موقعها الجغرافي، [^<]*?\.')
+
+def _ar(n, one, two, many, sing):
+    # Arabic count agreement: 1, 2, 3-10, then the singular for 11 and above
+    if n == 1: return one
+    if n == 2: return two
+    if 3 <= n <= 10: return "%d %s" % (n, many)
+    return "%d %s" % (n, sing)
+
+def about_sentence(slug):
+    c = META[slug]; n = c["name"]; t = DATA[slug]["t"]
+    dh, dm = divmod(mins(t["Maghrib"]) - mins(t["Sunrise"]), 60)
+    if dh and dm:
+        day = "%s و%s" % (_ar(dh, "ساعة", "ساعتين", "ساعات", "ساعة"), _ar(dm, "دقيقة", "دقيقتين", "دقائق", "دقيقة"))
+    elif dh:
+        day = _ar(dh, "ساعة", "ساعتين", "ساعات", "ساعة")
+    else:
+        day = _ar(dm, "دقيقة", "دقيقتين", "دقائق", "دقيقة")
+    diff = mins(t["Fajr"]) - mins(DATA["riyadh"]["t"]["Fajr"])
+    if diff == 0:
+        cmp_ = "يطابق أذان الفجر فيها أذان الرياض تقريبًا اليوم"
+    elif diff > 0:
+        cmp_ = "يتأخر أذان الفجر فيها عن أذان الرياض بنحو %s اليوم" % _ar(diff, "دقيقة واحدة", "دقيقتين", "دقائق", "دقيقة")
+    else:
+        cmp_ = "يسبق أذان الفجر فيها أذان الرياض بنحو %s اليوم" % _ar(-diff, "دقيقة واحدة", "دقيقتين", "دقائق", "دقيقة")
+    return ("يؤذَّن لصلاة الفجر في %s اليوم %s الساعة %s، وتشرق الشمس الساعة %s، ويؤذَّن لصلاة المغرب الساعة %s، "
+            "فيبلغ طول النهار من الشروق إلى الغروب %s. وبالنظر إلى موقعها الجغرافي، %s."
+            % (n, greg, f12(t["Fajr"]), f12(t["Sunrise"]), f12(t["Maghrib"]), day, cmp_))
+
+about_fixed = 0
+for slug in META:
+    p = os.path.join(ROOT, "prayer-times-%s.html" % slug)
+    if not os.path.exists(p): continue
+    s = open(p, encoding="utf-8").read(); orig = s
+    seen = set()
+    for m in reversed(list(re.finditer(r'<section id="about-city">.*?</section>', s, re.S))):
+        if m.group(0) in seen:
+            s = s[:m.start()] + s[m.end():]
+        else:
+            seen.add(m.group(0))
+    s = re.sub(ABOUT_SENT, lambda m: about_sentence(slug), s)
+    if s != orig:
+        open(p, "w", encoding="utf-8").write(s); about_fixed += 1
+print("about-city prose refreshed:", about_fixed)
+
 # homepage: hero Riyadh card, maghrib line, TOP table
 hp = os.path.join(ROOT, "index.html")
 s = open(hp, encoding="utf-8").read()
@@ -286,11 +335,14 @@ hero = ('<section id="today" class="hero-card"><h2>اذان الرياض الي�
         '<div class="table-wrap"><table><caption>مواقيت الصلاة في الرياض بتاريخ %s (تقويم أم القرى)</caption>'
         '<thead><tr><th scope="col">الصلاة</th><th scope="col">الوقت</th></tr></thead><tbody>\n%s\n</tbody></table></div></section>' % (greg, today_rows("riyadh")))
 s = re.sub(r'<section id="today" class="hero-card">.*?</section>', lambda m: hero, s, flags=re.S)
-mag = ('<section><h2>اذان المغرب اليوم في السعودية</h2><p>يدخل وقت المغرب عند غروب الشمس. اليوم %s يؤذَّن للمغرب في الرياض الساعة %s، '
-       'وفي جدة الساعة %s، وفي مكة المكرمة الساعة %s، وفي الدمام الساعة %s، حسب تقويم أم القرى.</p></section>'
+mag_body = ('<p>يدخل وقت المغرب عند غروب الشمس. اليوم %s يؤذَّن للمغرب في الرياض الساعة %s، '
+       'وفي جدة الساعة %s، وفي مكة المكرمة الساعة %s، وفي الدمام الساعة %s، حسب تقويم أم القرى.</p>'
        % (greg, f12(DATA["riyadh"]["t"]["Maghrib"]), f12(DATA["jeddah"]["t"]["Maghrib"]),
           f12(DATA["mecca"]["t"]["Maghrib"]), f12(DATA["dammam"]["t"]["Maghrib"])))
-s = re.sub(r'<section><h2>اذان المغرب اليوم في السعودية</h2>.*?</section>', lambda m: mag, s, flags=re.S)
+m_mag = re.search(r'<section><h2>([أا]ذان المغرب اليوم في السعودية)</h2>.*?</section>', s, flags=re.S)
+if m_mag:
+    mag = '<section><h2>%s</h2>%s</section>' % (m_mag.group(1), mag_body)
+    s = re.sub(r'<section><h2>[أا]ذان المغرب اليوم في السعودية</h2>.*?</section>', lambda m: mag, s, flags=re.S)
 s = re.sub(r'<p class="date-line">.*?</p>', lambda m: dateline, s)
 open(hp, "w", encoding="utf-8").write(s)
 refresh_head(hp)
