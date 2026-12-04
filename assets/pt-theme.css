@@ -249,3 +249,6 @@ main,.site-header,.site-footer,section,figure,.table-wrap,.hero-grid,.tiles,.fg,
 .table-wrap{max-width:100%}
 /* real photographs read as photographs: drop the mihrab arch from the figure */
 .city-photo:not(.hero-photo) img{border-radius:16px}
+/* blog article column: cover both /blog/article-N and semantic-slug posts (/blog/<slug>.html); the blog index is /blog.html and is unaffected */
+html:has(link[rel=canonical][href*="/blog/"]) main>article{max-width:760px;margin-inline:auto}
+html:has(link[rel=canonical][href*="/blog/"]) main>article>img:first-of-type{width:100%;height:auto;border-radius:22px;aspect-ratio:1200/630;object-fit:cover}
