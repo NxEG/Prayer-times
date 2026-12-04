@@ -260,3 +260,10 @@ html:has(link[rel=canonical][href*="/blog/"]) main>article>img:first-of-type{wid
   html:has(link[rel=canonical][href*="/blog/"]) main>article .table-wrap th,
   html:has(link[rel=canonical][href*="/blog/"]) main>article .table-wrap td{white-space:normal;overflow-wrap:break-word}
 }
+/* Narrow-viewport fix for the 7-column December table in /blog/times-differ-between-apps:
+   the wrapped cells needed more width than a 481-560px viewport gives, so the last cell
+   was cut. Keep times on one line and tighten padding/size only for 7+ column blog tables. */
+@media (min-width:481px) and (max-width:560px){
+  html:has(link[rel=canonical][href*="/blog/"]) main>article .table-wrap table:has(thead th:nth-child(7)) th,
+  html:has(link[rel=canonical][href*="/blog/"]) main>article .table-wrap table:has(thead th:nth-child(7)) td{white-space:nowrap;padding-inline:5px;font-size:.85rem}
+}
