@@ -252,3 +252,11 @@ main,.site-header,.site-footer,section,figure,.table-wrap,.hero-grid,.tiles,.fg,
 /* blog article column: cover both /blog/article-N and semantic-slug posts (/blog/<slug>.html); the blog index is /blog.html and is unaffected */
 html:has(link[rel=canonical][href*="/blog/"]) main>article{max-width:760px;margin-inline:auto}
 html:has(link[rel=canonical][href*="/blog/"]) main>article>img:first-of-type{width:100%;height:auto;border-radius:22px;aspect-ratio:1200/630;object-fit:cover}
+/* Wide tables inside the 760px blog column: wrap cells instead of clipping them.
+   Scope: blog articles only (canonical href contains /blog/). City pages unaffected.
+   Verified 2026-12-04 at 1440/800/500 on article-1,9,14,15,17,18,19,21; <=480px unchanged. */
+@media (min-width:481px){
+  html:has(link[rel=canonical][href*="/blog/"]) main>article .table-wrap table{min-width:0}
+  html:has(link[rel=canonical][href*="/blog/"]) main>article .table-wrap th,
+  html:has(link[rel=canonical][href*="/blog/"]) main>article .table-wrap td{white-space:normal;overflow-wrap:break-word}
+}
