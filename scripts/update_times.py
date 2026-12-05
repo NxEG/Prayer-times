@@ -408,15 +408,19 @@ for fn in _site_pages():
     if PRE.get(fn) != h:
         changed_files.add(fn)
 def _git_date(rel):
-    """Last commit date (YYYY-MM-DD) for one page, or None when git cannot answer."""
+    """Last commit date (YYYY-MM-DD, Asia/Riyadh) for one page, or None when git cannot answer."""
     try:
         probe = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], cwd=ROOT,
                                capture_output=True, text=True, timeout=20)
         if probe.stdout.strip() == "true":
             return None  # shallow clone: every file would report the HEAD date
-        out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", rel], cwd=ROOT,
+        out = subprocess.run(["git", "log", "-1", "--format=%ct", "--", rel], cwd=ROOT,
                              capture_output=True, text=True, timeout=20).stdout.strip()
-        return out if re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", out) else None
+        if not re.fullmatch(r"[0-9]{9,11}", out):
+            return None
+        # %ct is a UTC epoch; the site's day is the Riyadh one, never the UTC one:
+        # a commit made at 21:30Z is already the next day in Riyadh.
+        return datetime.datetime.fromtimestamp(int(out), NOW.tzinfo).strftime("%Y-%m-%d")
     except Exception:
         return None
 for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "articles.xml"):
@@ -435,8 +439,10 @@ for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "artic
         # changed by this run -> today; otherwise the page's own last commit date
         want = iso if rel in changed_files else _git_date(rel)
         if not want: return block
-        cur = re.search(r"<lastmod>[0-9]{4}-[0-9]{2}-[0-9]{2}</lastmod>", block)
+        cur = re.search(r"<lastmod>([0-9]{4}-[0-9]{2}-[0-9]{2})</lastmod>", block)
         if not cur: return block
+        # never move a lastmod backwards, whatever the computed date turns out to be
+        want = max(want, cur.group(1))
         if cur.group(0) == "<lastmod>%s</lastmod>" % want: return block
         return block.replace(cur.group(0), "<lastmod>%s</lastmod>" % want)
     s = re.sub(r"<url>.*?</url>", stamp, s, flags=re.S)
