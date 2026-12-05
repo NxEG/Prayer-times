@@ -423,6 +423,19 @@ def _git_date(rel):
         return datetime.datetime.fromtimestamp(int(out), NOW.tzinfo).strftime("%Y-%m-%d")
     except Exception:
         return None
+def _page_modified(rel):
+    """The page's own JSON-LD dateModified (YYYY-MM-DD), or None when it has none.
+
+    The page is the source of truth for when its content last changed: the
+    commit date also moves for metadata-only edits, which must not make the
+    sitemap and the JSON-LD disagree.
+    """
+    try:
+        with open(os.path.join(ROOT, rel), encoding="utf-8", errors="replace") as fh:
+            m = re.search(r'"dateModified"\s*:\s*"([0-9]{4}-[0-9]{2}-[0-9]{2})"', fh.read())
+        return m.group(1) if m else None
+    except Exception:
+        return None
 for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "articles.xml"):
     p = os.path.join(ROOT, sm)
     if not os.path.exists(p): continue
@@ -436,8 +449,9 @@ for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "artic
         rel = rel.split("/", 1)[1] if "/" in rel else ""
         if rel.endswith("/") or rel == "":
             rel = rel + "index.html"
-        # changed by this run -> today; otherwise the page's own last commit date
-        want = iso if rel in changed_files else _git_date(rel)
+        # the page's own dateModified wins; without one, today for a page this
+        # run changed, else the page's last commit date in Riyadh
+        want = _page_modified(rel) or (iso if rel in changed_files else _git_date(rel))
         if not want: return block
         cur = re.search(r"<lastmod>([0-9]{4}-[0-9]{2}-[0-9]{2})</lastmod>", block)
         if not cur: return block
