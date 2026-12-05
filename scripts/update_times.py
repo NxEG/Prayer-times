@@ -449,14 +449,17 @@ for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "artic
         rel = rel.split("/", 1)[1] if "/" in rel else ""
         if rel.endswith("/") or rel == "":
             rel = rel + "index.html"
-        # the page's own dateModified wins; without one, today for a page this
-        # run changed, else the page's last commit date in Riyadh
-        want = _page_modified(rel) or (iso if rel in changed_files else _git_date(rel))
-        if not want: return block
+        # a page that carries dateModified is the source of truth, so the
+        # sitemap follows it even when it moves backwards (a correction, a revert)
         cur = re.search(r"<lastmod>([0-9]{4}-[0-9]{2}-[0-9]{2})</lastmod>", block)
         if not cur: return block
-        # never move a lastmod backwards, whatever the computed date turns out to be
-        want = max(want, cur.group(1))
+        want = _page_modified(rel)
+        if want is None:
+            # no dateModified: today for a page this run changed, else the page's
+            # last commit date in Riyadh, and never backwards from what is there
+            want = iso if rel in changed_files else _git_date(rel)
+            if not want: return block
+            want = max(want, cur.group(1))
         if cur.group(0) == "<lastmod>%s</lastmod>" % want: return block
         return block.replace(cur.group(0), "<lastmod>%s</lastmod>" % want)
     s = re.sub(r"<url>.*?</url>", stamp, s, flags=re.S)
