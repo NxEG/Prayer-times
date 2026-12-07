@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://prayertimessaudi.com/sitemap.xml
 Sitemap: https://prayertimessaudi.com/cities.xml
 Sitemap: https://prayertimessaudi.com/articles.xml
+Sitemap: https://prayertimessaudi.com/cities-prayertimes-sitemap.xml
