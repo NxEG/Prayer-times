@@ -270,7 +270,7 @@ for slug, c in META.items():
     fig = re.search(r'<figure class="city-photo">.*?</figure>\n?', old, flags=re.S)
     daily = (dateline + "\n" + (fig.group(0) if fig else "") + lead(slug) + "\n"
              '<section id="today"><h2>اذان %s</h2><p id="next-prayer" class="next" aria-live="polite"></p>'
-             '<div class="table-wrap"><table><caption>مواقيت الصلاة في %s بتاريخ %s (تقويم أم القرى)</caption>'
+             '<div class="table-wrap"><table><caption>مواقيت الصلاة في %s بتاريخ %s حسب تقويم أم القرى</caption>'
              '<thead><tr><th scope="col">الصلاة</th><th scope="col">الوقت</th></tr></thead><tbody>\n%s\n</tbody></table></div></section>\n'
              % (c["name"], c["name"], greg, today_rows(slug)))
     month = ('<section id="month"><h2>مواقيت الصلاة في %s لشهر %s %d</h2><div class="table-wrap"><table>'
@@ -342,7 +342,7 @@ print("about-city prose refreshed:", about_fixed)
 hp = os.path.join(ROOT, "index.html")
 s = open(hp, encoding="utf-8").read()
 hero = ('<section id="today" class="hero-card"><h2>اذان الرياض اليوم</h2><p id="next-prayer" class="next" aria-live="polite"></p>'
-        '<div class="table-wrap"><table><caption>مواقيت الصلاة في الرياض بتاريخ %s (تقويم أم القرى)</caption>'
+        '<div class="table-wrap"><table><caption>مواقيت الصلاة في الرياض بتاريخ %s حسب تقويم أم القرى</caption>'
         '<thead><tr><th scope="col">الصلاة</th><th scope="col">الوقت</th></tr></thead><tbody>\n%s\n</tbody></table></div></section>' % (greg, today_rows("riyadh")))
 s = re.sub(r'<section id="today" class="hero-card">.*?</section>', lambda m: hero, s, flags=re.S)
 mag_body = ('<p>يدخل وقت المغرب عند غروب الشمس. اليوم %s يؤذَّن للمغرب في الرياض الساعة %s، '
