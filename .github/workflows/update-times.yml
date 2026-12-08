@@ -24,12 +24,48 @@ jobs:
           python-version: "3.12"
       - name: Refresh today's times, month table, descriptions and FAQs
         run: python scripts/update_times.py
+      - name: Stamp sitemap lastmod for the pages this job owns
+        run: |
+          python - <<'PY'
+          import datetime, os, pathlib, re
+          riyadh = datetime.timezone(datetime.timedelta(hours=3))
+          today = datetime.datetime.now(riyadh).strftime("%Y-%m-%d")
+          run_id = os.environ.get("GITHUB_RUN_ID", "local")
+          # the nightly refresh owns these pages: the homepage, the city pages, the
+          # region hubs and the legacy jedah stub. Blog articles, tools and the legal
+          # pages keep their own dates and are never stamped here.
+          owned = re.compile(r"^https://prayertimessaudi\.com/(|jedah\.html|prayer-times-[a-z0-9-]+\.html|region-[a-z0-9-]+\.html)$")
+          def stamp(m):
+              loc = m.group(1)
+              if not owned.match(loc):
+                  return m.group(0)
+              return "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (loc, today)
+          for name in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "articles.xml"):
+              p = pathlib.Path(name)
+              if not p.exists():
+                  continue
+              s = p.read_text(encoding="utf-8")
+              new = re.sub(r"<url><loc>([^<]*)</loc><lastmod>[0-9-]*</lastmod></url>", stamp, s)
+              if new != s:
+                  p.write_text(new, encoding="utf-8")
+                  print("stamped", name)
+          # a run where the times were already current changes no page, and the
+          # workflow used to end with nothing to commit. One marker line in
+          # sitemap.xml keeps every run a sitemap-only commit: it is replaced on
+          # each run, never accumulated, and a comment keeps the XML valid.
+          p = pathlib.Path("sitemap.xml")
+          s = p.read_text(encoding="utf-8")
+          s = re.sub(r"<!-- lastmod stamp [^>]*? -->\n?", "", s)
+          marker = "<!-- lastmod stamp %s run %s -->\n" % (today, run_id)
+          p.write_text(s.replace("</urlset>", marker + "</urlset>", 1), encoding="utf-8")
+          print(marker.strip())
+          PY
       - name: Commit
         run: |
           git config user.name "prayer-times-bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "chore: daily prayer times refresh $(TZ=Asia/Riyadh date +%F)"
+          git diff --cached --quiet || git commit -m "chore: daily prayer times refresh $(TZ=Asia/Riyadh date +%F) + sitemap lastmod stamp"
           git push
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
