@@ -3,9 +3,9 @@
 
 Run: python3 scripts/build_ics.py
 One VEVENT per prayer per day, timed events in Asia/Riyadh.
-The window runs from today to the end of NEXT month, so a subscriber's calendar
-never lapses; the file is only rewritten when that window no longer covers it
-(roughly once a month), which keeps the git history small.
+The window runs from today to the end of NEXT month. A file is rewritten only when
+it holds fewer than KEEP_DAYS (25) days of future entries, so a subscriber's calendar
+never runs out and the 72 files are not rewritten every night.
 """
 import datetime
 import os
@@ -97,15 +97,18 @@ def build(slug):
     return "\r\n".join(fold(x) for x in lines) + "\r\n"
 
 
-def covers(path, start, end):
-    """True when an existing .ics already spans [start, end]."""
+KEEP_DAYS = 25
+
+
+def days_left(path, today):
+    """How many days of future entries an existing .ics still holds, or None."""
     try:
         raw = open(path, encoding="utf-8").read()
     except OSError:
-        return False
+        return None
     days = [datetime.date(int(m[0:4]), int(m[4:6]), int(m[6:8]))
             for m in re.findall(r"^DTSTART;TZID=Asia/Riyadh:(\d{8})T", raw, re.M)]
-    return bool(days) and min(days) == start and max(days) >= end
+    return (max(days) - today).days if days else None
 
 
 def main():
@@ -114,13 +117,15 @@ def main():
     n = skipped = 0
     for slug in META:
         path = os.path.join(dl, f"prayer-times-{slug}.ics")
-        if covers(path, START, END):
+        left = days_left(path, START)
+        if left is not None and left >= KEEP_DAYS:
             skipped += 1
             continue
         with open(path, "w", encoding="utf-8", newline="") as fh:
             fh.write(build(slug))
         n += 1
-    print(f"ics written {n} skipped {skipped} window {START}..{END} ({DAYS} days)")
+    print(f"ics written {n} skipped {skipped} window {START}..{END} ({DAYS} days), "
+          f"rewritten only when a file has fewer than {KEEP_DAYS} days left")
 
 
 if __name__ == "__main__":
