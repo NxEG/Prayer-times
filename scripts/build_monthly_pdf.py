@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""Monthly prayer-times sheet: one printable A4 PDF per city, plus an index page.
+
+Run:  python3 scripts/build_monthly_pdf.py
+      SKIP_PDF=1 python3 scripts/build_monthly_pdf.py
+The sheet is built for the current month, so rerunning on the first of a month
+rolls it over. Old months' files are removed so the repo does not grow.
+"""
+import datetime
+import json
+import os
+import re
+import subprocess
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_src = open(os.path.join(ROOT, "scripts", "update_times.py"), encoding="utf-8").read()
+_cut = _src.index("PRE = {")
+_ns = {"__file__": os.path.join(ROOT, "scripts", "update_times.py"), "__name__": "m"}
+exec(compile(_src[:_cut], "update_times.py", "exec"), _ns)
+META = _ns["META"]
+_times = _ns["_times"]
+f12 = _ns["f12"]
+_hm = _ns["_hm"]
+
+SITE = "https://prayertimessaudi.com"
+MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو",
+          "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
+AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+TODAY = datetime.date.today()
+Y, M = TODAY.year, TODAY.month
+TAG = f"{Y}-{M:02d}"
+
+
+def ar(x):
+    return str(x).translate(AR)
+
+
+def days_of_month():
+    d = datetime.date(Y, M, 1)
+    out = []
+    while d.month == M:
+        out.append(d)
+        d += datetime.timedelta(days=1)
+    return out
+
+
+DAYS = days_of_month()
+
+
+def city_rows(slug):
+    c = META[slug]
+    rows = []
+    for d in DAYS:
+        t = _times(d.year, d.month, d.day, c["lat"], c["lon"], 3)
+        rows.append({"d": d, "fajr": f12(_hm(t["fajr"])), "sunrise": f12(_hm(t["sunrise"])),
+                     "dhuhr": f12(_hm(t["dhuhr"])), "asr": f12(_hm(t["asr"])),
+                     "maghrib": f12(_hm(t["maghrib"])), "isha": f12(_hm(t["maghrib"], 90))})
+    return rows
+
+
+CSS = """
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 210mm; height: 297mm; }
+body { font-family: 'Noto Naskh Arabic', serif; color: #1b2b26; direction: rtl; background: #fff;
+       -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.sheet { width: 210mm; height: 297mm; padding: 9mm 9mm 7mm; display: flex; flex-direction: column; }
+.head { background: #0d4a3a; color: #fff; border-radius: 4mm; padding: 4.5mm 6mm 4mm; }
+.head .brand { font-family: 'Noto Sans Arabic', sans-serif; font-size: 8pt; opacity: .82; }
+.head h1 { font-family: 'Noto Sans Arabic', sans-serif; font-size: 17pt; font-weight: 700; margin-top: 1mm; line-height: 1.15; }
+.head .gold { margin-top: 1.2mm; font-size: 9.4pt; color: #f0d68a; font-family: 'Noto Sans Arabic', sans-serif; }
+table { width: 100%; border-collapse: collapse; margin-top: 2.5mm; font-size: 8.6pt; line-height: 1.08; }
+thead th { background: #0d4a3a; color: #fff; font-family: 'Noto Sans Arabic', sans-serif; font-size: 7.6pt;
+           font-weight: 600; padding: 1.2mm .8mm; border: .25mm solid #0d4a3a; }
+tbody td { padding: .75mm .8mm; text-align: center; border: .25mm solid #dfe6e2; }
+tbody tr:nth-child(even) td { background: #f5f8f6; }
+.foot { margin-top: auto; padding-top: 2.5mm; border-top: .3mm solid #dfe6e2; font-size: 7.8pt; color: #4a5b54;
+        display: flex; justify-content: space-between; gap: 5mm; }
+.foot .url { font-family: 'Noto Sans Arabic', sans-serif; color: #0d4a3a; direction: ltr; }
+"""
+
+
+def pdf_html(slug, rows):
+    c = META[slug]
+    body = "".join(
+        f'<tr><td>{ar(r["d"].day)}</td><td>{r["fajr"]}</td><td>{r["sunrise"]}</td><td>{r["dhuhr"]}</td>'
+        f'<td>{r["asr"]}</td><td>{r["maghrib"]}</td><td>{r["isha"]}</td></tr>' for r in rows)
+    return f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>{CSS}</style></head>
+<body><div class="sheet"><div class="head"><div class="brand">مواقيت الصلاة في السعودية</div>
+<h1>مواقيت الصلاة — {c['name']}</h1>
+<div class="gold">{MONTHS[M-1]} {ar(Y)} · تقويم أم القرى · العشاء = المغرب + ٩٠ دقيقة</div></div>
+<table><thead><tr><th>اليوم</th><th>الفجر</th><th>الشروق</th><th>الظهر</th><th>العصر</th><th>المغرب</th><th>العشاء</th></tr></thead>
+<tbody>{body}</tbody></table>
+<div class="foot"><div>الأوقات بتوقيت السعودية وبتقويم أم القرى، ويُحسب العصر على ظل المثل وقد يفرق دقيقة عن بعض التقاويم.</div>
+<div class="url">prayertimessaudi.com</div></div></div></body></html>"""
+
+
+def render(hp, pp):
+    subprocess.run(["google-chrome", "--headless=new", "--disable-gpu", "--no-sandbox",
+                    "--no-pdf-header-footer", "--run-all-compositor-stages-before-draw",
+                    "--virtual-time-budget=4000", f"--print-to-pdf={pp}", "file://" + hp],
+                   check=True, capture_output=True, timeout=180)
+
+
+def index_page(cities):
+    head = open(os.path.join(ROOT, "scripts", "_shell_head.html"), encoding="utf-8").read()
+    foot = open(os.path.join(ROOT, "scripts", "_shell_foot.html"), encoding="utf-8").read()
+    url = f"{SITE}/prayer-times-monthly-pdf.html"
+    title = f"مواقيت الصلاة الشهرية PDF لكل مدينة سعودية — {MONTHS[M-1]} {Y}"
+    desc = (f"جدول مواقيت الصلاة لشهر {MONTHS[M-1]} {Y} جاهز للطباعة، ملف PDF لكل مدينة من ٧٢ مدينة "
+            "بطريقة أم القرى: الفجر والشروق والظهر والعصر والمغرب والعشاء.")
+    head = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", head, flags=re.S)
+    head = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{desc}">', head, count=1, flags=re.S)
+    head = re.sub(r'<link rel="canonical" href=".*?">', f'<link rel="canonical" href="{url}">', head, count=1)
+    head = re.sub(r'<meta property="og:url" content=".*?">', f'<meta property="og:url" content="{url}">', head)
+    head = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{title}">', head, count=1)
+    head = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{desc}">', head, count=1)
+    head = re.sub(r'<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
+           "inLanguage": "ar", "url": url, "description": desc,
+           "isPartOf": {"@type": "WebSite", "name": "مواقيت الصلاة في السعودية", "url": SITE + "/"}}]
+    head = head.replace("</head>", "".join(
+        f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld) + "</head>")
+    rows = "".join(
+        f'<tr><td><a href="/prayer-times-{s}.html">{META[s]["name"]}</a></td><td>{META[s]["region"]}</td>'
+        f'<td><a href="/downloads/prayer-times-{TAG}-{s}.pdf" download>PDF</a></td></tr>' for s in cities)
+    return head + f"""<main id="main"><article>
+<nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="{SITE}/">الرئيسية</a></li><li aria-current="page">مواقيت الصلاة الشهرية PDF</li></ol></nav>
+<h1>مواقيت الصلاة الشهرية PDF لكل مدينة</h1>
+<p class="date-line">آخر تحديث: <time datetime="{TODAY.isoformat()}">{ar(TODAY.day)} {MONTHS[TODAY.month-1]} {ar(TODAY.year)}</time></p>
+<p class="lead">جدول مواقيت الصلاة لشهر {MONTHS[M-1]} {ar(Y)} كامل، ملف PDF لكل مدينة من ٧٢ مدينة سعودية، فيه الفجر
+والشروق والظهر والعصر والمغرب والعشاء لكل يوم، جاهز للطباعة على ورقة A4. الأوقات بطريقة أم القرى، والعشاء بعد
+المغرب بتسعين دقيقة لأن الشهر مش رمضان.</p>
+<section>
+<h2>نزّل جدول مدينتك</h2>
+<div class="table-wrap"><table><caption>مواقيت الصلاة {MONTHS[M-1]} {ar(Y)} — ملف PDF لكل مدينة</caption>
+<thead><tr><th>المدينة</th><th>المنطقة</th><th>الملف</th></tr></thead><tbody>{rows}</tbody></table></div>
+</section>
+<section>
+<h2>إيه اللي جوه الملف</h2>
+<p>الملف صفحة واحدة فيها {ar(len(DAYS))} صف، صف لكل يوم في الشهر، وسبع أعمدة: الفجر، الشروق، الظهر، العصر، المغرب،
+العشاء، واليوم. مفيش زخرفة ولا صور، لأن الملف معمول للطباعة على ورق أبيض عادي وتعليقه في البيت أو المسجد.</p>
+<p>الأوقات محسوبة بطريقة أم القرى زي باقي صفحات الموقع، وممكن تفرق دقيقة عن تقويم تاني. المرجع عند الاختلاف أذان بلدك.</p>
+</section>
+</article></main>""" + foot
+
+
+def main():
+    cities = sorted(META.keys(), key=lambda s: META[s]["name"])
+    dl = os.path.join(ROOT, "downloads")
+    os.makedirs(dl, exist_ok=True)
+    os.makedirs("/tmp/mprint", exist_ok=True)
+    # drop earlier months so the repo does not grow
+    for fn in os.listdir(dl):
+        m = re.match(r"prayer-times-(\d{4}-\d{2})-.+\.pdf$", fn)
+        if m and m.group(1) != TAG:
+            os.remove(os.path.join(dl, fn))
+    if not os.environ.get("SKIP_PDF"):
+        for s in cities:
+            pp = os.path.join(dl, f"prayer-times-{TAG}-{s}.pdf")
+            if os.path.exists(pp) and os.path.getsize(pp) > 40000:
+                continue
+            rows = city_rows(s)
+            hp = f"/tmp/mprint/{s}.html"
+            with open(hp, "w", encoding="utf-8") as fh:
+                fh.write(pdf_html(s, rows))
+            render(hp, pp)
+    with open(os.path.join(ROOT, "prayer-times-monthly-pdf.html"), "w", encoding="utf-8") as fh:
+        fh.write(index_page(cities))
+    print("cities", len(cities), "tag", TAG)
+
+
+if __name__ == "__main__":
+    main()
