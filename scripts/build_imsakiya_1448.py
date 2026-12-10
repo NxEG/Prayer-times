@@ -424,6 +424,7 @@ def page(slug, f):
 
     return head + f"""<main id="main">
 <article>
+<nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="{SITE}/">الرئيسية</a></li><li><a href="{SITE}/ramadan-imsakiya.html">إمساكية رمضان</a></li><li aria-current="page">إمساكية {f['name']}</li></ol></nav>
 <h1>إمساكية رمضان ١٤٤٨ في {f['name']}</h1>
 <p class="date-line">آخر تحديث: <time datetime="2026-12-10">2026-12-10</time></p>
 <p class="lead">{fill(PROSE[slug]['intro'], f)}</p>
