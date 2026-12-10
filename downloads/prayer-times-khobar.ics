@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — الخبر
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T045100
+DTEND;TZID=Asia/Riyadh:20261210T050600
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T113200
+DTEND;TZID=Asia/Riyadh:20261210T114700
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T142800
+DTEND;TZID=Asia/Riyadh:20261210T144300
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T164800
+DTEND;TZID=Asia/Riyadh:20261210T170300
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T181800
+DTEND;TZID=Asia/Riyadh:20261210T183300
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T045200
+DTEND;TZID=Asia/Riyadh:20261211T050700
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T113200
+DTEND;TZID=Asia/Riyadh:20261211T114700
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T142900
+DTEND;TZID=Asia/Riyadh:20261211T144400
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T164800
+DTEND;TZID=Asia/Riyadh:20261211T170300
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T181800
+DTEND;TZID=Asia/Riyadh:20261211T183300
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T045300
+DTEND;TZID=Asia/Riyadh:20261212T050800
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T113300
+DTEND;TZID=Asia/Riyadh:20261212T114800
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T142900
+DTEND;TZID=Asia/Riyadh:20261212T144400
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T164800
+DTEND;TZID=Asia/Riyadh:20261212T170300
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T181800
+DTEND;TZID=Asia/Riyadh:20261212T183300
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T045300
+DTEND;TZID=Asia/Riyadh:20261213T050800
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T113300
+DTEND;TZID=Asia/Riyadh:20261213T114800
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T142900
+DTEND;TZID=Asia/Riyadh:20261213T144400
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T164900
+DTEND;TZID=Asia/Riyadh:20261213T170400
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T181900
+DTEND;TZID=Asia/Riyadh:20261213T183400
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T045400
+DTEND;TZID=Asia/Riyadh:20261214T050900
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T113400
+DTEND;TZID=Asia/Riyadh:20261214T114900
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T143000
+DTEND;TZID=Asia/Riyadh:20261214T144500
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T164900
+DTEND;TZID=Asia/Riyadh:20261214T170400
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T181900
+DTEND;TZID=Asia/Riyadh:20261214T183400
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T045400
+DTEND;TZID=Asia/Riyadh:20261215T050900
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T113400
+DTEND;TZID=Asia/Riyadh:20261215T114900
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T143000
+DTEND;TZID=Asia/Riyadh:20261215T144500
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T164900
+DTEND;TZID=Asia/Riyadh:20261215T170400
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T181900
+DTEND;TZID=Asia/Riyadh:20261215T183400
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T045500
+DTEND;TZID=Asia/Riyadh:20261216T051000
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T113500
+DTEND;TZID=Asia/Riyadh:20261216T115000
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T143000
+DTEND;TZID=Asia/Riyadh:20261216T144500
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T165000
+DTEND;TZID=Asia/Riyadh:20261216T170500
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T182000
+DTEND;TZID=Asia/Riyadh:20261216T183500
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T045600
+DTEND;TZID=Asia/Riyadh:20261217T051100
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T113500
+DTEND;TZID=Asia/Riyadh:20261217T115000
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T143100
+DTEND;TZID=Asia/Riyadh:20261217T144600
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T165000
+DTEND;TZID=Asia/Riyadh:20261217T170500
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T182000
+DTEND;TZID=Asia/Riyadh:20261217T183500
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T045600
+DTEND;TZID=Asia/Riyadh:20261218T051100
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T113600
+DTEND;TZID=Asia/Riyadh:20261218T115100
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T143100
+DTEND;TZID=Asia/Riyadh:20261218T144600
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T165100
+DTEND;TZID=Asia/Riyadh:20261218T170600
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T182100
+DTEND;TZID=Asia/Riyadh:20261218T183600
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T045700
+DTEND;TZID=Asia/Riyadh:20261219T051200
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T113600
+DTEND;TZID=Asia/Riyadh:20261219T115100
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T143200
+DTEND;TZID=Asia/Riyadh:20261219T144700
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T165100
+DTEND;TZID=Asia/Riyadh:20261219T170600
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T182100
+DTEND;TZID=Asia/Riyadh:20261219T183600
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T045700
+DTEND;TZID=Asia/Riyadh:20261220T051200
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T113700
+DTEND;TZID=Asia/Riyadh:20261220T115200
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T143200
+DTEND;TZID=Asia/Riyadh:20261220T144700
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T165100
+DTEND;TZID=Asia/Riyadh:20261220T170600
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T182100
+DTEND;TZID=Asia/Riyadh:20261220T183600
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T045800
+DTEND;TZID=Asia/Riyadh:20261221T051300
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T113700
+DTEND;TZID=Asia/Riyadh:20261221T115200
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T143300
+DTEND;TZID=Asia/Riyadh:20261221T144800
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T165200
+DTEND;TZID=Asia/Riyadh:20261221T170700
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T182200
+DTEND;TZID=Asia/Riyadh:20261221T183700
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T045800
+DTEND;TZID=Asia/Riyadh:20261222T051300
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T113800
+DTEND;TZID=Asia/Riyadh:20261222T115300
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T143300
+DTEND;TZID=Asia/Riyadh:20261222T144800
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T165200
+DTEND;TZID=Asia/Riyadh:20261222T170700
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T182200
+DTEND;TZID=Asia/Riyadh:20261222T183700
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T045900
+DTEND;TZID=Asia/Riyadh:20261223T051400
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T113800
+DTEND;TZID=Asia/Riyadh:20261223T115300
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T143400
+DTEND;TZID=Asia/Riyadh:20261223T144900
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T165300
+DTEND;TZID=Asia/Riyadh:20261223T170800
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T182300
+DTEND;TZID=Asia/Riyadh:20261223T183800
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T045900
+DTEND;TZID=Asia/Riyadh:20261224T051400
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T113900
+DTEND;TZID=Asia/Riyadh:20261224T115400
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T143400
+DTEND;TZID=Asia/Riyadh:20261224T144900
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T165400
+DTEND;TZID=Asia/Riyadh:20261224T170900
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T182400
+DTEND;TZID=Asia/Riyadh:20261224T183900
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T050000
+DTEND;TZID=Asia/Riyadh:20261225T051500
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T113900
+DTEND;TZID=Asia/Riyadh:20261225T115400
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T143500
+DTEND;TZID=Asia/Riyadh:20261225T145000
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T165400
+DTEND;TZID=Asia/Riyadh:20261225T170900
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T182400
+DTEND;TZID=Asia/Riyadh:20261225T183900
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T050000
+DTEND;TZID=Asia/Riyadh:20261226T051500
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T114000
+DTEND;TZID=Asia/Riyadh:20261226T115500
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T143500
+DTEND;TZID=Asia/Riyadh:20261226T145000
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T165500
+DTEND;TZID=Asia/Riyadh:20261226T171000
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T182500
+DTEND;TZID=Asia/Riyadh:20261226T184000
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T050000
+DTEND;TZID=Asia/Riyadh:20261227T051500
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T114000
+DTEND;TZID=Asia/Riyadh:20261227T115500
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T143600
+DTEND;TZID=Asia/Riyadh:20261227T145100
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T165500
+DTEND;TZID=Asia/Riyadh:20261227T171000
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T182500
+DTEND;TZID=Asia/Riyadh:20261227T184000
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T050100
+DTEND;TZID=Asia/Riyadh:20261228T051600
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T114100
+DTEND;TZID=Asia/Riyadh:20261228T115600
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T143700
+DTEND;TZID=Asia/Riyadh:20261228T145200
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T165600
+DTEND;TZID=Asia/Riyadh:20261228T171100
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T182600
+DTEND;TZID=Asia/Riyadh:20261228T184100
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T050100
+DTEND;TZID=Asia/Riyadh:20261229T051600
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T114100
+DTEND;TZID=Asia/Riyadh:20261229T115600
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T143700
+DTEND;TZID=Asia/Riyadh:20261229T145200
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T165600
+DTEND;TZID=Asia/Riyadh:20261229T171100
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T182600
+DTEND;TZID=Asia/Riyadh:20261229T184100
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T050200
+DTEND;TZID=Asia/Riyadh:20261230T051700
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T114200
+DTEND;TZID=Asia/Riyadh:20261230T115700
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T143800
+DTEND;TZID=Asia/Riyadh:20261230T145300
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T165700
+DTEND;TZID=Asia/Riyadh:20261230T171200
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T182700
+DTEND;TZID=Asia/Riyadh:20261230T184200
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T050200
+DTEND;TZID=Asia/Riyadh:20261231T051700
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T114200
+DTEND;TZID=Asia/Riyadh:20261231T115700
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T143800
+DTEND;TZID=Asia/Riyadh:20261231T145300
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T165800
+DTEND;TZID=Asia/Riyadh:20261231T171300
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T182800
+DTEND;TZID=Asia/Riyadh:20261231T184300
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T050200
+DTEND;TZID=Asia/Riyadh:20270101T051700
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T114300
+DTEND;TZID=Asia/Riyadh:20270101T115800
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T143900
+DTEND;TZID=Asia/Riyadh:20270101T145400
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T165800
+DTEND;TZID=Asia/Riyadh:20270101T171300
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T182800
+DTEND;TZID=Asia/Riyadh:20270101T184300
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T050300
+DTEND;TZID=Asia/Riyadh:20270102T051800
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T114300
+DTEND;TZID=Asia/Riyadh:20270102T115800
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T144000
+DTEND;TZID=Asia/Riyadh:20270102T145500
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T165900
+DTEND;TZID=Asia/Riyadh:20270102T171400
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T182900
+DTEND;TZID=Asia/Riyadh:20270102T184400
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T050300
+DTEND;TZID=Asia/Riyadh:20270103T051800
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T114400
+DTEND;TZID=Asia/Riyadh:20270103T115900
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T144000
+DTEND;TZID=Asia/Riyadh:20270103T145500
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T170000
+DTEND;TZID=Asia/Riyadh:20270103T171500
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T183000
+DTEND;TZID=Asia/Riyadh:20270103T184500
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T050300
+DTEND;TZID=Asia/Riyadh:20270104T051800
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T114400
+DTEND;TZID=Asia/Riyadh:20270104T115900
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T144100
+DTEND;TZID=Asia/Riyadh:20270104T145600
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T170000
+DTEND;TZID=Asia/Riyadh:20270104T171500
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T183000
+DTEND;TZID=Asia/Riyadh:20270104T184500
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T050400
+DTEND;TZID=Asia/Riyadh:20270105T051900
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T114400
+DTEND;TZID=Asia/Riyadh:20270105T115900
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T144200
+DTEND;TZID=Asia/Riyadh:20270105T145700
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T170100
+DTEND;TZID=Asia/Riyadh:20270105T171600
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T183100
+DTEND;TZID=Asia/Riyadh:20270105T184600
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T050400
+DTEND;TZID=Asia/Riyadh:20270106T051900
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T114500
+DTEND;TZID=Asia/Riyadh:20270106T120000
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T144200
+DTEND;TZID=Asia/Riyadh:20270106T145700
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T170200
+DTEND;TZID=Asia/Riyadh:20270106T171700
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T183200
+DTEND;TZID=Asia/Riyadh:20270106T184700
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T050400
+DTEND;TZID=Asia/Riyadh:20270107T051900
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T114500
+DTEND;TZID=Asia/Riyadh:20270107T120000
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T144300
+DTEND;TZID=Asia/Riyadh:20270107T145800
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T170300
+DTEND;TZID=Asia/Riyadh:20270107T171800
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T183300
+DTEND;TZID=Asia/Riyadh:20270107T184800
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T050400
+DTEND;TZID=Asia/Riyadh:20270108T051900
+SUMMARY:الفجر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T114600
+DTEND;TZID=Asia/Riyadh:20270108T120100
+SUMMARY:الظهر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T144400
+DTEND;TZID=Asia/Riyadh:20270108T145900
+SUMMARY:العصر — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T170300
+DTEND;TZID=Asia/Riyadh:20270108T171800
+SUMMARY:المغرب — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-khobar@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T183300
+DTEND;TZID=Asia/Riyadh:20270108T184800
+SUMMARY:العشاء — الخبر
+LOCATION:الخبر, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khobar.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

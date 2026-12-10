@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — ضباء
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T055100
+DTEND;TZID=Asia/Riyadh:20261210T060600
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T123000
+DTEND;TZID=Asia/Riyadh:20261210T124500
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T152400
+DTEND;TZID=Asia/Riyadh:20261210T153900
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T174400
+DTEND;TZID=Asia/Riyadh:20261210T175900
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T191400
+DTEND;TZID=Asia/Riyadh:20261210T192900
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T055200
+DTEND;TZID=Asia/Riyadh:20261211T060700
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T123000
+DTEND;TZID=Asia/Riyadh:20261211T124500
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T152500
+DTEND;TZID=Asia/Riyadh:20261211T154000
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T174400
+DTEND;TZID=Asia/Riyadh:20261211T175900
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T191400
+DTEND;TZID=Asia/Riyadh:20261211T192900
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T055200
+DTEND;TZID=Asia/Riyadh:20261212T060700
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T123100
+DTEND;TZID=Asia/Riyadh:20261212T124600
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T152500
+DTEND;TZID=Asia/Riyadh:20261212T154000
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T174400
+DTEND;TZID=Asia/Riyadh:20261212T175900
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T191400
+DTEND;TZID=Asia/Riyadh:20261212T192900
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T055300
+DTEND;TZID=Asia/Riyadh:20261213T060800
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T123100
+DTEND;TZID=Asia/Riyadh:20261213T124600
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T152500
+DTEND;TZID=Asia/Riyadh:20261213T154000
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T174400
+DTEND;TZID=Asia/Riyadh:20261213T175900
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T191400
+DTEND;TZID=Asia/Riyadh:20261213T192900
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T055300
+DTEND;TZID=Asia/Riyadh:20261214T060800
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T123200
+DTEND;TZID=Asia/Riyadh:20261214T124700
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T152600
+DTEND;TZID=Asia/Riyadh:20261214T154100
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T174500
+DTEND;TZID=Asia/Riyadh:20261214T180000
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T191500
+DTEND;TZID=Asia/Riyadh:20261214T193000
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T055400
+DTEND;TZID=Asia/Riyadh:20261215T060900
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T123200
+DTEND;TZID=Asia/Riyadh:20261215T124700
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T152600
+DTEND;TZID=Asia/Riyadh:20261215T154100
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T174500
+DTEND;TZID=Asia/Riyadh:20261215T180000
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T191500
+DTEND;TZID=Asia/Riyadh:20261215T193000
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T055500
+DTEND;TZID=Asia/Riyadh:20261216T061000
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T123300
+DTEND;TZID=Asia/Riyadh:20261216T124800
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T152600
+DTEND;TZID=Asia/Riyadh:20261216T154100
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T174500
+DTEND;TZID=Asia/Riyadh:20261216T180000
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T191500
+DTEND;TZID=Asia/Riyadh:20261216T193000
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T055500
+DTEND;TZID=Asia/Riyadh:20261217T061000
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T123300
+DTEND;TZID=Asia/Riyadh:20261217T124800
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T152700
+DTEND;TZID=Asia/Riyadh:20261217T154200
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T174600
+DTEND;TZID=Asia/Riyadh:20261217T180100
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T191600
+DTEND;TZID=Asia/Riyadh:20261217T193100
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T055600
+DTEND;TZID=Asia/Riyadh:20261218T061100
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T123400
+DTEND;TZID=Asia/Riyadh:20261218T124900
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T152700
+DTEND;TZID=Asia/Riyadh:20261218T154200
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T174600
+DTEND;TZID=Asia/Riyadh:20261218T180100
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T191600
+DTEND;TZID=Asia/Riyadh:20261218T193100
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T055600
+DTEND;TZID=Asia/Riyadh:20261219T061100
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T123400
+DTEND;TZID=Asia/Riyadh:20261219T124900
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T152800
+DTEND;TZID=Asia/Riyadh:20261219T154300
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T174700
+DTEND;TZID=Asia/Riyadh:20261219T180200
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T191700
+DTEND;TZID=Asia/Riyadh:20261219T193200
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T055700
+DTEND;TZID=Asia/Riyadh:20261220T061200
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T123500
+DTEND;TZID=Asia/Riyadh:20261220T125000
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T152800
+DTEND;TZID=Asia/Riyadh:20261220T154300
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T174700
+DTEND;TZID=Asia/Riyadh:20261220T180200
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T191700
+DTEND;TZID=Asia/Riyadh:20261220T193200
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T055700
+DTEND;TZID=Asia/Riyadh:20261221T061200
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T123500
+DTEND;TZID=Asia/Riyadh:20261221T125000
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T152900
+DTEND;TZID=Asia/Riyadh:20261221T154400
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T174800
+DTEND;TZID=Asia/Riyadh:20261221T180300
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T191800
+DTEND;TZID=Asia/Riyadh:20261221T193300
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T055800
+DTEND;TZID=Asia/Riyadh:20261222T061300
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T123600
+DTEND;TZID=Asia/Riyadh:20261222T125100
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T152900
+DTEND;TZID=Asia/Riyadh:20261222T154400
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T174800
+DTEND;TZID=Asia/Riyadh:20261222T180300
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T191800
+DTEND;TZID=Asia/Riyadh:20261222T193300
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T055800
+DTEND;TZID=Asia/Riyadh:20261223T061300
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T123600
+DTEND;TZID=Asia/Riyadh:20261223T125100
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T153000
+DTEND;TZID=Asia/Riyadh:20261223T154500
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T174900
+DTEND;TZID=Asia/Riyadh:20261223T180400
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T191900
+DTEND;TZID=Asia/Riyadh:20261223T193400
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T055900
+DTEND;TZID=Asia/Riyadh:20261224T061400
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T123700
+DTEND;TZID=Asia/Riyadh:20261224T125200
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T153000
+DTEND;TZID=Asia/Riyadh:20261224T154500
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T174900
+DTEND;TZID=Asia/Riyadh:20261224T180400
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T191900
+DTEND;TZID=Asia/Riyadh:20261224T193400
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T055900
+DTEND;TZID=Asia/Riyadh:20261225T061400
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T123700
+DTEND;TZID=Asia/Riyadh:20261225T125200
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T153100
+DTEND;TZID=Asia/Riyadh:20261225T154600
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T175000
+DTEND;TZID=Asia/Riyadh:20261225T180500
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T192000
+DTEND;TZID=Asia/Riyadh:20261225T193500
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T060000
+DTEND;TZID=Asia/Riyadh:20261226T061500
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T123800
+DTEND;TZID=Asia/Riyadh:20261226T125300
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T153100
+DTEND;TZID=Asia/Riyadh:20261226T154600
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T175000
+DTEND;TZID=Asia/Riyadh:20261226T180500
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T192000
+DTEND;TZID=Asia/Riyadh:20261226T193500
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T060000
+DTEND;TZID=Asia/Riyadh:20261227T061500
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T123800
+DTEND;TZID=Asia/Riyadh:20261227T125300
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T153200
+DTEND;TZID=Asia/Riyadh:20261227T154700
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T175100
+DTEND;TZID=Asia/Riyadh:20261227T180600
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T192100
+DTEND;TZID=Asia/Riyadh:20261227T193600
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T060000
+DTEND;TZID=Asia/Riyadh:20261228T061500
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T123900
+DTEND;TZID=Asia/Riyadh:20261228T125400
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T153300
+DTEND;TZID=Asia/Riyadh:20261228T154800
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T175200
+DTEND;TZID=Asia/Riyadh:20261228T180700
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T192200
+DTEND;TZID=Asia/Riyadh:20261228T193700
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T060100
+DTEND;TZID=Asia/Riyadh:20261229T061600
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T123900
+DTEND;TZID=Asia/Riyadh:20261229T125400
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T153300
+DTEND;TZID=Asia/Riyadh:20261229T154800
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T175200
+DTEND;TZID=Asia/Riyadh:20261229T180700
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T192200
+DTEND;TZID=Asia/Riyadh:20261229T193700
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T060100
+DTEND;TZID=Asia/Riyadh:20261230T061600
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T124000
+DTEND;TZID=Asia/Riyadh:20261230T125500
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T153400
+DTEND;TZID=Asia/Riyadh:20261230T154900
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T175300
+DTEND;TZID=Asia/Riyadh:20261230T180800
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T192300
+DTEND;TZID=Asia/Riyadh:20261230T193800
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T060200
+DTEND;TZID=Asia/Riyadh:20261231T061700
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T124000
+DTEND;TZID=Asia/Riyadh:20261231T125500
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T153400
+DTEND;TZID=Asia/Riyadh:20261231T154900
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T175300
+DTEND;TZID=Asia/Riyadh:20261231T180800
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T192300
+DTEND;TZID=Asia/Riyadh:20261231T193800
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T060200
+DTEND;TZID=Asia/Riyadh:20270101T061700
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T124100
+DTEND;TZID=Asia/Riyadh:20270101T125600
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T153500
+DTEND;TZID=Asia/Riyadh:20270101T155000
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T175400
+DTEND;TZID=Asia/Riyadh:20270101T180900
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T192400
+DTEND;TZID=Asia/Riyadh:20270101T193900
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T060200
+DTEND;TZID=Asia/Riyadh:20270102T061700
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T124100
+DTEND;TZID=Asia/Riyadh:20270102T125600
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T153600
+DTEND;TZID=Asia/Riyadh:20270102T155100
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T175500
+DTEND;TZID=Asia/Riyadh:20270102T181000
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T192500
+DTEND;TZID=Asia/Riyadh:20270102T194000
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T060300
+DTEND;TZID=Asia/Riyadh:20270103T061800
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T124200
+DTEND;TZID=Asia/Riyadh:20270103T125700
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T153600
+DTEND;TZID=Asia/Riyadh:20270103T155100
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T175600
+DTEND;TZID=Asia/Riyadh:20270103T181100
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T192600
+DTEND;TZID=Asia/Riyadh:20270103T194100
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T060300
+DTEND;TZID=Asia/Riyadh:20270104T061800
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T124200
+DTEND;TZID=Asia/Riyadh:20270104T125700
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T153700
+DTEND;TZID=Asia/Riyadh:20270104T155200
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T175600
+DTEND;TZID=Asia/Riyadh:20270104T181100
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T192600
+DTEND;TZID=Asia/Riyadh:20270104T194100
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T060300
+DTEND;TZID=Asia/Riyadh:20270105T061800
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T124300
+DTEND;TZID=Asia/Riyadh:20270105T125800
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T153800
+DTEND;TZID=Asia/Riyadh:20270105T155300
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T175700
+DTEND;TZID=Asia/Riyadh:20270105T181200
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T192700
+DTEND;TZID=Asia/Riyadh:20270105T194200
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T060300
+DTEND;TZID=Asia/Riyadh:20270106T061800
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T124300
+DTEND;TZID=Asia/Riyadh:20270106T125800
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T153800
+DTEND;TZID=Asia/Riyadh:20270106T155300
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T175800
+DTEND;TZID=Asia/Riyadh:20270106T181300
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T192800
+DTEND;TZID=Asia/Riyadh:20270106T194300
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T060400
+DTEND;TZID=Asia/Riyadh:20270107T061900
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T124300
+DTEND;TZID=Asia/Riyadh:20270107T125800
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T153900
+DTEND;TZID=Asia/Riyadh:20270107T155400
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T175800
+DTEND;TZID=Asia/Riyadh:20270107T181300
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T192800
+DTEND;TZID=Asia/Riyadh:20270107T194300
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T060400
+DTEND;TZID=Asia/Riyadh:20270108T061900
+SUMMARY:الفجر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T124400
+DTEND;TZID=Asia/Riyadh:20270108T125900
+SUMMARY:الظهر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T154000
+DTEND;TZID=Asia/Riyadh:20270108T155500
+SUMMARY:العصر — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T175900
+DTEND;TZID=Asia/Riyadh:20270108T181400
+SUMMARY:المغرب — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-duba@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T192900
+DTEND;TZID=Asia/Riyadh:20270108T194400
+SUMMARY:العشاء — ضباء
+LOCATION:ضباء, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-duba.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — أملج
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T054200
+DTEND;TZID=Asia/Riyadh:20261210T055700
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T122400
+DTEND;TZID=Asia/Riyadh:20261210T123900
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T152200
+DTEND;TZID=Asia/Riyadh:20261210T153700
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T174200
+DTEND;TZID=Asia/Riyadh:20261210T175700
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T191200
+DTEND;TZID=Asia/Riyadh:20261210T192700
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T054200
+DTEND;TZID=Asia/Riyadh:20261211T055700
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T122400
+DTEND;TZID=Asia/Riyadh:20261211T123900
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T152300
+DTEND;TZID=Asia/Riyadh:20261211T153800
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T174200
+DTEND;TZID=Asia/Riyadh:20261211T175700
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T191200
+DTEND;TZID=Asia/Riyadh:20261211T192700
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T054300
+DTEND;TZID=Asia/Riyadh:20261212T055800
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T122500
+DTEND;TZID=Asia/Riyadh:20261212T124000
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T152300
+DTEND;TZID=Asia/Riyadh:20261212T153800
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T174300
+DTEND;TZID=Asia/Riyadh:20261212T175800
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T191300
+DTEND;TZID=Asia/Riyadh:20261212T192800
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T054300
+DTEND;TZID=Asia/Riyadh:20261213T055800
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T122500
+DTEND;TZID=Asia/Riyadh:20261213T124000
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T152300
+DTEND;TZID=Asia/Riyadh:20261213T153800
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T174300
+DTEND;TZID=Asia/Riyadh:20261213T175800
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T191300
+DTEND;TZID=Asia/Riyadh:20261213T192800
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T054400
+DTEND;TZID=Asia/Riyadh:20261214T055900
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T122600
+DTEND;TZID=Asia/Riyadh:20261214T124100
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T152400
+DTEND;TZID=Asia/Riyadh:20261214T153900
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T174300
+DTEND;TZID=Asia/Riyadh:20261214T175800
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T191300
+DTEND;TZID=Asia/Riyadh:20261214T192800
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T054400
+DTEND;TZID=Asia/Riyadh:20261215T055900
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T122600
+DTEND;TZID=Asia/Riyadh:20261215T124100
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T152400
+DTEND;TZID=Asia/Riyadh:20261215T153900
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T174400
+DTEND;TZID=Asia/Riyadh:20261215T175900
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T191400
+DTEND;TZID=Asia/Riyadh:20261215T192900
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T054500
+DTEND;TZID=Asia/Riyadh:20261216T060000
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T122700
+DTEND;TZID=Asia/Riyadh:20261216T124200
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T152500
+DTEND;TZID=Asia/Riyadh:20261216T154000
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T174400
+DTEND;TZID=Asia/Riyadh:20261216T175900
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T191400
+DTEND;TZID=Asia/Riyadh:20261216T192900
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T054600
+DTEND;TZID=Asia/Riyadh:20261217T060100
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T122700
+DTEND;TZID=Asia/Riyadh:20261217T124200
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T152500
+DTEND;TZID=Asia/Riyadh:20261217T154000
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T174500
+DTEND;TZID=Asia/Riyadh:20261217T180000
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T191500
+DTEND;TZID=Asia/Riyadh:20261217T193000
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T054600
+DTEND;TZID=Asia/Riyadh:20261218T060100
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T122800
+DTEND;TZID=Asia/Riyadh:20261218T124300
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T152500
+DTEND;TZID=Asia/Riyadh:20261218T154000
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T174500
+DTEND;TZID=Asia/Riyadh:20261218T180000
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T191500
+DTEND;TZID=Asia/Riyadh:20261218T193000
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T054700
+DTEND;TZID=Asia/Riyadh:20261219T060200
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T122800
+DTEND;TZID=Asia/Riyadh:20261219T124300
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T152600
+DTEND;TZID=Asia/Riyadh:20261219T154100
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T174500
+DTEND;TZID=Asia/Riyadh:20261219T180000
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T191500
+DTEND;TZID=Asia/Riyadh:20261219T193000
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T054700
+DTEND;TZID=Asia/Riyadh:20261220T060200
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T122900
+DTEND;TZID=Asia/Riyadh:20261220T124400
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T152600
+DTEND;TZID=Asia/Riyadh:20261220T154100
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T174600
+DTEND;TZID=Asia/Riyadh:20261220T180100
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T191600
+DTEND;TZID=Asia/Riyadh:20261220T193100
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T054800
+DTEND;TZID=Asia/Riyadh:20261221T060300
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T122900
+DTEND;TZID=Asia/Riyadh:20261221T124400
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T152700
+DTEND;TZID=Asia/Riyadh:20261221T154200
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T174600
+DTEND;TZID=Asia/Riyadh:20261221T180100
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T191600
+DTEND;TZID=Asia/Riyadh:20261221T193100
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T054800
+DTEND;TZID=Asia/Riyadh:20261222T060300
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T123000
+DTEND;TZID=Asia/Riyadh:20261222T124500
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T152700
+DTEND;TZID=Asia/Riyadh:20261222T154200
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T174700
+DTEND;TZID=Asia/Riyadh:20261222T180200
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T191700
+DTEND;TZID=Asia/Riyadh:20261222T193200
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T054900
+DTEND;TZID=Asia/Riyadh:20261223T060400
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T123000
+DTEND;TZID=Asia/Riyadh:20261223T124500
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T152800
+DTEND;TZID=Asia/Riyadh:20261223T154300
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T174700
+DTEND;TZID=Asia/Riyadh:20261223T180200
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T191700
+DTEND;TZID=Asia/Riyadh:20261223T193200
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T054900
+DTEND;TZID=Asia/Riyadh:20261224T060400
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T123100
+DTEND;TZID=Asia/Riyadh:20261224T124600
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T152800
+DTEND;TZID=Asia/Riyadh:20261224T154300
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T174800
+DTEND;TZID=Asia/Riyadh:20261224T180300
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T191800
+DTEND;TZID=Asia/Riyadh:20261224T193300
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T055000
+DTEND;TZID=Asia/Riyadh:20261225T060500
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T123100
+DTEND;TZID=Asia/Riyadh:20261225T124600
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T152900
+DTEND;TZID=Asia/Riyadh:20261225T154400
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T174900
+DTEND;TZID=Asia/Riyadh:20261225T180400
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T191900
+DTEND;TZID=Asia/Riyadh:20261225T193400
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T055000
+DTEND;TZID=Asia/Riyadh:20261226T060500
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T123200
+DTEND;TZID=Asia/Riyadh:20261226T124700
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T152900
+DTEND;TZID=Asia/Riyadh:20261226T154400
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T174900
+DTEND;TZID=Asia/Riyadh:20261226T180400
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T191900
+DTEND;TZID=Asia/Riyadh:20261226T193400
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T055100
+DTEND;TZID=Asia/Riyadh:20261227T060600
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T123200
+DTEND;TZID=Asia/Riyadh:20261227T124700
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T153000
+DTEND;TZID=Asia/Riyadh:20261227T154500
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T175000
+DTEND;TZID=Asia/Riyadh:20261227T180500
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T192000
+DTEND;TZID=Asia/Riyadh:20261227T193500
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T055100
+DTEND;TZID=Asia/Riyadh:20261228T060600
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T123200
+DTEND;TZID=Asia/Riyadh:20261228T124700
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T153100
+DTEND;TZID=Asia/Riyadh:20261228T154600
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T175000
+DTEND;TZID=Asia/Riyadh:20261228T180500
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T192000
+DTEND;TZID=Asia/Riyadh:20261228T193500
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T055100
+DTEND;TZID=Asia/Riyadh:20261229T060600
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T123300
+DTEND;TZID=Asia/Riyadh:20261229T124800
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T153100
+DTEND;TZID=Asia/Riyadh:20261229T154600
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T175100
+DTEND;TZID=Asia/Riyadh:20261229T180600
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T192100
+DTEND;TZID=Asia/Riyadh:20261229T193600
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T055200
+DTEND;TZID=Asia/Riyadh:20261230T060700
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T123300
+DTEND;TZID=Asia/Riyadh:20261230T124800
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T153200
+DTEND;TZID=Asia/Riyadh:20261230T154700
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T175100
+DTEND;TZID=Asia/Riyadh:20261230T180600
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T192100
+DTEND;TZID=Asia/Riyadh:20261230T193600
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T055200
+DTEND;TZID=Asia/Riyadh:20261231T060700
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T123400
+DTEND;TZID=Asia/Riyadh:20261231T124900
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T153200
+DTEND;TZID=Asia/Riyadh:20261231T154700
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T175200
+DTEND;TZID=Asia/Riyadh:20261231T180700
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T192200
+DTEND;TZID=Asia/Riyadh:20261231T193700
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T055200
+DTEND;TZID=Asia/Riyadh:20270101T060700
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T123400
+DTEND;TZID=Asia/Riyadh:20270101T124900
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T153300
+DTEND;TZID=Asia/Riyadh:20270101T154800
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T175300
+DTEND;TZID=Asia/Riyadh:20270101T180800
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T192300
+DTEND;TZID=Asia/Riyadh:20270101T193800
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T055300
+DTEND;TZID=Asia/Riyadh:20270102T060800
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T123500
+DTEND;TZID=Asia/Riyadh:20270102T125000
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T153400
+DTEND;TZID=Asia/Riyadh:20270102T154900
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T175300
+DTEND;TZID=Asia/Riyadh:20270102T180800
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T192300
+DTEND;TZID=Asia/Riyadh:20270102T193800
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T055300
+DTEND;TZID=Asia/Riyadh:20270103T060800
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T123500
+DTEND;TZID=Asia/Riyadh:20270103T125000
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T153400
+DTEND;TZID=Asia/Riyadh:20270103T154900
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T175400
+DTEND;TZID=Asia/Riyadh:20270103T180900
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T192400
+DTEND;TZID=Asia/Riyadh:20270103T193900
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T055300
+DTEND;TZID=Asia/Riyadh:20270104T060800
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T123600
+DTEND;TZID=Asia/Riyadh:20270104T125100
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T153500
+DTEND;TZID=Asia/Riyadh:20270104T155000
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T175500
+DTEND;TZID=Asia/Riyadh:20270104T181000
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T192500
+DTEND;TZID=Asia/Riyadh:20270104T194000
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T055400
+DTEND;TZID=Asia/Riyadh:20270105T060900
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T123600
+DTEND;TZID=Asia/Riyadh:20270105T125100
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T153600
+DTEND;TZID=Asia/Riyadh:20270105T155100
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T175500
+DTEND;TZID=Asia/Riyadh:20270105T181000
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T192500
+DTEND;TZID=Asia/Riyadh:20270105T194000
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T055400
+DTEND;TZID=Asia/Riyadh:20270106T060900
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T123700
+DTEND;TZID=Asia/Riyadh:20270106T125200
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T153600
+DTEND;TZID=Asia/Riyadh:20270106T155100
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T175600
+DTEND;TZID=Asia/Riyadh:20270106T181100
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T192600
+DTEND;TZID=Asia/Riyadh:20270106T194100
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T055400
+DTEND;TZID=Asia/Riyadh:20270107T060900
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T123700
+DTEND;TZID=Asia/Riyadh:20270107T125200
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T153700
+DTEND;TZID=Asia/Riyadh:20270107T155200
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T175700
+DTEND;TZID=Asia/Riyadh:20270107T181200
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T192700
+DTEND;TZID=Asia/Riyadh:20270107T194200
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T055400
+DTEND;TZID=Asia/Riyadh:20270108T060900
+SUMMARY:الفجر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T123800
+DTEND;TZID=Asia/Riyadh:20270108T125300
+SUMMARY:الظهر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T153800
+DTEND;TZID=Asia/Riyadh:20270108T155300
+SUMMARY:العصر — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T175800
+DTEND;TZID=Asia/Riyadh:20270108T181300
+SUMMARY:المغرب — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-umluj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T192800
+DTEND;TZID=Asia/Riyadh:20270108T194300
+SUMMARY:العشاء — أملج
+LOCATION:أملج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-umluj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

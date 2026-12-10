@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — بيشة
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T051300
+DTEND;TZID=Asia/Riyadh:20261210T052800
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T120200
+DTEND;TZID=Asia/Riyadh:20261210T121700
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T150900
+DTEND;TZID=Asia/Riyadh:20261210T152400
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T173100
+DTEND;TZID=Asia/Riyadh:20261210T174600
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T190100
+DTEND;TZID=Asia/Riyadh:20261210T191600
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T051400
+DTEND;TZID=Asia/Riyadh:20261211T052900
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T120300
+DTEND;TZID=Asia/Riyadh:20261211T121800
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T151000
+DTEND;TZID=Asia/Riyadh:20261211T152500
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T173100
+DTEND;TZID=Asia/Riyadh:20261211T174600
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T190100
+DTEND;TZID=Asia/Riyadh:20261211T191600
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T051400
+DTEND;TZID=Asia/Riyadh:20261212T052900
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T120300
+DTEND;TZID=Asia/Riyadh:20261212T121800
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T151000
+DTEND;TZID=Asia/Riyadh:20261212T152500
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T173100
+DTEND;TZID=Asia/Riyadh:20261212T174600
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T190100
+DTEND;TZID=Asia/Riyadh:20261212T191600
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T051500
+DTEND;TZID=Asia/Riyadh:20261213T053000
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T120400
+DTEND;TZID=Asia/Riyadh:20261213T121900
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T151000
+DTEND;TZID=Asia/Riyadh:20261213T152500
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T173200
+DTEND;TZID=Asia/Riyadh:20261213T174700
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T190200
+DTEND;TZID=Asia/Riyadh:20261213T191700
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T051500
+DTEND;TZID=Asia/Riyadh:20261214T053000
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T120400
+DTEND;TZID=Asia/Riyadh:20261214T121900
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T151100
+DTEND;TZID=Asia/Riyadh:20261214T152600
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T173200
+DTEND;TZID=Asia/Riyadh:20261214T174700
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T190200
+DTEND;TZID=Asia/Riyadh:20261214T191700
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T051600
+DTEND;TZID=Asia/Riyadh:20261215T053100
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T120500
+DTEND;TZID=Asia/Riyadh:20261215T122000
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T151100
+DTEND;TZID=Asia/Riyadh:20261215T152600
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T173300
+DTEND;TZID=Asia/Riyadh:20261215T174800
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T190300
+DTEND;TZID=Asia/Riyadh:20261215T191800
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T051700
+DTEND;TZID=Asia/Riyadh:20261216T053200
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T120500
+DTEND;TZID=Asia/Riyadh:20261216T122000
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T151200
+DTEND;TZID=Asia/Riyadh:20261216T152700
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T173300
+DTEND;TZID=Asia/Riyadh:20261216T174800
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T190300
+DTEND;TZID=Asia/Riyadh:20261216T191800
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T051700
+DTEND;TZID=Asia/Riyadh:20261217T053200
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T120600
+DTEND;TZID=Asia/Riyadh:20261217T122100
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T151200
+DTEND;TZID=Asia/Riyadh:20261217T152700
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T173300
+DTEND;TZID=Asia/Riyadh:20261217T174800
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T190300
+DTEND;TZID=Asia/Riyadh:20261217T191800
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T051800
+DTEND;TZID=Asia/Riyadh:20261218T053300
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T120600
+DTEND;TZID=Asia/Riyadh:20261218T122100
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T151200
+DTEND;TZID=Asia/Riyadh:20261218T152700
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T173400
+DTEND;TZID=Asia/Riyadh:20261218T174900
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T190400
+DTEND;TZID=Asia/Riyadh:20261218T191900
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T051800
+DTEND;TZID=Asia/Riyadh:20261219T053300
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T120700
+DTEND;TZID=Asia/Riyadh:20261219T122200
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T151300
+DTEND;TZID=Asia/Riyadh:20261219T152800
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T173400
+DTEND;TZID=Asia/Riyadh:20261219T174900
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T190400
+DTEND;TZID=Asia/Riyadh:20261219T191900
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T051900
+DTEND;TZID=Asia/Riyadh:20261220T053400
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T120700
+DTEND;TZID=Asia/Riyadh:20261220T122200
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T151300
+DTEND;TZID=Asia/Riyadh:20261220T152800
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T173500
+DTEND;TZID=Asia/Riyadh:20261220T175000
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T190500
+DTEND;TZID=Asia/Riyadh:20261220T192000
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T051900
+DTEND;TZID=Asia/Riyadh:20261221T053400
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T120800
+DTEND;TZID=Asia/Riyadh:20261221T122300
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T151400
+DTEND;TZID=Asia/Riyadh:20261221T152900
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T173500
+DTEND;TZID=Asia/Riyadh:20261221T175000
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T190500
+DTEND;TZID=Asia/Riyadh:20261221T192000
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T052000
+DTEND;TZID=Asia/Riyadh:20261222T053500
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T120800
+DTEND;TZID=Asia/Riyadh:20261222T122300
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T151400
+DTEND;TZID=Asia/Riyadh:20261222T152900
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T173600
+DTEND;TZID=Asia/Riyadh:20261222T175100
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T190600
+DTEND;TZID=Asia/Riyadh:20261222T192100
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T052000
+DTEND;TZID=Asia/Riyadh:20261223T053500
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T120900
+DTEND;TZID=Asia/Riyadh:20261223T122400
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T151500
+DTEND;TZID=Asia/Riyadh:20261223T153000
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T173600
+DTEND;TZID=Asia/Riyadh:20261223T175100
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T190600
+DTEND;TZID=Asia/Riyadh:20261223T192100
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T052100
+DTEND;TZID=Asia/Riyadh:20261224T053600
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T120900
+DTEND;TZID=Asia/Riyadh:20261224T122400
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T151500
+DTEND;TZID=Asia/Riyadh:20261224T153000
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T173700
+DTEND;TZID=Asia/Riyadh:20261224T175200
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T190700
+DTEND;TZID=Asia/Riyadh:20261224T192200
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T052100
+DTEND;TZID=Asia/Riyadh:20261225T053600
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T121000
+DTEND;TZID=Asia/Riyadh:20261225T122500
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T151600
+DTEND;TZID=Asia/Riyadh:20261225T153100
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T173700
+DTEND;TZID=Asia/Riyadh:20261225T175200
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T190700
+DTEND;TZID=Asia/Riyadh:20261225T192200
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T052200
+DTEND;TZID=Asia/Riyadh:20261226T053700
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T121000
+DTEND;TZID=Asia/Riyadh:20261226T122500
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T151600
+DTEND;TZID=Asia/Riyadh:20261226T153100
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T173800
+DTEND;TZID=Asia/Riyadh:20261226T175300
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T190800
+DTEND;TZID=Asia/Riyadh:20261226T192300
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T052200
+DTEND;TZID=Asia/Riyadh:20261227T053700
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T121100
+DTEND;TZID=Asia/Riyadh:20261227T122600
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T151700
+DTEND;TZID=Asia/Riyadh:20261227T153200
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T173800
+DTEND;TZID=Asia/Riyadh:20261227T175300
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T190800
+DTEND;TZID=Asia/Riyadh:20261227T192300
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T052200
+DTEND;TZID=Asia/Riyadh:20261228T053700
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T121100
+DTEND;TZID=Asia/Riyadh:20261228T122600
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T151800
+DTEND;TZID=Asia/Riyadh:20261228T153300
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T173900
+DTEND;TZID=Asia/Riyadh:20261228T175400
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T190900
+DTEND;TZID=Asia/Riyadh:20261228T192400
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T052300
+DTEND;TZID=Asia/Riyadh:20261229T053800
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T121200
+DTEND;TZID=Asia/Riyadh:20261229T122700
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T151800
+DTEND;TZID=Asia/Riyadh:20261229T153300
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T174000
+DTEND;TZID=Asia/Riyadh:20261229T175500
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T191000
+DTEND;TZID=Asia/Riyadh:20261229T192500
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T052300
+DTEND;TZID=Asia/Riyadh:20261230T053800
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T121200
+DTEND;TZID=Asia/Riyadh:20261230T122700
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T151900
+DTEND;TZID=Asia/Riyadh:20261230T153400
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T174000
+DTEND;TZID=Asia/Riyadh:20261230T175500
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T191000
+DTEND;TZID=Asia/Riyadh:20261230T192500
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T052400
+DTEND;TZID=Asia/Riyadh:20261231T053900
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T121300
+DTEND;TZID=Asia/Riyadh:20261231T122800
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T151900
+DTEND;TZID=Asia/Riyadh:20261231T153400
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T174100
+DTEND;TZID=Asia/Riyadh:20261231T175600
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T191100
+DTEND;TZID=Asia/Riyadh:20261231T192600
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T052400
+DTEND;TZID=Asia/Riyadh:20270101T053900
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T121300
+DTEND;TZID=Asia/Riyadh:20270101T122800
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T152000
+DTEND;TZID=Asia/Riyadh:20270101T153500
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T174100
+DTEND;TZID=Asia/Riyadh:20270101T175600
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T191100
+DTEND;TZID=Asia/Riyadh:20270101T192600
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T052400
+DTEND;TZID=Asia/Riyadh:20270102T053900
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T121400
+DTEND;TZID=Asia/Riyadh:20270102T122900
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T152000
+DTEND;TZID=Asia/Riyadh:20270102T153500
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T174200
+DTEND;TZID=Asia/Riyadh:20270102T175700
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T191200
+DTEND;TZID=Asia/Riyadh:20270102T192700
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T052500
+DTEND;TZID=Asia/Riyadh:20270103T054000
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T121400
+DTEND;TZID=Asia/Riyadh:20270103T122900
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T152100
+DTEND;TZID=Asia/Riyadh:20270103T153600
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T174300
+DTEND;TZID=Asia/Riyadh:20270103T175800
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T191300
+DTEND;TZID=Asia/Riyadh:20270103T192800
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T052500
+DTEND;TZID=Asia/Riyadh:20270104T054000
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T121400
+DTEND;TZID=Asia/Riyadh:20270104T122900
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T152200
+DTEND;TZID=Asia/Riyadh:20270104T153700
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T174300
+DTEND;TZID=Asia/Riyadh:20270104T175800
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T191300
+DTEND;TZID=Asia/Riyadh:20270104T192800
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T052500
+DTEND;TZID=Asia/Riyadh:20270105T054000
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T121500
+DTEND;TZID=Asia/Riyadh:20270105T123000
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T152200
+DTEND;TZID=Asia/Riyadh:20270105T153700
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T174400
+DTEND;TZID=Asia/Riyadh:20270105T175900
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T191400
+DTEND;TZID=Asia/Riyadh:20270105T192900
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T052600
+DTEND;TZID=Asia/Riyadh:20270106T054100
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T121500
+DTEND;TZID=Asia/Riyadh:20270106T123000
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T152300
+DTEND;TZID=Asia/Riyadh:20270106T153800
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T174500
+DTEND;TZID=Asia/Riyadh:20270106T180000
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T191500
+DTEND;TZID=Asia/Riyadh:20270106T193000
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T052600
+DTEND;TZID=Asia/Riyadh:20270107T054100
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T121600
+DTEND;TZID=Asia/Riyadh:20270107T123100
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T152300
+DTEND;TZID=Asia/Riyadh:20270107T153800
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T174500
+DTEND;TZID=Asia/Riyadh:20270107T180000
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T191500
+DTEND;TZID=Asia/Riyadh:20270107T193000
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T052600
+DTEND;TZID=Asia/Riyadh:20270108T054100
+SUMMARY:الفجر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T121600
+DTEND;TZID=Asia/Riyadh:20270108T123100
+SUMMARY:الظهر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T152400
+DTEND;TZID=Asia/Riyadh:20270108T153900
+SUMMARY:العصر — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T174600
+DTEND;TZID=Asia/Riyadh:20270108T180100
+SUMMARY:المغرب — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-bisha@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T191600
+DTEND;TZID=Asia/Riyadh:20270108T193100
+SUMMARY:العشاء — بيشة
+LOCATION:بيشة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-bisha.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — خميس مشيط
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T051000
+DTEND;TZID=Asia/Riyadh:20261210T052500
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T120200
+DTEND;TZID=Asia/Riyadh:20261210T121700
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T151100
+DTEND;TZID=Asia/Riyadh:20261210T152600
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T173300
+DTEND;TZID=Asia/Riyadh:20261210T174800
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T190300
+DTEND;TZID=Asia/Riyadh:20261210T191800
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T051100
+DTEND;TZID=Asia/Riyadh:20261211T052600
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T120200
+DTEND;TZID=Asia/Riyadh:20261211T121700
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T151100
+DTEND;TZID=Asia/Riyadh:20261211T152600
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T173400
+DTEND;TZID=Asia/Riyadh:20261211T174900
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T190400
+DTEND;TZID=Asia/Riyadh:20261211T191900
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T051100
+DTEND;TZID=Asia/Riyadh:20261212T052600
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T120300
+DTEND;TZID=Asia/Riyadh:20261212T121800
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T151200
+DTEND;TZID=Asia/Riyadh:20261212T152700
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T173400
+DTEND;TZID=Asia/Riyadh:20261212T174900
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T190400
+DTEND;TZID=Asia/Riyadh:20261212T191900
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T051200
+DTEND;TZID=Asia/Riyadh:20261213T052700
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T120300
+DTEND;TZID=Asia/Riyadh:20261213T121800
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T151200
+DTEND;TZID=Asia/Riyadh:20261213T152700
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T173500
+DTEND;TZID=Asia/Riyadh:20261213T175000
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T190500
+DTEND;TZID=Asia/Riyadh:20261213T192000
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T051200
+DTEND;TZID=Asia/Riyadh:20261214T052700
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T120400
+DTEND;TZID=Asia/Riyadh:20261214T121900
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T151300
+DTEND;TZID=Asia/Riyadh:20261214T152800
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T173500
+DTEND;TZID=Asia/Riyadh:20261214T175000
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T190500
+DTEND;TZID=Asia/Riyadh:20261214T192000
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T051300
+DTEND;TZID=Asia/Riyadh:20261215T052800
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T120400
+DTEND;TZID=Asia/Riyadh:20261215T121900
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T151300
+DTEND;TZID=Asia/Riyadh:20261215T152800
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T173500
+DTEND;TZID=Asia/Riyadh:20261215T175000
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T190500
+DTEND;TZID=Asia/Riyadh:20261215T192000
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T051400
+DTEND;TZID=Asia/Riyadh:20261216T052900
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T120500
+DTEND;TZID=Asia/Riyadh:20261216T122000
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T151300
+DTEND;TZID=Asia/Riyadh:20261216T152800
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T173600
+DTEND;TZID=Asia/Riyadh:20261216T175100
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T190600
+DTEND;TZID=Asia/Riyadh:20261216T192100
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T051400
+DTEND;TZID=Asia/Riyadh:20261217T052900
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T120500
+DTEND;TZID=Asia/Riyadh:20261217T122000
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T151400
+DTEND;TZID=Asia/Riyadh:20261217T152900
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T173600
+DTEND;TZID=Asia/Riyadh:20261217T175100
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T190600
+DTEND;TZID=Asia/Riyadh:20261217T192100
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T051500
+DTEND;TZID=Asia/Riyadh:20261218T053000
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T120600
+DTEND;TZID=Asia/Riyadh:20261218T122100
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T151400
+DTEND;TZID=Asia/Riyadh:20261218T152900
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T173700
+DTEND;TZID=Asia/Riyadh:20261218T175200
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T190700
+DTEND;TZID=Asia/Riyadh:20261218T192200
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T051500
+DTEND;TZID=Asia/Riyadh:20261219T053000
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T120600
+DTEND;TZID=Asia/Riyadh:20261219T122100
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T151500
+DTEND;TZID=Asia/Riyadh:20261219T153000
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T173700
+DTEND;TZID=Asia/Riyadh:20261219T175200
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T190700
+DTEND;TZID=Asia/Riyadh:20261219T192200
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T051600
+DTEND;TZID=Asia/Riyadh:20261220T053100
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T120700
+DTEND;TZID=Asia/Riyadh:20261220T122200
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T151500
+DTEND;TZID=Asia/Riyadh:20261220T153000
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T173800
+DTEND;TZID=Asia/Riyadh:20261220T175300
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T190800
+DTEND;TZID=Asia/Riyadh:20261220T192300
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T051600
+DTEND;TZID=Asia/Riyadh:20261221T053100
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T120700
+DTEND;TZID=Asia/Riyadh:20261221T122200
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T151600
+DTEND;TZID=Asia/Riyadh:20261221T153100
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T173800
+DTEND;TZID=Asia/Riyadh:20261221T175300
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T190800
+DTEND;TZID=Asia/Riyadh:20261221T192300
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T051700
+DTEND;TZID=Asia/Riyadh:20261222T053200
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T120800
+DTEND;TZID=Asia/Riyadh:20261222T122300
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T151600
+DTEND;TZID=Asia/Riyadh:20261222T153100
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T173900
+DTEND;TZID=Asia/Riyadh:20261222T175400
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T190900
+DTEND;TZID=Asia/Riyadh:20261222T192400
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T051700
+DTEND;TZID=Asia/Riyadh:20261223T053200
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T120800
+DTEND;TZID=Asia/Riyadh:20261223T122300
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T151700
+DTEND;TZID=Asia/Riyadh:20261223T153200
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T173900
+DTEND;TZID=Asia/Riyadh:20261223T175400
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T190900
+DTEND;TZID=Asia/Riyadh:20261223T192400
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T051800
+DTEND;TZID=Asia/Riyadh:20261224T053300
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T120900
+DTEND;TZID=Asia/Riyadh:20261224T122400
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T151700
+DTEND;TZID=Asia/Riyadh:20261224T153200
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T174000
+DTEND;TZID=Asia/Riyadh:20261224T175500
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T191000
+DTEND;TZID=Asia/Riyadh:20261224T192500
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T051800
+DTEND;TZID=Asia/Riyadh:20261225T053300
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T120900
+DTEND;TZID=Asia/Riyadh:20261225T122400
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T151800
+DTEND;TZID=Asia/Riyadh:20261225T153300
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T174000
+DTEND;TZID=Asia/Riyadh:20261225T175500
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T191000
+DTEND;TZID=Asia/Riyadh:20261225T192500
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T051900
+DTEND;TZID=Asia/Riyadh:20261226T053400
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T121000
+DTEND;TZID=Asia/Riyadh:20261226T122500
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T151800
+DTEND;TZID=Asia/Riyadh:20261226T153300
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T174100
+DTEND;TZID=Asia/Riyadh:20261226T175600
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T191100
+DTEND;TZID=Asia/Riyadh:20261226T192600
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T051900
+DTEND;TZID=Asia/Riyadh:20261227T053400
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T121000
+DTEND;TZID=Asia/Riyadh:20261227T122500
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T151900
+DTEND;TZID=Asia/Riyadh:20261227T153400
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T174100
+DTEND;TZID=Asia/Riyadh:20261227T175600
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T191100
+DTEND;TZID=Asia/Riyadh:20261227T192600
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T051900
+DTEND;TZID=Asia/Riyadh:20261228T053400
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T121100
+DTEND;TZID=Asia/Riyadh:20261228T122600
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T152000
+DTEND;TZID=Asia/Riyadh:20261228T153500
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T174200
+DTEND;TZID=Asia/Riyadh:20261228T175700
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T191200
+DTEND;TZID=Asia/Riyadh:20261228T192700
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T052000
+DTEND;TZID=Asia/Riyadh:20261229T053500
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T121100
+DTEND;TZID=Asia/Riyadh:20261229T122600
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T152000
+DTEND;TZID=Asia/Riyadh:20261229T153500
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T174200
+DTEND;TZID=Asia/Riyadh:20261229T175700
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T191200
+DTEND;TZID=Asia/Riyadh:20261229T192700
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T052000
+DTEND;TZID=Asia/Riyadh:20261230T053500
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T121200
+DTEND;TZID=Asia/Riyadh:20261230T122700
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T152100
+DTEND;TZID=Asia/Riyadh:20261230T153600
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T174300
+DTEND;TZID=Asia/Riyadh:20261230T175800
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T191300
+DTEND;TZID=Asia/Riyadh:20261230T192800
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T052100
+DTEND;TZID=Asia/Riyadh:20261231T053600
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T121200
+DTEND;TZID=Asia/Riyadh:20261231T122700
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T152100
+DTEND;TZID=Asia/Riyadh:20261231T153600
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T174400
+DTEND;TZID=Asia/Riyadh:20261231T175900
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T191400
+DTEND;TZID=Asia/Riyadh:20261231T192900
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T052100
+DTEND;TZID=Asia/Riyadh:20270101T053600
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T121300
+DTEND;TZID=Asia/Riyadh:20270101T122800
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T152200
+DTEND;TZID=Asia/Riyadh:20270101T153700
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T174400
+DTEND;TZID=Asia/Riyadh:20270101T175900
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T191400
+DTEND;TZID=Asia/Riyadh:20270101T192900
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T052100
+DTEND;TZID=Asia/Riyadh:20270102T053600
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T121300
+DTEND;TZID=Asia/Riyadh:20270102T122800
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T152200
+DTEND;TZID=Asia/Riyadh:20270102T153700
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T174500
+DTEND;TZID=Asia/Riyadh:20270102T180000
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T191500
+DTEND;TZID=Asia/Riyadh:20270102T193000
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T052200
+DTEND;TZID=Asia/Riyadh:20270103T053700
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T121300
+DTEND;TZID=Asia/Riyadh:20270103T122800
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T152300
+DTEND;TZID=Asia/Riyadh:20270103T153800
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T174500
+DTEND;TZID=Asia/Riyadh:20270103T180000
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T191500
+DTEND;TZID=Asia/Riyadh:20270103T193000
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T052200
+DTEND;TZID=Asia/Riyadh:20270104T053700
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T121400
+DTEND;TZID=Asia/Riyadh:20270104T122900
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T152400
+DTEND;TZID=Asia/Riyadh:20270104T153900
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T174600
+DTEND;TZID=Asia/Riyadh:20270104T180100
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T191600
+DTEND;TZID=Asia/Riyadh:20270104T193100
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T052300
+DTEND;TZID=Asia/Riyadh:20270105T053800
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T121400
+DTEND;TZID=Asia/Riyadh:20270105T122900
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T152400
+DTEND;TZID=Asia/Riyadh:20270105T153900
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T174700
+DTEND;TZID=Asia/Riyadh:20270105T180200
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T191700
+DTEND;TZID=Asia/Riyadh:20270105T193200
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T052300
+DTEND;TZID=Asia/Riyadh:20270106T053800
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T121500
+DTEND;TZID=Asia/Riyadh:20270106T123000
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T152500
+DTEND;TZID=Asia/Riyadh:20270106T154000
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T174700
+DTEND;TZID=Asia/Riyadh:20270106T180200
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T191700
+DTEND;TZID=Asia/Riyadh:20270106T193200
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T052300
+DTEND;TZID=Asia/Riyadh:20270107T053800
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T121500
+DTEND;TZID=Asia/Riyadh:20270107T123000
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T152500
+DTEND;TZID=Asia/Riyadh:20270107T154000
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T174800
+DTEND;TZID=Asia/Riyadh:20270107T180300
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T191800
+DTEND;TZID=Asia/Riyadh:20270107T193300
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T052400
+DTEND;TZID=Asia/Riyadh:20270108T053900
+SUMMARY:الفجر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T121600
+DTEND;TZID=Asia/Riyadh:20270108T123100
+SUMMARY:الظهر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T152600
+DTEND;TZID=Asia/Riyadh:20270108T154100
+SUMMARY:العصر — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T174800
+DTEND;TZID=Asia/Riyadh:20270108T180300
+SUMMARY:المغرب — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-khamis-mushayt@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T191800
+DTEND;TZID=Asia/Riyadh:20270108T193300
+SUMMARY:العشاء — خميس مشيط
+LOCATION:خميس مشيط, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-khamis-mushayt.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — القريات
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T055000
+DTEND;TZID=Asia/Riyadh:20261210T060500
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T122300
+DTEND;TZID=Asia/Riyadh:20261210T123800
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T151000
+DTEND;TZID=Asia/Riyadh:20261210T152500
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T172800
+DTEND;TZID=Asia/Riyadh:20261210T174300
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T185800
+DTEND;TZID=Asia/Riyadh:20261210T191300
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T055000
+DTEND;TZID=Asia/Riyadh:20261211T060500
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T122400
+DTEND;TZID=Asia/Riyadh:20261211T123900
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T151000
+DTEND;TZID=Asia/Riyadh:20261211T152500
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T172800
+DTEND;TZID=Asia/Riyadh:20261211T174300
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T185800
+DTEND;TZID=Asia/Riyadh:20261211T191300
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T055100
+DTEND;TZID=Asia/Riyadh:20261212T060600
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T122400
+DTEND;TZID=Asia/Riyadh:20261212T123900
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T151000
+DTEND;TZID=Asia/Riyadh:20261212T152500
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T172900
+DTEND;TZID=Asia/Riyadh:20261212T174400
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T185900
+DTEND;TZID=Asia/Riyadh:20261212T191400
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T055200
+DTEND;TZID=Asia/Riyadh:20261213T060700
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T122500
+DTEND;TZID=Asia/Riyadh:20261213T124000
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T151000
+DTEND;TZID=Asia/Riyadh:20261213T152500
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T172900
+DTEND;TZID=Asia/Riyadh:20261213T174400
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T185900
+DTEND;TZID=Asia/Riyadh:20261213T191400
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T055200
+DTEND;TZID=Asia/Riyadh:20261214T060700
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T122500
+DTEND;TZID=Asia/Riyadh:20261214T124000
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T151100
+DTEND;TZID=Asia/Riyadh:20261214T152600
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T172900
+DTEND;TZID=Asia/Riyadh:20261214T174400
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T185900
+DTEND;TZID=Asia/Riyadh:20261214T191400
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T055300
+DTEND;TZID=Asia/Riyadh:20261215T060800
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T122600
+DTEND;TZID=Asia/Riyadh:20261215T124100
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T151100
+DTEND;TZID=Asia/Riyadh:20261215T152600
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T172900
+DTEND;TZID=Asia/Riyadh:20261215T174400
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T185900
+DTEND;TZID=Asia/Riyadh:20261215T191400
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T055400
+DTEND;TZID=Asia/Riyadh:20261216T060900
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T122600
+DTEND;TZID=Asia/Riyadh:20261216T124100
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T151100
+DTEND;TZID=Asia/Riyadh:20261216T152600
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T173000
+DTEND;TZID=Asia/Riyadh:20261216T174500
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T190000
+DTEND;TZID=Asia/Riyadh:20261216T191500
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T055400
+DTEND;TZID=Asia/Riyadh:20261217T060900
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T122700
+DTEND;TZID=Asia/Riyadh:20261217T124200
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T151200
+DTEND;TZID=Asia/Riyadh:20261217T152700
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T173000
+DTEND;TZID=Asia/Riyadh:20261217T174500
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T190000
+DTEND;TZID=Asia/Riyadh:20261217T191500
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T055500
+DTEND;TZID=Asia/Riyadh:20261218T061000
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T122700
+DTEND;TZID=Asia/Riyadh:20261218T124200
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T151200
+DTEND;TZID=Asia/Riyadh:20261218T152700
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T173100
+DTEND;TZID=Asia/Riyadh:20261218T174600
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T190100
+DTEND;TZID=Asia/Riyadh:20261218T191600
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T055500
+DTEND;TZID=Asia/Riyadh:20261219T061000
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T122800
+DTEND;TZID=Asia/Riyadh:20261219T124300
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T151300
+DTEND;TZID=Asia/Riyadh:20261219T152800
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T173100
+DTEND;TZID=Asia/Riyadh:20261219T174600
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T190100
+DTEND;TZID=Asia/Riyadh:20261219T191600
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T055600
+DTEND;TZID=Asia/Riyadh:20261220T061100
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T122800
+DTEND;TZID=Asia/Riyadh:20261220T124300
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T151300
+DTEND;TZID=Asia/Riyadh:20261220T152800
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T173100
+DTEND;TZID=Asia/Riyadh:20261220T174600
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T190100
+DTEND;TZID=Asia/Riyadh:20261220T191600
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T055600
+DTEND;TZID=Asia/Riyadh:20261221T061100
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T122900
+DTEND;TZID=Asia/Riyadh:20261221T124400
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T151400
+DTEND;TZID=Asia/Riyadh:20261221T152900
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T173200
+DTEND;TZID=Asia/Riyadh:20261221T174700
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T190200
+DTEND;TZID=Asia/Riyadh:20261221T191700
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T055700
+DTEND;TZID=Asia/Riyadh:20261222T061200
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T122900
+DTEND;TZID=Asia/Riyadh:20261222T124400
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T151400
+DTEND;TZID=Asia/Riyadh:20261222T152900
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T173200
+DTEND;TZID=Asia/Riyadh:20261222T174700
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T190200
+DTEND;TZID=Asia/Riyadh:20261222T191700
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T055700
+DTEND;TZID=Asia/Riyadh:20261223T061200
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T123000
+DTEND;TZID=Asia/Riyadh:20261223T124500
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T151500
+DTEND;TZID=Asia/Riyadh:20261223T153000
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T173300
+DTEND;TZID=Asia/Riyadh:20261223T174800
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T190300
+DTEND;TZID=Asia/Riyadh:20261223T191800
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T055800
+DTEND;TZID=Asia/Riyadh:20261224T061300
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T123000
+DTEND;TZID=Asia/Riyadh:20261224T124500
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T151500
+DTEND;TZID=Asia/Riyadh:20261224T153000
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T173300
+DTEND;TZID=Asia/Riyadh:20261224T174800
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T190300
+DTEND;TZID=Asia/Riyadh:20261224T191800
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T055800
+DTEND;TZID=Asia/Riyadh:20261225T061300
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T123100
+DTEND;TZID=Asia/Riyadh:20261225T124600
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T151600
+DTEND;TZID=Asia/Riyadh:20261225T153100
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T173400
+DTEND;TZID=Asia/Riyadh:20261225T174900
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T190400
+DTEND;TZID=Asia/Riyadh:20261225T191900
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T055900
+DTEND;TZID=Asia/Riyadh:20261226T061400
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T123100
+DTEND;TZID=Asia/Riyadh:20261226T124600
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T151600
+DTEND;TZID=Asia/Riyadh:20261226T153100
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T173500
+DTEND;TZID=Asia/Riyadh:20261226T175000
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T190500
+DTEND;TZID=Asia/Riyadh:20261226T192000
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T055900
+DTEND;TZID=Asia/Riyadh:20261227T061400
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T123200
+DTEND;TZID=Asia/Riyadh:20261227T124700
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T151700
+DTEND;TZID=Asia/Riyadh:20261227T153200
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T173500
+DTEND;TZID=Asia/Riyadh:20261227T175000
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T190500
+DTEND;TZID=Asia/Riyadh:20261227T192000
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T055900
+DTEND;TZID=Asia/Riyadh:20261228T061400
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T123200
+DTEND;TZID=Asia/Riyadh:20261228T124700
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T151800
+DTEND;TZID=Asia/Riyadh:20261228T153300
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T173600
+DTEND;TZID=Asia/Riyadh:20261228T175100
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T190600
+DTEND;TZID=Asia/Riyadh:20261228T192100
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T060000
+DTEND;TZID=Asia/Riyadh:20261229T061500
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T123300
+DTEND;TZID=Asia/Riyadh:20261229T124800
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T151800
+DTEND;TZID=Asia/Riyadh:20261229T153300
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T173700
+DTEND;TZID=Asia/Riyadh:20261229T175200
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T190700
+DTEND;TZID=Asia/Riyadh:20261229T192200
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T060000
+DTEND;TZID=Asia/Riyadh:20261230T061500
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T123300
+DTEND;TZID=Asia/Riyadh:20261230T124800
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T151900
+DTEND;TZID=Asia/Riyadh:20261230T153400
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T173700
+DTEND;TZID=Asia/Riyadh:20261230T175200
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T190700
+DTEND;TZID=Asia/Riyadh:20261230T192200
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T060000
+DTEND;TZID=Asia/Riyadh:20261231T061500
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T123400
+DTEND;TZID=Asia/Riyadh:20261231T124900
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T152000
+DTEND;TZID=Asia/Riyadh:20261231T153500
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T173800
+DTEND;TZID=Asia/Riyadh:20261231T175300
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T190800
+DTEND;TZID=Asia/Riyadh:20261231T192300
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T060100
+DTEND;TZID=Asia/Riyadh:20270101T061600
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T123400
+DTEND;TZID=Asia/Riyadh:20270101T124900
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T152000
+DTEND;TZID=Asia/Riyadh:20270101T153500
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T173900
+DTEND;TZID=Asia/Riyadh:20270101T175400
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T190900
+DTEND;TZID=Asia/Riyadh:20270101T192400
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T060100
+DTEND;TZID=Asia/Riyadh:20270102T061600
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T123500
+DTEND;TZID=Asia/Riyadh:20270102T125000
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T152100
+DTEND;TZID=Asia/Riyadh:20270102T153600
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T173900
+DTEND;TZID=Asia/Riyadh:20270102T175400
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T190900
+DTEND;TZID=Asia/Riyadh:20270102T192400
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T060100
+DTEND;TZID=Asia/Riyadh:20270103T061600
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T123500
+DTEND;TZID=Asia/Riyadh:20270103T125000
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T152200
+DTEND;TZID=Asia/Riyadh:20270103T153700
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T174000
+DTEND;TZID=Asia/Riyadh:20270103T175500
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T191000
+DTEND;TZID=Asia/Riyadh:20270103T192500
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T060200
+DTEND;TZID=Asia/Riyadh:20270104T061700
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T123500
+DTEND;TZID=Asia/Riyadh:20270104T125000
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T152200
+DTEND;TZID=Asia/Riyadh:20270104T153700
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T174100
+DTEND;TZID=Asia/Riyadh:20270104T175600
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T191100
+DTEND;TZID=Asia/Riyadh:20270104T192600
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T060200
+DTEND;TZID=Asia/Riyadh:20270105T061700
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T123600
+DTEND;TZID=Asia/Riyadh:20270105T125100
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T152300
+DTEND;TZID=Asia/Riyadh:20270105T153800
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T174200
+DTEND;TZID=Asia/Riyadh:20270105T175700
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T191200
+DTEND;TZID=Asia/Riyadh:20270105T192700
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T060200
+DTEND;TZID=Asia/Riyadh:20270106T061700
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T123600
+DTEND;TZID=Asia/Riyadh:20270106T125100
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T152400
+DTEND;TZID=Asia/Riyadh:20270106T153900
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T174200
+DTEND;TZID=Asia/Riyadh:20270106T175700
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T191200
+DTEND;TZID=Asia/Riyadh:20270106T192700
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T060200
+DTEND;TZID=Asia/Riyadh:20270107T061700
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T123700
+DTEND;TZID=Asia/Riyadh:20270107T125200
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T152500
+DTEND;TZID=Asia/Riyadh:20270107T154000
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T174300
+DTEND;TZID=Asia/Riyadh:20270107T175800
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T191300
+DTEND;TZID=Asia/Riyadh:20270107T192800
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T060200
+DTEND;TZID=Asia/Riyadh:20270108T061700
+SUMMARY:الفجر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T123700
+DTEND;TZID=Asia/Riyadh:20270108T125200
+SUMMARY:الظهر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T152500
+DTEND;TZID=Asia/Riyadh:20270108T154000
+SUMMARY:العصر — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T174400
+DTEND;TZID=Asia/Riyadh:20270108T175900
+SUMMARY:المغرب — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-al-qurayyat@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T191400
+DTEND;TZID=Asia/Riyadh:20270108T192900
+SUMMARY:العشاء — القريات
+LOCATION:القريات, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-qurayyat.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

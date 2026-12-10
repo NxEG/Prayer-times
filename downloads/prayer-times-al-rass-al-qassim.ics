@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — الرس القصيم
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T051800
+DTEND;TZID=Asia/Riyadh:20261210T053300
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T115900
+DTEND;TZID=Asia/Riyadh:20261210T121400
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T145600
+DTEND;TZID=Asia/Riyadh:20261210T151100
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T171600
+DTEND;TZID=Asia/Riyadh:20261210T173100
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T184600
+DTEND;TZID=Asia/Riyadh:20261210T190100
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T051800
+DTEND;TZID=Asia/Riyadh:20261211T053300
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T115900
+DTEND;TZID=Asia/Riyadh:20261211T121400
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T145600
+DTEND;TZID=Asia/Riyadh:20261211T151100
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T171600
+DTEND;TZID=Asia/Riyadh:20261211T173100
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T184600
+DTEND;TZID=Asia/Riyadh:20261211T190100
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T051900
+DTEND;TZID=Asia/Riyadh:20261212T053400
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T120000
+DTEND;TZID=Asia/Riyadh:20261212T121500
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T145700
+DTEND;TZID=Asia/Riyadh:20261212T151200
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T171600
+DTEND;TZID=Asia/Riyadh:20261212T173100
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T184600
+DTEND;TZID=Asia/Riyadh:20261212T190100
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T052000
+DTEND;TZID=Asia/Riyadh:20261213T053500
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T120000
+DTEND;TZID=Asia/Riyadh:20261213T121500
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T145700
+DTEND;TZID=Asia/Riyadh:20261213T151200
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T171600
+DTEND;TZID=Asia/Riyadh:20261213T173100
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T184600
+DTEND;TZID=Asia/Riyadh:20261213T190100
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T052000
+DTEND;TZID=Asia/Riyadh:20261214T053500
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T120100
+DTEND;TZID=Asia/Riyadh:20261214T121600
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T145700
+DTEND;TZID=Asia/Riyadh:20261214T151200
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T171700
+DTEND;TZID=Asia/Riyadh:20261214T173200
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T184700
+DTEND;TZID=Asia/Riyadh:20261214T190200
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T052100
+DTEND;TZID=Asia/Riyadh:20261215T053600
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T120100
+DTEND;TZID=Asia/Riyadh:20261215T121600
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T145800
+DTEND;TZID=Asia/Riyadh:20261215T151300
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T171700
+DTEND;TZID=Asia/Riyadh:20261215T173200
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T184700
+DTEND;TZID=Asia/Riyadh:20261215T190200
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T052100
+DTEND;TZID=Asia/Riyadh:20261216T053600
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T120200
+DTEND;TZID=Asia/Riyadh:20261216T121700
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T145800
+DTEND;TZID=Asia/Riyadh:20261216T151300
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T171700
+DTEND;TZID=Asia/Riyadh:20261216T173200
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T184700
+DTEND;TZID=Asia/Riyadh:20261216T190200
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T052200
+DTEND;TZID=Asia/Riyadh:20261217T053700
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T120200
+DTEND;TZID=Asia/Riyadh:20261217T121700
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T145800
+DTEND;TZID=Asia/Riyadh:20261217T151300
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T171800
+DTEND;TZID=Asia/Riyadh:20261217T173300
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T184800
+DTEND;TZID=Asia/Riyadh:20261217T190300
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T052200
+DTEND;TZID=Asia/Riyadh:20261218T053700
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T120300
+DTEND;TZID=Asia/Riyadh:20261218T121800
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T145900
+DTEND;TZID=Asia/Riyadh:20261218T151400
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T171800
+DTEND;TZID=Asia/Riyadh:20261218T173300
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T184800
+DTEND;TZID=Asia/Riyadh:20261218T190300
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T052300
+DTEND;TZID=Asia/Riyadh:20261219T053800
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T120300
+DTEND;TZID=Asia/Riyadh:20261219T121800
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T145900
+DTEND;TZID=Asia/Riyadh:20261219T151400
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T171900
+DTEND;TZID=Asia/Riyadh:20261219T173400
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T184900
+DTEND;TZID=Asia/Riyadh:20261219T190400
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T052300
+DTEND;TZID=Asia/Riyadh:20261220T053800
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T120400
+DTEND;TZID=Asia/Riyadh:20261220T121900
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T150000
+DTEND;TZID=Asia/Riyadh:20261220T151500
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T171900
+DTEND;TZID=Asia/Riyadh:20261220T173400
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T184900
+DTEND;TZID=Asia/Riyadh:20261220T190400
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T052400
+DTEND;TZID=Asia/Riyadh:20261221T053900
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T120400
+DTEND;TZID=Asia/Riyadh:20261221T121900
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T150000
+DTEND;TZID=Asia/Riyadh:20261221T151500
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T172000
+DTEND;TZID=Asia/Riyadh:20261221T173500
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T185000
+DTEND;TZID=Asia/Riyadh:20261221T190500
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T052400
+DTEND;TZID=Asia/Riyadh:20261222T053900
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T120500
+DTEND;TZID=Asia/Riyadh:20261222T122000
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T150100
+DTEND;TZID=Asia/Riyadh:20261222T151600
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T172000
+DTEND;TZID=Asia/Riyadh:20261222T173500
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T185000
+DTEND;TZID=Asia/Riyadh:20261222T190500
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T052500
+DTEND;TZID=Asia/Riyadh:20261223T054000
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T120500
+DTEND;TZID=Asia/Riyadh:20261223T122000
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T150100
+DTEND;TZID=Asia/Riyadh:20261223T151600
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T172100
+DTEND;TZID=Asia/Riyadh:20261223T173600
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T185100
+DTEND;TZID=Asia/Riyadh:20261223T190600
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T052500
+DTEND;TZID=Asia/Riyadh:20261224T054000
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T120600
+DTEND;TZID=Asia/Riyadh:20261224T122100
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T150200
+DTEND;TZID=Asia/Riyadh:20261224T151700
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T172100
+DTEND;TZID=Asia/Riyadh:20261224T173600
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T185100
+DTEND;TZID=Asia/Riyadh:20261224T190600
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T052600
+DTEND;TZID=Asia/Riyadh:20261225T054100
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T120600
+DTEND;TZID=Asia/Riyadh:20261225T122100
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T150200
+DTEND;TZID=Asia/Riyadh:20261225T151700
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T172200
+DTEND;TZID=Asia/Riyadh:20261225T173700
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T185200
+DTEND;TZID=Asia/Riyadh:20261225T190700
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T052600
+DTEND;TZID=Asia/Riyadh:20261226T054100
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T120700
+DTEND;TZID=Asia/Riyadh:20261226T122200
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T150300
+DTEND;TZID=Asia/Riyadh:20261226T151800
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T172200
+DTEND;TZID=Asia/Riyadh:20261226T173700
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T185200
+DTEND;TZID=Asia/Riyadh:20261226T190700
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T052700
+DTEND;TZID=Asia/Riyadh:20261227T054200
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T120700
+DTEND;TZID=Asia/Riyadh:20261227T122200
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T150400
+DTEND;TZID=Asia/Riyadh:20261227T151900
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T172300
+DTEND;TZID=Asia/Riyadh:20261227T173800
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T185300
+DTEND;TZID=Asia/Riyadh:20261227T190800
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T052700
+DTEND;TZID=Asia/Riyadh:20261228T054200
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T120800
+DTEND;TZID=Asia/Riyadh:20261228T122300
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T150400
+DTEND;TZID=Asia/Riyadh:20261228T151900
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T172400
+DTEND;TZID=Asia/Riyadh:20261228T173900
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T185400
+DTEND;TZID=Asia/Riyadh:20261228T190900
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T052800
+DTEND;TZID=Asia/Riyadh:20261229T054300
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T120800
+DTEND;TZID=Asia/Riyadh:20261229T122300
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T150500
+DTEND;TZID=Asia/Riyadh:20261229T152000
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T172400
+DTEND;TZID=Asia/Riyadh:20261229T173900
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T185400
+DTEND;TZID=Asia/Riyadh:20261229T190900
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T052800
+DTEND;TZID=Asia/Riyadh:20261230T054300
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T120800
+DTEND;TZID=Asia/Riyadh:20261230T122300
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T150500
+DTEND;TZID=Asia/Riyadh:20261230T152000
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T172500
+DTEND;TZID=Asia/Riyadh:20261230T174000
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T185500
+DTEND;TZID=Asia/Riyadh:20261230T191000
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T052800
+DTEND;TZID=Asia/Riyadh:20261231T054300
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T120900
+DTEND;TZID=Asia/Riyadh:20261231T122400
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T150600
+DTEND;TZID=Asia/Riyadh:20261231T152100
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T172500
+DTEND;TZID=Asia/Riyadh:20261231T174000
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T185500
+DTEND;TZID=Asia/Riyadh:20261231T191000
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T052900
+DTEND;TZID=Asia/Riyadh:20270101T054400
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T120900
+DTEND;TZID=Asia/Riyadh:20270101T122400
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T150700
+DTEND;TZID=Asia/Riyadh:20270101T152200
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T172600
+DTEND;TZID=Asia/Riyadh:20270101T174100
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T185600
+DTEND;TZID=Asia/Riyadh:20270101T191100
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T052900
+DTEND;TZID=Asia/Riyadh:20270102T054400
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T121000
+DTEND;TZID=Asia/Riyadh:20270102T122500
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T150700
+DTEND;TZID=Asia/Riyadh:20270102T152200
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T172700
+DTEND;TZID=Asia/Riyadh:20270102T174200
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T185700
+DTEND;TZID=Asia/Riyadh:20270102T191200
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T052900
+DTEND;TZID=Asia/Riyadh:20270103T054400
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T121000
+DTEND;TZID=Asia/Riyadh:20270103T122500
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T150800
+DTEND;TZID=Asia/Riyadh:20270103T152300
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T172700
+DTEND;TZID=Asia/Riyadh:20270103T174200
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T185700
+DTEND;TZID=Asia/Riyadh:20270103T191200
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T053000
+DTEND;TZID=Asia/Riyadh:20270104T054500
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T121100
+DTEND;TZID=Asia/Riyadh:20270104T122600
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T150900
+DTEND;TZID=Asia/Riyadh:20270104T152400
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T172800
+DTEND;TZID=Asia/Riyadh:20270104T174300
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T185800
+DTEND;TZID=Asia/Riyadh:20270104T191300
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T053000
+DTEND;TZID=Asia/Riyadh:20270105T054500
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T121100
+DTEND;TZID=Asia/Riyadh:20270105T122600
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T150900
+DTEND;TZID=Asia/Riyadh:20270105T152400
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T172900
+DTEND;TZID=Asia/Riyadh:20270105T174400
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T185900
+DTEND;TZID=Asia/Riyadh:20270105T191400
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T053000
+DTEND;TZID=Asia/Riyadh:20270106T054500
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T121200
+DTEND;TZID=Asia/Riyadh:20270106T122700
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T151000
+DTEND;TZID=Asia/Riyadh:20270106T152500
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T173000
+DTEND;TZID=Asia/Riyadh:20270106T174500
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T190000
+DTEND;TZID=Asia/Riyadh:20270106T191500
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T053000
+DTEND;TZID=Asia/Riyadh:20270107T054500
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T121200
+DTEND;TZID=Asia/Riyadh:20270107T122700
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T151100
+DTEND;TZID=Asia/Riyadh:20270107T152600
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T173000
+DTEND;TZID=Asia/Riyadh:20270107T174500
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T190000
+DTEND;TZID=Asia/Riyadh:20270107T191500
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T053100
+DTEND;TZID=Asia/Riyadh:20270108T054600
+SUMMARY:الفجر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T121300
+DTEND;TZID=Asia/Riyadh:20270108T122800
+SUMMARY:الظهر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T151100
+DTEND;TZID=Asia/Riyadh:20270108T152600
+SUMMARY:العصر — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T173100
+DTEND;TZID=Asia/Riyadh:20270108T174600
+SUMMARY:المغرب — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-al-rass-al-qassim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T190100
+DTEND;TZID=Asia/Riyadh:20270108T191600
+SUMMARY:العشاء — الرس القصيم
+LOCATION:الرس القصيم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-rass-al-qassim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

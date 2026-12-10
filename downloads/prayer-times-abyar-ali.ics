@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — أبيار علي
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T053200
+DTEND;TZID=Asia/Riyadh:20261210T054700
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T121500
+DTEND;TZID=Asia/Riyadh:20261210T123000
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T151400
+DTEND;TZID=Asia/Riyadh:20261210T152900
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T173400
+DTEND;TZID=Asia/Riyadh:20261210T174900
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T190400
+DTEND;TZID=Asia/Riyadh:20261210T191900
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T053200
+DTEND;TZID=Asia/Riyadh:20261211T054700
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T121500
+DTEND;TZID=Asia/Riyadh:20261211T123000
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T151500
+DTEND;TZID=Asia/Riyadh:20261211T153000
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T173500
+DTEND;TZID=Asia/Riyadh:20261211T175000
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T190500
+DTEND;TZID=Asia/Riyadh:20261211T192000
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T053300
+DTEND;TZID=Asia/Riyadh:20261212T054800
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T121600
+DTEND;TZID=Asia/Riyadh:20261212T123100
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T151500
+DTEND;TZID=Asia/Riyadh:20261212T153000
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T173500
+DTEND;TZID=Asia/Riyadh:20261212T175000
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T190500
+DTEND;TZID=Asia/Riyadh:20261212T192000
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T053300
+DTEND;TZID=Asia/Riyadh:20261213T054800
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T121600
+DTEND;TZID=Asia/Riyadh:20261213T123100
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T151500
+DTEND;TZID=Asia/Riyadh:20261213T153000
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T173500
+DTEND;TZID=Asia/Riyadh:20261213T175000
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T190500
+DTEND;TZID=Asia/Riyadh:20261213T192000
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T053400
+DTEND;TZID=Asia/Riyadh:20261214T054900
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T121600
+DTEND;TZID=Asia/Riyadh:20261214T123100
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T151600
+DTEND;TZID=Asia/Riyadh:20261214T153100
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T173600
+DTEND;TZID=Asia/Riyadh:20261214T175100
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T190600
+DTEND;TZID=Asia/Riyadh:20261214T192100
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T053400
+DTEND;TZID=Asia/Riyadh:20261215T054900
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T121700
+DTEND;TZID=Asia/Riyadh:20261215T123200
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T151600
+DTEND;TZID=Asia/Riyadh:20261215T153100
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T173600
+DTEND;TZID=Asia/Riyadh:20261215T175100
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T190600
+DTEND;TZID=Asia/Riyadh:20261215T192100
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T053500
+DTEND;TZID=Asia/Riyadh:20261216T055000
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T121700
+DTEND;TZID=Asia/Riyadh:20261216T123200
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T151700
+DTEND;TZID=Asia/Riyadh:20261216T153200
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T173600
+DTEND;TZID=Asia/Riyadh:20261216T175100
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T190600
+DTEND;TZID=Asia/Riyadh:20261216T192100
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T053600
+DTEND;TZID=Asia/Riyadh:20261217T055100
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T121800
+DTEND;TZID=Asia/Riyadh:20261217T123300
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T151700
+DTEND;TZID=Asia/Riyadh:20261217T153200
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T173700
+DTEND;TZID=Asia/Riyadh:20261217T175200
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T190700
+DTEND;TZID=Asia/Riyadh:20261217T192200
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T053600
+DTEND;TZID=Asia/Riyadh:20261218T055100
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T121800
+DTEND;TZID=Asia/Riyadh:20261218T123300
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T151700
+DTEND;TZID=Asia/Riyadh:20261218T153200
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T173700
+DTEND;TZID=Asia/Riyadh:20261218T175200
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T190700
+DTEND;TZID=Asia/Riyadh:20261218T192200
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T053700
+DTEND;TZID=Asia/Riyadh:20261219T055200
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T121900
+DTEND;TZID=Asia/Riyadh:20261219T123400
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T151800
+DTEND;TZID=Asia/Riyadh:20261219T153300
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T173800
+DTEND;TZID=Asia/Riyadh:20261219T175300
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T190800
+DTEND;TZID=Asia/Riyadh:20261219T192300
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T053700
+DTEND;TZID=Asia/Riyadh:20261220T055200
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T121900
+DTEND;TZID=Asia/Riyadh:20261220T123400
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T151800
+DTEND;TZID=Asia/Riyadh:20261220T153300
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T173800
+DTEND;TZID=Asia/Riyadh:20261220T175300
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T190800
+DTEND;TZID=Asia/Riyadh:20261220T192300
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T053800
+DTEND;TZID=Asia/Riyadh:20261221T055300
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T122000
+DTEND;TZID=Asia/Riyadh:20261221T123500
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T151900
+DTEND;TZID=Asia/Riyadh:20261221T153400
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T173900
+DTEND;TZID=Asia/Riyadh:20261221T175400
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T190900
+DTEND;TZID=Asia/Riyadh:20261221T192400
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T053800
+DTEND;TZID=Asia/Riyadh:20261222T055300
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T122000
+DTEND;TZID=Asia/Riyadh:20261222T123500
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T151900
+DTEND;TZID=Asia/Riyadh:20261222T153400
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T173900
+DTEND;TZID=Asia/Riyadh:20261222T175400
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T190900
+DTEND;TZID=Asia/Riyadh:20261222T192400
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T053900
+DTEND;TZID=Asia/Riyadh:20261223T055400
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T122100
+DTEND;TZID=Asia/Riyadh:20261223T123600
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T152000
+DTEND;TZID=Asia/Riyadh:20261223T153500
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T174000
+DTEND;TZID=Asia/Riyadh:20261223T175500
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T191000
+DTEND;TZID=Asia/Riyadh:20261223T192500
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T053900
+DTEND;TZID=Asia/Riyadh:20261224T055400
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T122100
+DTEND;TZID=Asia/Riyadh:20261224T123600
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T152000
+DTEND;TZID=Asia/Riyadh:20261224T153500
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T174000
+DTEND;TZID=Asia/Riyadh:20261224T175500
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T191000
+DTEND;TZID=Asia/Riyadh:20261224T192500
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T054000
+DTEND;TZID=Asia/Riyadh:20261225T055500
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T122200
+DTEND;TZID=Asia/Riyadh:20261225T123700
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T152100
+DTEND;TZID=Asia/Riyadh:20261225T153600
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T174100
+DTEND;TZID=Asia/Riyadh:20261225T175600
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T191100
+DTEND;TZID=Asia/Riyadh:20261225T192600
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T054000
+DTEND;TZID=Asia/Riyadh:20261226T055500
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T122200
+DTEND;TZID=Asia/Riyadh:20261226T123700
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T152100
+DTEND;TZID=Asia/Riyadh:20261226T153600
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T174100
+DTEND;TZID=Asia/Riyadh:20261226T175600
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T191100
+DTEND;TZID=Asia/Riyadh:20261226T192600
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T054100
+DTEND;TZID=Asia/Riyadh:20261227T055600
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T122300
+DTEND;TZID=Asia/Riyadh:20261227T123800
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T152200
+DTEND;TZID=Asia/Riyadh:20261227T153700
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T174200
+DTEND;TZID=Asia/Riyadh:20261227T175700
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T191200
+DTEND;TZID=Asia/Riyadh:20261227T192700
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T054100
+DTEND;TZID=Asia/Riyadh:20261228T055600
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T122300
+DTEND;TZID=Asia/Riyadh:20261228T123800
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T152300
+DTEND;TZID=Asia/Riyadh:20261228T153800
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T174200
+DTEND;TZID=Asia/Riyadh:20261228T175700
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T191200
+DTEND;TZID=Asia/Riyadh:20261228T192700
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T054100
+DTEND;TZID=Asia/Riyadh:20261229T055600
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T122400
+DTEND;TZID=Asia/Riyadh:20261229T123900
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T152300
+DTEND;TZID=Asia/Riyadh:20261229T153800
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T174300
+DTEND;TZID=Asia/Riyadh:20261229T175800
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T191300
+DTEND;TZID=Asia/Riyadh:20261229T192800
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T054200
+DTEND;TZID=Asia/Riyadh:20261230T055700
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T122400
+DTEND;TZID=Asia/Riyadh:20261230T123900
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T152400
+DTEND;TZID=Asia/Riyadh:20261230T153900
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T174400
+DTEND;TZID=Asia/Riyadh:20261230T175900
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T191400
+DTEND;TZID=Asia/Riyadh:20261230T192900
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T054200
+DTEND;TZID=Asia/Riyadh:20261231T055700
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T122500
+DTEND;TZID=Asia/Riyadh:20261231T124000
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T152400
+DTEND;TZID=Asia/Riyadh:20261231T153900
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T174400
+DTEND;TZID=Asia/Riyadh:20261231T175900
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T191400
+DTEND;TZID=Asia/Riyadh:20261231T192900
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T054200
+DTEND;TZID=Asia/Riyadh:20270101T055700
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T122500
+DTEND;TZID=Asia/Riyadh:20270101T124000
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T152500
+DTEND;TZID=Asia/Riyadh:20270101T154000
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T174500
+DTEND;TZID=Asia/Riyadh:20270101T180000
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T191500
+DTEND;TZID=Asia/Riyadh:20270101T193000
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T054300
+DTEND;TZID=Asia/Riyadh:20270102T055800
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T122600
+DTEND;TZID=Asia/Riyadh:20270102T124100
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T152600
+DTEND;TZID=Asia/Riyadh:20270102T154100
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T174600
+DTEND;TZID=Asia/Riyadh:20270102T180100
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T191600
+DTEND;TZID=Asia/Riyadh:20270102T193100
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T054300
+DTEND;TZID=Asia/Riyadh:20270103T055800
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T122600
+DTEND;TZID=Asia/Riyadh:20270103T124100
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T152600
+DTEND;TZID=Asia/Riyadh:20270103T154100
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T174600
+DTEND;TZID=Asia/Riyadh:20270103T180100
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T191600
+DTEND;TZID=Asia/Riyadh:20270103T193100
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T054300
+DTEND;TZID=Asia/Riyadh:20270104T055800
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T122700
+DTEND;TZID=Asia/Riyadh:20270104T124200
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T152700
+DTEND;TZID=Asia/Riyadh:20270104T154200
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T174700
+DTEND;TZID=Asia/Riyadh:20270104T180200
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T191700
+DTEND;TZID=Asia/Riyadh:20270104T193200
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T054400
+DTEND;TZID=Asia/Riyadh:20270105T055900
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T122700
+DTEND;TZID=Asia/Riyadh:20270105T124200
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T152800
+DTEND;TZID=Asia/Riyadh:20270105T154300
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T174800
+DTEND;TZID=Asia/Riyadh:20270105T180300
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T191800
+DTEND;TZID=Asia/Riyadh:20270105T193300
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T054400
+DTEND;TZID=Asia/Riyadh:20270106T055900
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T122800
+DTEND;TZID=Asia/Riyadh:20270106T124300
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T152800
+DTEND;TZID=Asia/Riyadh:20270106T154300
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T174800
+DTEND;TZID=Asia/Riyadh:20270106T180300
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T191800
+DTEND;TZID=Asia/Riyadh:20270106T193300
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T054400
+DTEND;TZID=Asia/Riyadh:20270107T055900
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T122800
+DTEND;TZID=Asia/Riyadh:20270107T124300
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T152900
+DTEND;TZID=Asia/Riyadh:20270107T154400
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T174900
+DTEND;TZID=Asia/Riyadh:20270107T180400
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T191900
+DTEND;TZID=Asia/Riyadh:20270107T193400
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T054400
+DTEND;TZID=Asia/Riyadh:20270108T055900
+SUMMARY:الفجر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T122800
+DTEND;TZID=Asia/Riyadh:20270108T124300
+SUMMARY:الظهر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T153000
+DTEND;TZID=Asia/Riyadh:20270108T154500
+SUMMARY:العصر — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T175000
+DTEND;TZID=Asia/Riyadh:20270108T180500
+SUMMARY:المغرب — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-abyar-ali@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T192000
+DTEND;TZID=Asia/Riyadh:20270108T193500
+SUMMARY:العشاء — أبيار علي
+LOCATION:أبيار علي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abyar-ali.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

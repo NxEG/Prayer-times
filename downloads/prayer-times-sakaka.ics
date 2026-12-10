@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — سكاكا
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T053700
+DTEND;TZID=Asia/Riyadh:20261210T055200
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T121200
+DTEND;TZID=Asia/Riyadh:20261210T122700
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T150100
+DTEND;TZID=Asia/Riyadh:20261210T151600
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T172000
+DTEND;TZID=Asia/Riyadh:20261210T173500
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T185000
+DTEND;TZID=Asia/Riyadh:20261210T190500
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T053700
+DTEND;TZID=Asia/Riyadh:20261211T055200
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T121200
+DTEND;TZID=Asia/Riyadh:20261211T122700
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T150100
+DTEND;TZID=Asia/Riyadh:20261211T151600
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T172000
+DTEND;TZID=Asia/Riyadh:20261211T173500
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T185000
+DTEND;TZID=Asia/Riyadh:20261211T190500
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T053800
+DTEND;TZID=Asia/Riyadh:20261212T055300
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T121300
+DTEND;TZID=Asia/Riyadh:20261212T122800
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T150200
+DTEND;TZID=Asia/Riyadh:20261212T151700
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T172000
+DTEND;TZID=Asia/Riyadh:20261212T173500
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T185000
+DTEND;TZID=Asia/Riyadh:20261212T190500
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T053800
+DTEND;TZID=Asia/Riyadh:20261213T055300
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T121300
+DTEND;TZID=Asia/Riyadh:20261213T122800
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T150200
+DTEND;TZID=Asia/Riyadh:20261213T151700
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T172100
+DTEND;TZID=Asia/Riyadh:20261213T173600
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T185100
+DTEND;TZID=Asia/Riyadh:20261213T190600
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T053900
+DTEND;TZID=Asia/Riyadh:20261214T055400
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T121400
+DTEND;TZID=Asia/Riyadh:20261214T122900
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T150200
+DTEND;TZID=Asia/Riyadh:20261214T151700
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T172100
+DTEND;TZID=Asia/Riyadh:20261214T173600
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T185100
+DTEND;TZID=Asia/Riyadh:20261214T190600
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T054000
+DTEND;TZID=Asia/Riyadh:20261215T055500
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T121400
+DTEND;TZID=Asia/Riyadh:20261215T122900
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T150300
+DTEND;TZID=Asia/Riyadh:20261215T151800
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T172100
+DTEND;TZID=Asia/Riyadh:20261215T173600
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T185100
+DTEND;TZID=Asia/Riyadh:20261215T190600
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T054000
+DTEND;TZID=Asia/Riyadh:20261216T055500
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T121500
+DTEND;TZID=Asia/Riyadh:20261216T123000
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T150300
+DTEND;TZID=Asia/Riyadh:20261216T151800
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T172200
+DTEND;TZID=Asia/Riyadh:20261216T173700
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T185200
+DTEND;TZID=Asia/Riyadh:20261216T190700
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T054100
+DTEND;TZID=Asia/Riyadh:20261217T055600
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T121500
+DTEND;TZID=Asia/Riyadh:20261217T123000
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T150300
+DTEND;TZID=Asia/Riyadh:20261217T151800
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T172200
+DTEND;TZID=Asia/Riyadh:20261217T173700
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T185200
+DTEND;TZID=Asia/Riyadh:20261217T190700
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T054100
+DTEND;TZID=Asia/Riyadh:20261218T055600
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T121600
+DTEND;TZID=Asia/Riyadh:20261218T123100
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T150400
+DTEND;TZID=Asia/Riyadh:20261218T151900
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T172200
+DTEND;TZID=Asia/Riyadh:20261218T173700
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T185200
+DTEND;TZID=Asia/Riyadh:20261218T190700
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T054200
+DTEND;TZID=Asia/Riyadh:20261219T055700
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T121600
+DTEND;TZID=Asia/Riyadh:20261219T123100
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T150400
+DTEND;TZID=Asia/Riyadh:20261219T151900
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T172300
+DTEND;TZID=Asia/Riyadh:20261219T173800
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T185300
+DTEND;TZID=Asia/Riyadh:20261219T190800
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T054200
+DTEND;TZID=Asia/Riyadh:20261220T055700
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T121700
+DTEND;TZID=Asia/Riyadh:20261220T123200
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T150500
+DTEND;TZID=Asia/Riyadh:20261220T152000
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T172300
+DTEND;TZID=Asia/Riyadh:20261220T173800
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T185300
+DTEND;TZID=Asia/Riyadh:20261220T190800
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T054300
+DTEND;TZID=Asia/Riyadh:20261221T055800
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T121700
+DTEND;TZID=Asia/Riyadh:20261221T123200
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T150500
+DTEND;TZID=Asia/Riyadh:20261221T152000
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T172400
+DTEND;TZID=Asia/Riyadh:20261221T173900
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T185400
+DTEND;TZID=Asia/Riyadh:20261221T190900
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T054300
+DTEND;TZID=Asia/Riyadh:20261222T055800
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T121800
+DTEND;TZID=Asia/Riyadh:20261222T123300
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T150600
+DTEND;TZID=Asia/Riyadh:20261222T152100
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T172400
+DTEND;TZID=Asia/Riyadh:20261222T173900
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T185400
+DTEND;TZID=Asia/Riyadh:20261222T190900
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T054400
+DTEND;TZID=Asia/Riyadh:20261223T055900
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T121800
+DTEND;TZID=Asia/Riyadh:20261223T123300
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T150600
+DTEND;TZID=Asia/Riyadh:20261223T152100
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T172500
+DTEND;TZID=Asia/Riyadh:20261223T174000
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T185500
+DTEND;TZID=Asia/Riyadh:20261223T191000
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T054400
+DTEND;TZID=Asia/Riyadh:20261224T055900
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T121900
+DTEND;TZID=Asia/Riyadh:20261224T123400
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T150700
+DTEND;TZID=Asia/Riyadh:20261224T152200
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T172500
+DTEND;TZID=Asia/Riyadh:20261224T174000
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T185500
+DTEND;TZID=Asia/Riyadh:20261224T191000
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T054500
+DTEND;TZID=Asia/Riyadh:20261225T060000
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T121900
+DTEND;TZID=Asia/Riyadh:20261225T123400
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T150700
+DTEND;TZID=Asia/Riyadh:20261225T152200
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T172600
+DTEND;TZID=Asia/Riyadh:20261225T174100
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T185600
+DTEND;TZID=Asia/Riyadh:20261225T191100
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T054500
+DTEND;TZID=Asia/Riyadh:20261226T060000
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T122000
+DTEND;TZID=Asia/Riyadh:20261226T123500
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T150800
+DTEND;TZID=Asia/Riyadh:20261226T152300
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T172600
+DTEND;TZID=Asia/Riyadh:20261226T174100
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T185600
+DTEND;TZID=Asia/Riyadh:20261226T191100
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T054600
+DTEND;TZID=Asia/Riyadh:20261227T060100
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T122000
+DTEND;TZID=Asia/Riyadh:20261227T123500
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T150900
+DTEND;TZID=Asia/Riyadh:20261227T152400
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T172700
+DTEND;TZID=Asia/Riyadh:20261227T174200
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T185700
+DTEND;TZID=Asia/Riyadh:20261227T191200
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T054600
+DTEND;TZID=Asia/Riyadh:20261228T060100
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T122100
+DTEND;TZID=Asia/Riyadh:20261228T123600
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T150900
+DTEND;TZID=Asia/Riyadh:20261228T152400
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T172800
+DTEND;TZID=Asia/Riyadh:20261228T174300
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T185800
+DTEND;TZID=Asia/Riyadh:20261228T191300
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T054600
+DTEND;TZID=Asia/Riyadh:20261229T060100
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T122100
+DTEND;TZID=Asia/Riyadh:20261229T123600
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T151000
+DTEND;TZID=Asia/Riyadh:20261229T152500
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T172800
+DTEND;TZID=Asia/Riyadh:20261229T174300
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T185800
+DTEND;TZID=Asia/Riyadh:20261229T191300
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T054700
+DTEND;TZID=Asia/Riyadh:20261230T060200
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T122200
+DTEND;TZID=Asia/Riyadh:20261230T123700
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T151000
+DTEND;TZID=Asia/Riyadh:20261230T152500
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T172900
+DTEND;TZID=Asia/Riyadh:20261230T174400
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T185900
+DTEND;TZID=Asia/Riyadh:20261230T191400
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T054700
+DTEND;TZID=Asia/Riyadh:20261231T060200
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T122200
+DTEND;TZID=Asia/Riyadh:20261231T123700
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T151100
+DTEND;TZID=Asia/Riyadh:20261231T152600
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T173000
+DTEND;TZID=Asia/Riyadh:20261231T174500
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T190000
+DTEND;TZID=Asia/Riyadh:20261231T191500
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T054700
+DTEND;TZID=Asia/Riyadh:20270101T060200
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T122300
+DTEND;TZID=Asia/Riyadh:20270101T123800
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T151200
+DTEND;TZID=Asia/Riyadh:20270101T152700
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T173000
+DTEND;TZID=Asia/Riyadh:20270101T174500
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T190000
+DTEND;TZID=Asia/Riyadh:20270101T191500
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T054800
+DTEND;TZID=Asia/Riyadh:20270102T060300
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T122300
+DTEND;TZID=Asia/Riyadh:20270102T123800
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T151200
+DTEND;TZID=Asia/Riyadh:20270102T152700
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T173100
+DTEND;TZID=Asia/Riyadh:20270102T174600
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T190100
+DTEND;TZID=Asia/Riyadh:20270102T191600
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T054800
+DTEND;TZID=Asia/Riyadh:20270103T060300
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T122400
+DTEND;TZID=Asia/Riyadh:20270103T123900
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T151300
+DTEND;TZID=Asia/Riyadh:20270103T152800
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T173200
+DTEND;TZID=Asia/Riyadh:20270103T174700
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T190200
+DTEND;TZID=Asia/Riyadh:20270103T191700
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T054800
+DTEND;TZID=Asia/Riyadh:20270104T060300
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T122400
+DTEND;TZID=Asia/Riyadh:20270104T123900
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T151400
+DTEND;TZID=Asia/Riyadh:20270104T152900
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T173200
+DTEND;TZID=Asia/Riyadh:20270104T174700
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T190200
+DTEND;TZID=Asia/Riyadh:20270104T191700
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T054900
+DTEND;TZID=Asia/Riyadh:20270105T060400
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T122400
+DTEND;TZID=Asia/Riyadh:20270105T123900
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T151400
+DTEND;TZID=Asia/Riyadh:20270105T152900
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T173300
+DTEND;TZID=Asia/Riyadh:20270105T174800
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T190300
+DTEND;TZID=Asia/Riyadh:20270105T191800
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T054900
+DTEND;TZID=Asia/Riyadh:20270106T060400
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T122500
+DTEND;TZID=Asia/Riyadh:20270106T124000
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T151500
+DTEND;TZID=Asia/Riyadh:20270106T153000
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T173400
+DTEND;TZID=Asia/Riyadh:20270106T174900
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T190400
+DTEND;TZID=Asia/Riyadh:20270106T191900
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T054900
+DTEND;TZID=Asia/Riyadh:20270107T060400
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T122500
+DTEND;TZID=Asia/Riyadh:20270107T124000
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T151600
+DTEND;TZID=Asia/Riyadh:20270107T153100
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T173500
+DTEND;TZID=Asia/Riyadh:20270107T175000
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T190500
+DTEND;TZID=Asia/Riyadh:20270107T192000
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T054900
+DTEND;TZID=Asia/Riyadh:20270108T060400
+SUMMARY:الفجر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T122600
+DTEND;TZID=Asia/Riyadh:20270108T124100
+SUMMARY:الظهر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T151700
+DTEND;TZID=Asia/Riyadh:20270108T153200
+SUMMARY:العصر — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T173600
+DTEND;TZID=Asia/Riyadh:20270108T175100
+SUMMARY:المغرب — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-sakaka@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T190600
+DTEND;TZID=Asia/Riyadh:20270108T192100
+SUMMARY:العشاء — سكاكا
+LOCATION:سكاكا, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-sakaka.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

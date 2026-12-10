@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — حفر الباطن
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T051100
+DTEND;TZID=Asia/Riyadh:20261210T052600
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T114900
+DTEND;TZID=Asia/Riyadh:20261210T120400
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T144100
+DTEND;TZID=Asia/Riyadh:20261210T145600
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T170000
+DTEND;TZID=Asia/Riyadh:20261210T171500
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T183000
+DTEND;TZID=Asia/Riyadh:20261210T184500
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T051200
+DTEND;TZID=Asia/Riyadh:20261211T052700
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T114900
+DTEND;TZID=Asia/Riyadh:20261211T120400
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T144200
+DTEND;TZID=Asia/Riyadh:20261211T145700
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T170000
+DTEND;TZID=Asia/Riyadh:20261211T171500
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T183000
+DTEND;TZID=Asia/Riyadh:20261211T184500
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T051300
+DTEND;TZID=Asia/Riyadh:20261212T052800
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T115000
+DTEND;TZID=Asia/Riyadh:20261212T120500
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T144200
+DTEND;TZID=Asia/Riyadh:20261212T145700
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T170100
+DTEND;TZID=Asia/Riyadh:20261212T171600
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T183100
+DTEND;TZID=Asia/Riyadh:20261212T184600
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T051300
+DTEND;TZID=Asia/Riyadh:20261213T052800
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T115000
+DTEND;TZID=Asia/Riyadh:20261213T120500
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T144200
+DTEND;TZID=Asia/Riyadh:20261213T145700
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T170100
+DTEND;TZID=Asia/Riyadh:20261213T171600
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T183100
+DTEND;TZID=Asia/Riyadh:20261213T184600
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T051400
+DTEND;TZID=Asia/Riyadh:20261214T052900
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T115100
+DTEND;TZID=Asia/Riyadh:20261214T120600
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T144300
+DTEND;TZID=Asia/Riyadh:20261214T145800
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T170100
+DTEND;TZID=Asia/Riyadh:20261214T171600
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T183100
+DTEND;TZID=Asia/Riyadh:20261214T184600
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T051400
+DTEND;TZID=Asia/Riyadh:20261215T052900
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T115100
+DTEND;TZID=Asia/Riyadh:20261215T120600
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T144300
+DTEND;TZID=Asia/Riyadh:20261215T145800
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T170200
+DTEND;TZID=Asia/Riyadh:20261215T171700
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T183200
+DTEND;TZID=Asia/Riyadh:20261215T184700
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T051500
+DTEND;TZID=Asia/Riyadh:20261216T053000
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T115200
+DTEND;TZID=Asia/Riyadh:20261216T120700
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T144300
+DTEND;TZID=Asia/Riyadh:20261216T145800
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T170200
+DTEND;TZID=Asia/Riyadh:20261216T171700
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T183200
+DTEND;TZID=Asia/Riyadh:20261216T184700
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T051500
+DTEND;TZID=Asia/Riyadh:20261217T053000
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T115200
+DTEND;TZID=Asia/Riyadh:20261217T120700
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T144400
+DTEND;TZID=Asia/Riyadh:20261217T145900
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T170200
+DTEND;TZID=Asia/Riyadh:20261217T171700
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T183200
+DTEND;TZID=Asia/Riyadh:20261217T184700
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T051600
+DTEND;TZID=Asia/Riyadh:20261218T053100
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T115300
+DTEND;TZID=Asia/Riyadh:20261218T120800
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T144400
+DTEND;TZID=Asia/Riyadh:20261218T145900
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T170300
+DTEND;TZID=Asia/Riyadh:20261218T171800
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T183300
+DTEND;TZID=Asia/Riyadh:20261218T184800
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T051700
+DTEND;TZID=Asia/Riyadh:20261219T053200
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T115300
+DTEND;TZID=Asia/Riyadh:20261219T120800
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T144500
+DTEND;TZID=Asia/Riyadh:20261219T150000
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T170300
+DTEND;TZID=Asia/Riyadh:20261219T171800
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T183300
+DTEND;TZID=Asia/Riyadh:20261219T184800
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T051700
+DTEND;TZID=Asia/Riyadh:20261220T053200
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T115400
+DTEND;TZID=Asia/Riyadh:20261220T120900
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T144500
+DTEND;TZID=Asia/Riyadh:20261220T150000
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T170400
+DTEND;TZID=Asia/Riyadh:20261220T171900
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T183400
+DTEND;TZID=Asia/Riyadh:20261220T184900
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T051800
+DTEND;TZID=Asia/Riyadh:20261221T053300
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T115400
+DTEND;TZID=Asia/Riyadh:20261221T120900
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T144500
+DTEND;TZID=Asia/Riyadh:20261221T150000
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T170400
+DTEND;TZID=Asia/Riyadh:20261221T171900
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T183400
+DTEND;TZID=Asia/Riyadh:20261221T184900
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T051800
+DTEND;TZID=Asia/Riyadh:20261222T053300
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T115500
+DTEND;TZID=Asia/Riyadh:20261222T121000
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T144600
+DTEND;TZID=Asia/Riyadh:20261222T150100
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T170500
+DTEND;TZID=Asia/Riyadh:20261222T172000
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T183500
+DTEND;TZID=Asia/Riyadh:20261222T185000
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T051900
+DTEND;TZID=Asia/Riyadh:20261223T053400
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T115500
+DTEND;TZID=Asia/Riyadh:20261223T121000
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T144700
+DTEND;TZID=Asia/Riyadh:20261223T150200
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T170500
+DTEND;TZID=Asia/Riyadh:20261223T172000
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T183500
+DTEND;TZID=Asia/Riyadh:20261223T185000
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T051900
+DTEND;TZID=Asia/Riyadh:20261224T053400
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T115600
+DTEND;TZID=Asia/Riyadh:20261224T121100
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T144700
+DTEND;TZID=Asia/Riyadh:20261224T150200
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T170600
+DTEND;TZID=Asia/Riyadh:20261224T172100
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T183600
+DTEND;TZID=Asia/Riyadh:20261224T185100
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T052000
+DTEND;TZID=Asia/Riyadh:20261225T053500
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T115600
+DTEND;TZID=Asia/Riyadh:20261225T121100
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T144800
+DTEND;TZID=Asia/Riyadh:20261225T150300
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T170600
+DTEND;TZID=Asia/Riyadh:20261225T172100
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T183600
+DTEND;TZID=Asia/Riyadh:20261225T185100
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T052000
+DTEND;TZID=Asia/Riyadh:20261226T053500
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T115700
+DTEND;TZID=Asia/Riyadh:20261226T121200
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T144800
+DTEND;TZID=Asia/Riyadh:20261226T150300
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T170700
+DTEND;TZID=Asia/Riyadh:20261226T172200
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T183700
+DTEND;TZID=Asia/Riyadh:20261226T185200
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T052000
+DTEND;TZID=Asia/Riyadh:20261227T053500
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T115700
+DTEND;TZID=Asia/Riyadh:20261227T121200
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T144900
+DTEND;TZID=Asia/Riyadh:20261227T150400
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T170800
+DTEND;TZID=Asia/Riyadh:20261227T172300
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T183800
+DTEND;TZID=Asia/Riyadh:20261227T185300
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T052100
+DTEND;TZID=Asia/Riyadh:20261228T053600
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T115800
+DTEND;TZID=Asia/Riyadh:20261228T121300
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T144900
+DTEND;TZID=Asia/Riyadh:20261228T150400
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T170800
+DTEND;TZID=Asia/Riyadh:20261228T172300
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T183800
+DTEND;TZID=Asia/Riyadh:20261228T185300
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T052100
+DTEND;TZID=Asia/Riyadh:20261229T053600
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T115800
+DTEND;TZID=Asia/Riyadh:20261229T121300
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T145000
+DTEND;TZID=Asia/Riyadh:20261229T150500
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T170900
+DTEND;TZID=Asia/Riyadh:20261229T172400
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T183900
+DTEND;TZID=Asia/Riyadh:20261229T185400
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T052200
+DTEND;TZID=Asia/Riyadh:20261230T053700
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T115900
+DTEND;TZID=Asia/Riyadh:20261230T121400
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T145100
+DTEND;TZID=Asia/Riyadh:20261230T150600
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T170900
+DTEND;TZID=Asia/Riyadh:20261230T172400
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T183900
+DTEND;TZID=Asia/Riyadh:20261230T185400
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T052200
+DTEND;TZID=Asia/Riyadh:20261231T053700
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T115900
+DTEND;TZID=Asia/Riyadh:20261231T121400
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T145100
+DTEND;TZID=Asia/Riyadh:20261231T150600
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T171000
+DTEND;TZID=Asia/Riyadh:20261231T172500
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T184000
+DTEND;TZID=Asia/Riyadh:20261231T185500
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T052200
+DTEND;TZID=Asia/Riyadh:20270101T053700
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T120000
+DTEND;TZID=Asia/Riyadh:20270101T121500
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T145200
+DTEND;TZID=Asia/Riyadh:20270101T150700
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T171100
+DTEND;TZID=Asia/Riyadh:20270101T172600
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T184100
+DTEND;TZID=Asia/Riyadh:20270101T185600
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T052300
+DTEND;TZID=Asia/Riyadh:20270102T053800
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T120000
+DTEND;TZID=Asia/Riyadh:20270102T121500
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T145300
+DTEND;TZID=Asia/Riyadh:20270102T150800
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T171100
+DTEND;TZID=Asia/Riyadh:20270102T172600
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T184100
+DTEND;TZID=Asia/Riyadh:20270102T185600
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T052300
+DTEND;TZID=Asia/Riyadh:20270103T053800
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T120100
+DTEND;TZID=Asia/Riyadh:20270103T121600
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T145300
+DTEND;TZID=Asia/Riyadh:20270103T150800
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T171200
+DTEND;TZID=Asia/Riyadh:20270103T172700
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T184200
+DTEND;TZID=Asia/Riyadh:20270103T185700
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T052300
+DTEND;TZID=Asia/Riyadh:20270104T053800
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T120100
+DTEND;TZID=Asia/Riyadh:20270104T121600
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T145400
+DTEND;TZID=Asia/Riyadh:20270104T150900
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T171300
+DTEND;TZID=Asia/Riyadh:20270104T172800
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T184300
+DTEND;TZID=Asia/Riyadh:20270104T185800
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T052300
+DTEND;TZID=Asia/Riyadh:20270105T053800
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T120100
+DTEND;TZID=Asia/Riyadh:20270105T121600
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T145500
+DTEND;TZID=Asia/Riyadh:20270105T151000
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T171400
+DTEND;TZID=Asia/Riyadh:20270105T172900
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T184400
+DTEND;TZID=Asia/Riyadh:20270105T185900
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T052400
+DTEND;TZID=Asia/Riyadh:20270106T053900
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T120200
+DTEND;TZID=Asia/Riyadh:20270106T121700
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T145500
+DTEND;TZID=Asia/Riyadh:20270106T151000
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T171400
+DTEND;TZID=Asia/Riyadh:20270106T172900
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T184400
+DTEND;TZID=Asia/Riyadh:20270106T185900
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T052400
+DTEND;TZID=Asia/Riyadh:20270107T053900
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T120200
+DTEND;TZID=Asia/Riyadh:20270107T121700
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T145600
+DTEND;TZID=Asia/Riyadh:20270107T151100
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T171500
+DTEND;TZID=Asia/Riyadh:20270107T173000
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T184500
+DTEND;TZID=Asia/Riyadh:20270107T190000
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T052400
+DTEND;TZID=Asia/Riyadh:20270108T053900
+SUMMARY:الفجر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T120300
+DTEND;TZID=Asia/Riyadh:20270108T121800
+SUMMARY:الظهر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T145700
+DTEND;TZID=Asia/Riyadh:20270108T151200
+SUMMARY:العصر — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T171600
+DTEND;TZID=Asia/Riyadh:20270108T173100
+SUMMARY:المغرب — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-hafar-al-batin@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T184600
+DTEND;TZID=Asia/Riyadh:20270108T190100
+SUMMARY:العشاء — حفر الباطن
+LOCATION:حفر الباطن, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-hafar-al-batin.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — أم رجوم
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T050800
+DTEND;TZID=Asia/Riyadh:20261210T052300
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T114800
+DTEND;TZID=Asia/Riyadh:20261210T120300
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T144500
+DTEND;TZID=Asia/Riyadh:20261210T150000
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T170400
+DTEND;TZID=Asia/Riyadh:20261210T171900
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T183400
+DTEND;TZID=Asia/Riyadh:20261210T184900
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T050800
+DTEND;TZID=Asia/Riyadh:20261211T052300
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T114900
+DTEND;TZID=Asia/Riyadh:20261211T120400
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T144500
+DTEND;TZID=Asia/Riyadh:20261211T150000
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T170500
+DTEND;TZID=Asia/Riyadh:20261211T172000
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T183500
+DTEND;TZID=Asia/Riyadh:20261211T185000
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T050900
+DTEND;TZID=Asia/Riyadh:20261212T052400
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T114900
+DTEND;TZID=Asia/Riyadh:20261212T120400
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T144500
+DTEND;TZID=Asia/Riyadh:20261212T150000
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T170500
+DTEND;TZID=Asia/Riyadh:20261212T172000
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T183500
+DTEND;TZID=Asia/Riyadh:20261212T185000
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T050900
+DTEND;TZID=Asia/Riyadh:20261213T052400
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T115000
+DTEND;TZID=Asia/Riyadh:20261213T120500
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T144600
+DTEND;TZID=Asia/Riyadh:20261213T150100
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T170500
+DTEND;TZID=Asia/Riyadh:20261213T172000
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T183500
+DTEND;TZID=Asia/Riyadh:20261213T185000
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T051000
+DTEND;TZID=Asia/Riyadh:20261214T052500
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T115000
+DTEND;TZID=Asia/Riyadh:20261214T120500
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T144600
+DTEND;TZID=Asia/Riyadh:20261214T150100
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T170500
+DTEND;TZID=Asia/Riyadh:20261214T172000
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T183500
+DTEND;TZID=Asia/Riyadh:20261214T185000
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T051000
+DTEND;TZID=Asia/Riyadh:20261215T052500
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T115000
+DTEND;TZID=Asia/Riyadh:20261215T120500
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T144700
+DTEND;TZID=Asia/Riyadh:20261215T150200
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T170600
+DTEND;TZID=Asia/Riyadh:20261215T172100
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T183600
+DTEND;TZID=Asia/Riyadh:20261215T185100
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T051100
+DTEND;TZID=Asia/Riyadh:20261216T052600
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T115100
+DTEND;TZID=Asia/Riyadh:20261216T120600
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T144700
+DTEND;TZID=Asia/Riyadh:20261216T150200
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T170600
+DTEND;TZID=Asia/Riyadh:20261216T172100
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T183600
+DTEND;TZID=Asia/Riyadh:20261216T185100
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T051200
+DTEND;TZID=Asia/Riyadh:20261217T052700
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T115100
+DTEND;TZID=Asia/Riyadh:20261217T120600
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T144700
+DTEND;TZID=Asia/Riyadh:20261217T150200
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T170700
+DTEND;TZID=Asia/Riyadh:20261217T172200
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T183700
+DTEND;TZID=Asia/Riyadh:20261217T185200
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T051200
+DTEND;TZID=Asia/Riyadh:20261218T052700
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T115200
+DTEND;TZID=Asia/Riyadh:20261218T120700
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T144800
+DTEND;TZID=Asia/Riyadh:20261218T150300
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T170700
+DTEND;TZID=Asia/Riyadh:20261218T172200
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T183700
+DTEND;TZID=Asia/Riyadh:20261218T185200
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T051300
+DTEND;TZID=Asia/Riyadh:20261219T052800
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T115200
+DTEND;TZID=Asia/Riyadh:20261219T120700
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T144800
+DTEND;TZID=Asia/Riyadh:20261219T150300
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T170700
+DTEND;TZID=Asia/Riyadh:20261219T172200
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T183700
+DTEND;TZID=Asia/Riyadh:20261219T185200
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T051300
+DTEND;TZID=Asia/Riyadh:20261220T052800
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T115300
+DTEND;TZID=Asia/Riyadh:20261220T120800
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T144900
+DTEND;TZID=Asia/Riyadh:20261220T150400
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T170800
+DTEND;TZID=Asia/Riyadh:20261220T172300
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T183800
+DTEND;TZID=Asia/Riyadh:20261220T185300
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T051400
+DTEND;TZID=Asia/Riyadh:20261221T052900
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T115300
+DTEND;TZID=Asia/Riyadh:20261221T120800
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T144900
+DTEND;TZID=Asia/Riyadh:20261221T150400
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T170800
+DTEND;TZID=Asia/Riyadh:20261221T172300
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T183800
+DTEND;TZID=Asia/Riyadh:20261221T185300
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T051400
+DTEND;TZID=Asia/Riyadh:20261222T052900
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T115400
+DTEND;TZID=Asia/Riyadh:20261222T120900
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T145000
+DTEND;TZID=Asia/Riyadh:20261222T150500
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T170900
+DTEND;TZID=Asia/Riyadh:20261222T172400
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T183900
+DTEND;TZID=Asia/Riyadh:20261222T185400
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T051500
+DTEND;TZID=Asia/Riyadh:20261223T053000
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T115400
+DTEND;TZID=Asia/Riyadh:20261223T120900
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T145000
+DTEND;TZID=Asia/Riyadh:20261223T150500
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T170900
+DTEND;TZID=Asia/Riyadh:20261223T172400
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T183900
+DTEND;TZID=Asia/Riyadh:20261223T185400
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T051500
+DTEND;TZID=Asia/Riyadh:20261224T053000
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T115500
+DTEND;TZID=Asia/Riyadh:20261224T121000
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T145100
+DTEND;TZID=Asia/Riyadh:20261224T150600
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T171000
+DTEND;TZID=Asia/Riyadh:20261224T172500
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T184000
+DTEND;TZID=Asia/Riyadh:20261224T185500
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T051600
+DTEND;TZID=Asia/Riyadh:20261225T053100
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T115500
+DTEND;TZID=Asia/Riyadh:20261225T121000
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T145100
+DTEND;TZID=Asia/Riyadh:20261225T150600
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T171100
+DTEND;TZID=Asia/Riyadh:20261225T172600
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T184100
+DTEND;TZID=Asia/Riyadh:20261225T185600
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T051600
+DTEND;TZID=Asia/Riyadh:20261226T053100
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T115600
+DTEND;TZID=Asia/Riyadh:20261226T121100
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T145200
+DTEND;TZID=Asia/Riyadh:20261226T150700
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T171100
+DTEND;TZID=Asia/Riyadh:20261226T172600
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T184100
+DTEND;TZID=Asia/Riyadh:20261226T185600
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T051700
+DTEND;TZID=Asia/Riyadh:20261227T053200
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T115600
+DTEND;TZID=Asia/Riyadh:20261227T121100
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T145200
+DTEND;TZID=Asia/Riyadh:20261227T150700
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T171200
+DTEND;TZID=Asia/Riyadh:20261227T172700
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T184200
+DTEND;TZID=Asia/Riyadh:20261227T185700
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T051700
+DTEND;TZID=Asia/Riyadh:20261228T053200
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T115700
+DTEND;TZID=Asia/Riyadh:20261228T121200
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T145300
+DTEND;TZID=Asia/Riyadh:20261228T150800
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T171200
+DTEND;TZID=Asia/Riyadh:20261228T172700
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T184200
+DTEND;TZID=Asia/Riyadh:20261228T185700
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T051700
+DTEND;TZID=Asia/Riyadh:20261229T053200
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T115700
+DTEND;TZID=Asia/Riyadh:20261229T121200
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T145400
+DTEND;TZID=Asia/Riyadh:20261229T150900
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T171300
+DTEND;TZID=Asia/Riyadh:20261229T172800
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T184300
+DTEND;TZID=Asia/Riyadh:20261229T185800
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T051800
+DTEND;TZID=Asia/Riyadh:20261230T053300
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T115800
+DTEND;TZID=Asia/Riyadh:20261230T121300
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T145400
+DTEND;TZID=Asia/Riyadh:20261230T150900
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T171400
+DTEND;TZID=Asia/Riyadh:20261230T172900
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T184400
+DTEND;TZID=Asia/Riyadh:20261230T185900
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T051800
+DTEND;TZID=Asia/Riyadh:20261231T053300
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T115800
+DTEND;TZID=Asia/Riyadh:20261231T121300
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T145500
+DTEND;TZID=Asia/Riyadh:20261231T151000
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T171400
+DTEND;TZID=Asia/Riyadh:20261231T172900
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T184400
+DTEND;TZID=Asia/Riyadh:20261231T185900
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T051800
+DTEND;TZID=Asia/Riyadh:20270101T053300
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T115900
+DTEND;TZID=Asia/Riyadh:20270101T121400
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T145500
+DTEND;TZID=Asia/Riyadh:20270101T151000
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T171500
+DTEND;TZID=Asia/Riyadh:20270101T173000
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T184500
+DTEND;TZID=Asia/Riyadh:20270101T190000
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T051900
+DTEND;TZID=Asia/Riyadh:20270102T053400
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T115900
+DTEND;TZID=Asia/Riyadh:20270102T121400
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T145600
+DTEND;TZID=Asia/Riyadh:20270102T151100
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T171600
+DTEND;TZID=Asia/Riyadh:20270102T173100
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T184600
+DTEND;TZID=Asia/Riyadh:20270102T190100
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T051900
+DTEND;TZID=Asia/Riyadh:20270103T053400
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270103T121500
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T145700
+DTEND;TZID=Asia/Riyadh:20270103T151200
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T171600
+DTEND;TZID=Asia/Riyadh:20270103T173100
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T184600
+DTEND;TZID=Asia/Riyadh:20270103T190100
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T051900
+DTEND;TZID=Asia/Riyadh:20270104T053400
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T120000
+DTEND;TZID=Asia/Riyadh:20270104T121500
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T145700
+DTEND;TZID=Asia/Riyadh:20270104T151200
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T171700
+DTEND;TZID=Asia/Riyadh:20270104T173200
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T184700
+DTEND;TZID=Asia/Riyadh:20270104T190200
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T052000
+DTEND;TZID=Asia/Riyadh:20270105T053500
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T120100
+DTEND;TZID=Asia/Riyadh:20270105T121600
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T145800
+DTEND;TZID=Asia/Riyadh:20270105T151300
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T171800
+DTEND;TZID=Asia/Riyadh:20270105T173300
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T184800
+DTEND;TZID=Asia/Riyadh:20270105T190300
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T052000
+DTEND;TZID=Asia/Riyadh:20270106T053500
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T120100
+DTEND;TZID=Asia/Riyadh:20270106T121600
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T145900
+DTEND;TZID=Asia/Riyadh:20270106T151400
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T171800
+DTEND;TZID=Asia/Riyadh:20270106T173300
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T184800
+DTEND;TZID=Asia/Riyadh:20270106T190300
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T052000
+DTEND;TZID=Asia/Riyadh:20270107T053500
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T120200
+DTEND;TZID=Asia/Riyadh:20270107T121700
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T145900
+DTEND;TZID=Asia/Riyadh:20270107T151400
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T171900
+DTEND;TZID=Asia/Riyadh:20270107T173400
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T184900
+DTEND;TZID=Asia/Riyadh:20270107T190400
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T052000
+DTEND;TZID=Asia/Riyadh:20270108T053500
+SUMMARY:الفجر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T120200
+DTEND;TZID=Asia/Riyadh:20270108T121700
+SUMMARY:الظهر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T150000
+DTEND;TZID=Asia/Riyadh:20270108T151500
+SUMMARY:العصر — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T172000
+DTEND;TZID=Asia/Riyadh:20270108T173500
+SUMMARY:المغرب — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-um-rujum@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T185000
+DTEND;TZID=Asia/Riyadh:20270108T190500
+SUMMARY:العشاء — أم رجوم
+LOCATION:أم رجوم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-rujum.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

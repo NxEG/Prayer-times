@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — أبو حدرية
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T045800
+DTEND;TZID=Asia/Riyadh:20261210T051300
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T113700
+DTEND;TZID=Asia/Riyadh:20261210T115200
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T143100
+DTEND;TZID=Asia/Riyadh:20261210T144600
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T165100
+DTEND;TZID=Asia/Riyadh:20261210T170600
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T182100
+DTEND;TZID=Asia/Riyadh:20261210T183600
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T045900
+DTEND;TZID=Asia/Riyadh:20261211T051400
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T113700
+DTEND;TZID=Asia/Riyadh:20261211T115200
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T143200
+DTEND;TZID=Asia/Riyadh:20261211T144700
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T165100
+DTEND;TZID=Asia/Riyadh:20261211T170600
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T182100
+DTEND;TZID=Asia/Riyadh:20261211T183600
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T045900
+DTEND;TZID=Asia/Riyadh:20261212T051400
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T113800
+DTEND;TZID=Asia/Riyadh:20261212T115300
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T143200
+DTEND;TZID=Asia/Riyadh:20261212T144700
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T165100
+DTEND;TZID=Asia/Riyadh:20261212T170600
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T182100
+DTEND;TZID=Asia/Riyadh:20261212T183600
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T050000
+DTEND;TZID=Asia/Riyadh:20261213T051500
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T113800
+DTEND;TZID=Asia/Riyadh:20261213T115300
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T143200
+DTEND;TZID=Asia/Riyadh:20261213T144700
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T165100
+DTEND;TZID=Asia/Riyadh:20261213T170600
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T182100
+DTEND;TZID=Asia/Riyadh:20261213T183600
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T050000
+DTEND;TZID=Asia/Riyadh:20261214T051500
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T113900
+DTEND;TZID=Asia/Riyadh:20261214T115400
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T143300
+DTEND;TZID=Asia/Riyadh:20261214T144800
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T165200
+DTEND;TZID=Asia/Riyadh:20261214T170700
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T182200
+DTEND;TZID=Asia/Riyadh:20261214T183700
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T050100
+DTEND;TZID=Asia/Riyadh:20261215T051600
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T113900
+DTEND;TZID=Asia/Riyadh:20261215T115400
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T143300
+DTEND;TZID=Asia/Riyadh:20261215T144800
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T165200
+DTEND;TZID=Asia/Riyadh:20261215T170700
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T182200
+DTEND;TZID=Asia/Riyadh:20261215T183700
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T050200
+DTEND;TZID=Asia/Riyadh:20261216T051700
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T114000
+DTEND;TZID=Asia/Riyadh:20261216T115500
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T143300
+DTEND;TZID=Asia/Riyadh:20261216T144800
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T165200
+DTEND;TZID=Asia/Riyadh:20261216T170700
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T182200
+DTEND;TZID=Asia/Riyadh:20261216T183700
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T050200
+DTEND;TZID=Asia/Riyadh:20261217T051700
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T114000
+DTEND;TZID=Asia/Riyadh:20261217T115500
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T143400
+DTEND;TZID=Asia/Riyadh:20261217T144900
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T165300
+DTEND;TZID=Asia/Riyadh:20261217T170800
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T182300
+DTEND;TZID=Asia/Riyadh:20261217T183800
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T050300
+DTEND;TZID=Asia/Riyadh:20261218T051800
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T114100
+DTEND;TZID=Asia/Riyadh:20261218T115600
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T143400
+DTEND;TZID=Asia/Riyadh:20261218T144900
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T165300
+DTEND;TZID=Asia/Riyadh:20261218T170800
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T182300
+DTEND;TZID=Asia/Riyadh:20261218T183800
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T050300
+DTEND;TZID=Asia/Riyadh:20261219T051800
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T114100
+DTEND;TZID=Asia/Riyadh:20261219T115600
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T143500
+DTEND;TZID=Asia/Riyadh:20261219T145000
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T165400
+DTEND;TZID=Asia/Riyadh:20261219T170900
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T182400
+DTEND;TZID=Asia/Riyadh:20261219T183900
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T050400
+DTEND;TZID=Asia/Riyadh:20261220T051900
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T114200
+DTEND;TZID=Asia/Riyadh:20261220T115700
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T143500
+DTEND;TZID=Asia/Riyadh:20261220T145000
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T165400
+DTEND;TZID=Asia/Riyadh:20261220T170900
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T182400
+DTEND;TZID=Asia/Riyadh:20261220T183900
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T050400
+DTEND;TZID=Asia/Riyadh:20261221T051900
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T114200
+DTEND;TZID=Asia/Riyadh:20261221T115700
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T143600
+DTEND;TZID=Asia/Riyadh:20261221T145100
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T165500
+DTEND;TZID=Asia/Riyadh:20261221T171000
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T182500
+DTEND;TZID=Asia/Riyadh:20261221T184000
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T050500
+DTEND;TZID=Asia/Riyadh:20261222T052000
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T114300
+DTEND;TZID=Asia/Riyadh:20261222T115800
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T143600
+DTEND;TZID=Asia/Riyadh:20261222T145100
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T165500
+DTEND;TZID=Asia/Riyadh:20261222T171000
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T182500
+DTEND;TZID=Asia/Riyadh:20261222T184000
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T050500
+DTEND;TZID=Asia/Riyadh:20261223T052000
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T114300
+DTEND;TZID=Asia/Riyadh:20261223T115800
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T143700
+DTEND;TZID=Asia/Riyadh:20261223T145200
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T165600
+DTEND;TZID=Asia/Riyadh:20261223T171100
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T182600
+DTEND;TZID=Asia/Riyadh:20261223T184100
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T050600
+DTEND;TZID=Asia/Riyadh:20261224T052100
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T114400
+DTEND;TZID=Asia/Riyadh:20261224T115900
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T143700
+DTEND;TZID=Asia/Riyadh:20261224T145200
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T165600
+DTEND;TZID=Asia/Riyadh:20261224T171100
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T182600
+DTEND;TZID=Asia/Riyadh:20261224T184100
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T050600
+DTEND;TZID=Asia/Riyadh:20261225T052100
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T114400
+DTEND;TZID=Asia/Riyadh:20261225T115900
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T143800
+DTEND;TZID=Asia/Riyadh:20261225T145300
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T165700
+DTEND;TZID=Asia/Riyadh:20261225T171200
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T182700
+DTEND;TZID=Asia/Riyadh:20261225T184200
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T050700
+DTEND;TZID=Asia/Riyadh:20261226T052200
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T114500
+DTEND;TZID=Asia/Riyadh:20261226T120000
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T143800
+DTEND;TZID=Asia/Riyadh:20261226T145300
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T165700
+DTEND;TZID=Asia/Riyadh:20261226T171200
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T182700
+DTEND;TZID=Asia/Riyadh:20261226T184200
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T050700
+DTEND;TZID=Asia/Riyadh:20261227T052200
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T114500
+DTEND;TZID=Asia/Riyadh:20261227T120000
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T143900
+DTEND;TZID=Asia/Riyadh:20261227T145400
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T165800
+DTEND;TZID=Asia/Riyadh:20261227T171300
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T182800
+DTEND;TZID=Asia/Riyadh:20261227T184300
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T050700
+DTEND;TZID=Asia/Riyadh:20261228T052200
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T114600
+DTEND;TZID=Asia/Riyadh:20261228T120100
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T144000
+DTEND;TZID=Asia/Riyadh:20261228T145500
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T165900
+DTEND;TZID=Asia/Riyadh:20261228T171400
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T182900
+DTEND;TZID=Asia/Riyadh:20261228T184400
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T050800
+DTEND;TZID=Asia/Riyadh:20261229T052300
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T114600
+DTEND;TZID=Asia/Riyadh:20261229T120100
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T144000
+DTEND;TZID=Asia/Riyadh:20261229T145500
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T165900
+DTEND;TZID=Asia/Riyadh:20261229T171400
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T182900
+DTEND;TZID=Asia/Riyadh:20261229T184400
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T050800
+DTEND;TZID=Asia/Riyadh:20261230T052300
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T114700
+DTEND;TZID=Asia/Riyadh:20261230T120200
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T144100
+DTEND;TZID=Asia/Riyadh:20261230T145600
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T170000
+DTEND;TZID=Asia/Riyadh:20261230T171500
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T183000
+DTEND;TZID=Asia/Riyadh:20261230T184500
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T050900
+DTEND;TZID=Asia/Riyadh:20261231T052400
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T114700
+DTEND;TZID=Asia/Riyadh:20261231T120200
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T144100
+DTEND;TZID=Asia/Riyadh:20261231T145600
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T170000
+DTEND;TZID=Asia/Riyadh:20261231T171500
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T183000
+DTEND;TZID=Asia/Riyadh:20261231T184500
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T050900
+DTEND;TZID=Asia/Riyadh:20270101T052400
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T114800
+DTEND;TZID=Asia/Riyadh:20270101T120300
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T144200
+DTEND;TZID=Asia/Riyadh:20270101T145700
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T170100
+DTEND;TZID=Asia/Riyadh:20270101T171600
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T183100
+DTEND;TZID=Asia/Riyadh:20270101T184600
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T050900
+DTEND;TZID=Asia/Riyadh:20270102T052400
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T114800
+DTEND;TZID=Asia/Riyadh:20270102T120300
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T144300
+DTEND;TZID=Asia/Riyadh:20270102T145800
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T170200
+DTEND;TZID=Asia/Riyadh:20270102T171700
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T183200
+DTEND;TZID=Asia/Riyadh:20270102T184700
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T051000
+DTEND;TZID=Asia/Riyadh:20270103T052500
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T114900
+DTEND;TZID=Asia/Riyadh:20270103T120400
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T144300
+DTEND;TZID=Asia/Riyadh:20270103T145800
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T170300
+DTEND;TZID=Asia/Riyadh:20270103T171800
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T183300
+DTEND;TZID=Asia/Riyadh:20270103T184800
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T051000
+DTEND;TZID=Asia/Riyadh:20270104T052500
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T114900
+DTEND;TZID=Asia/Riyadh:20270104T120400
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T144400
+DTEND;TZID=Asia/Riyadh:20270104T145900
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T170300
+DTEND;TZID=Asia/Riyadh:20270104T171800
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T183300
+DTEND;TZID=Asia/Riyadh:20270104T184800
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T051000
+DTEND;TZID=Asia/Riyadh:20270105T052500
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T115000
+DTEND;TZID=Asia/Riyadh:20270105T120500
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T144500
+DTEND;TZID=Asia/Riyadh:20270105T150000
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T170400
+DTEND;TZID=Asia/Riyadh:20270105T171900
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T183400
+DTEND;TZID=Asia/Riyadh:20270105T184900
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T051000
+DTEND;TZID=Asia/Riyadh:20270106T052500
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T115000
+DTEND;TZID=Asia/Riyadh:20270106T120500
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T144500
+DTEND;TZID=Asia/Riyadh:20270106T150000
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T170500
+DTEND;TZID=Asia/Riyadh:20270106T172000
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T183500
+DTEND;TZID=Asia/Riyadh:20270106T185000
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T051100
+DTEND;TZID=Asia/Riyadh:20270107T052600
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T115000
+DTEND;TZID=Asia/Riyadh:20270107T120500
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T144600
+DTEND;TZID=Asia/Riyadh:20270107T150100
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T170500
+DTEND;TZID=Asia/Riyadh:20270107T172000
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T183500
+DTEND;TZID=Asia/Riyadh:20270107T185000
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T051100
+DTEND;TZID=Asia/Riyadh:20270108T052600
+SUMMARY:الفجر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T115100
+DTEND;TZID=Asia/Riyadh:20270108T120600
+SUMMARY:الظهر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T144700
+DTEND;TZID=Asia/Riyadh:20270108T150200
+SUMMARY:العصر — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T170600
+DTEND;TZID=Asia/Riyadh:20270108T172100
+SUMMARY:المغرب — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-abu-hadriyah@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T183600
+DTEND;TZID=Asia/Riyadh:20270108T185100
+SUMMARY:العشاء — أبو حدرية
+LOCATION:أبو حدرية, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-hadriyah.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

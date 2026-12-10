@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — المدينة المنورة
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T053100
+DTEND;TZID=Asia/Riyadh:20261210T054600
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T121400
+DTEND;TZID=Asia/Riyadh:20261210T122900
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T151400
+DTEND;TZID=Asia/Riyadh:20261210T152900
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T173400
+DTEND;TZID=Asia/Riyadh:20261210T174900
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T190400
+DTEND;TZID=Asia/Riyadh:20261210T191900
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T053200
+DTEND;TZID=Asia/Riyadh:20261211T054700
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T121500
+DTEND;TZID=Asia/Riyadh:20261211T123000
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T151400
+DTEND;TZID=Asia/Riyadh:20261211T152900
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T173400
+DTEND;TZID=Asia/Riyadh:20261211T174900
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T190400
+DTEND;TZID=Asia/Riyadh:20261211T191900
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T053300
+DTEND;TZID=Asia/Riyadh:20261212T054800
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T121500
+DTEND;TZID=Asia/Riyadh:20261212T123000
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T151400
+DTEND;TZID=Asia/Riyadh:20261212T152900
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T173400
+DTEND;TZID=Asia/Riyadh:20261212T174900
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T190400
+DTEND;TZID=Asia/Riyadh:20261212T191900
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T053300
+DTEND;TZID=Asia/Riyadh:20261213T054800
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T121600
+DTEND;TZID=Asia/Riyadh:20261213T123100
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T151500
+DTEND;TZID=Asia/Riyadh:20261213T153000
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T173500
+DTEND;TZID=Asia/Riyadh:20261213T175000
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T190500
+DTEND;TZID=Asia/Riyadh:20261213T192000
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T053400
+DTEND;TZID=Asia/Riyadh:20261214T054900
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T121600
+DTEND;TZID=Asia/Riyadh:20261214T123100
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T151500
+DTEND;TZID=Asia/Riyadh:20261214T153000
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T173500
+DTEND;TZID=Asia/Riyadh:20261214T175000
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T190500
+DTEND;TZID=Asia/Riyadh:20261214T192000
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T053400
+DTEND;TZID=Asia/Riyadh:20261215T054900
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T121700
+DTEND;TZID=Asia/Riyadh:20261215T123200
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T151600
+DTEND;TZID=Asia/Riyadh:20261215T153100
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T173500
+DTEND;TZID=Asia/Riyadh:20261215T175000
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T190500
+DTEND;TZID=Asia/Riyadh:20261215T192000
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T053500
+DTEND;TZID=Asia/Riyadh:20261216T055000
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T121700
+DTEND;TZID=Asia/Riyadh:20261216T123200
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T151600
+DTEND;TZID=Asia/Riyadh:20261216T153100
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T173600
+DTEND;TZID=Asia/Riyadh:20261216T175100
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T190600
+DTEND;TZID=Asia/Riyadh:20261216T192100
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T053500
+DTEND;TZID=Asia/Riyadh:20261217T055000
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T121800
+DTEND;TZID=Asia/Riyadh:20261217T123300
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T151600
+DTEND;TZID=Asia/Riyadh:20261217T153100
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T173600
+DTEND;TZID=Asia/Riyadh:20261217T175100
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T190600
+DTEND;TZID=Asia/Riyadh:20261217T192100
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T053600
+DTEND;TZID=Asia/Riyadh:20261218T055100
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T121800
+DTEND;TZID=Asia/Riyadh:20261218T123300
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T151700
+DTEND;TZID=Asia/Riyadh:20261218T153200
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T173700
+DTEND;TZID=Asia/Riyadh:20261218T175200
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T190700
+DTEND;TZID=Asia/Riyadh:20261218T192200
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T053600
+DTEND;TZID=Asia/Riyadh:20261219T055100
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T121900
+DTEND;TZID=Asia/Riyadh:20261219T123400
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T151700
+DTEND;TZID=Asia/Riyadh:20261219T153200
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T173700
+DTEND;TZID=Asia/Riyadh:20261219T175200
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T190700
+DTEND;TZID=Asia/Riyadh:20261219T192200
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T053700
+DTEND;TZID=Asia/Riyadh:20261220T055200
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T121900
+DTEND;TZID=Asia/Riyadh:20261220T123400
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T151800
+DTEND;TZID=Asia/Riyadh:20261220T153300
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T173700
+DTEND;TZID=Asia/Riyadh:20261220T175200
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T190700
+DTEND;TZID=Asia/Riyadh:20261220T192200
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T053800
+DTEND;TZID=Asia/Riyadh:20261221T055300
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T122000
+DTEND;TZID=Asia/Riyadh:20261221T123500
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T151800
+DTEND;TZID=Asia/Riyadh:20261221T153300
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T173800
+DTEND;TZID=Asia/Riyadh:20261221T175300
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T190800
+DTEND;TZID=Asia/Riyadh:20261221T192300
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T053800
+DTEND;TZID=Asia/Riyadh:20261222T055300
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T122000
+DTEND;TZID=Asia/Riyadh:20261222T123500
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T151900
+DTEND;TZID=Asia/Riyadh:20261222T153400
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T173800
+DTEND;TZID=Asia/Riyadh:20261222T175300
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T190800
+DTEND;TZID=Asia/Riyadh:20261222T192300
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T053900
+DTEND;TZID=Asia/Riyadh:20261223T055400
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T122100
+DTEND;TZID=Asia/Riyadh:20261223T123600
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T151900
+DTEND;TZID=Asia/Riyadh:20261223T153400
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T173900
+DTEND;TZID=Asia/Riyadh:20261223T175400
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T190900
+DTEND;TZID=Asia/Riyadh:20261223T192400
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T053900
+DTEND;TZID=Asia/Riyadh:20261224T055400
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T122100
+DTEND;TZID=Asia/Riyadh:20261224T123600
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T152000
+DTEND;TZID=Asia/Riyadh:20261224T153500
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T174000
+DTEND;TZID=Asia/Riyadh:20261224T175500
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T191000
+DTEND;TZID=Asia/Riyadh:20261224T192500
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T053900
+DTEND;TZID=Asia/Riyadh:20261225T055400
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T122200
+DTEND;TZID=Asia/Riyadh:20261225T123700
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T152000
+DTEND;TZID=Asia/Riyadh:20261225T153500
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T174000
+DTEND;TZID=Asia/Riyadh:20261225T175500
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T191000
+DTEND;TZID=Asia/Riyadh:20261225T192500
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T054000
+DTEND;TZID=Asia/Riyadh:20261226T055500
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T122200
+DTEND;TZID=Asia/Riyadh:20261226T123700
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T152100
+DTEND;TZID=Asia/Riyadh:20261226T153600
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T174100
+DTEND;TZID=Asia/Riyadh:20261226T175600
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T191100
+DTEND;TZID=Asia/Riyadh:20261226T192600
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T054000
+DTEND;TZID=Asia/Riyadh:20261227T055500
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T122300
+DTEND;TZID=Asia/Riyadh:20261227T123800
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T152100
+DTEND;TZID=Asia/Riyadh:20261227T153600
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T174100
+DTEND;TZID=Asia/Riyadh:20261227T175600
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T191100
+DTEND;TZID=Asia/Riyadh:20261227T192600
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T054100
+DTEND;TZID=Asia/Riyadh:20261228T055600
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T122300
+DTEND;TZID=Asia/Riyadh:20261228T123800
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T152200
+DTEND;TZID=Asia/Riyadh:20261228T153700
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T174200
+DTEND;TZID=Asia/Riyadh:20261228T175700
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T191200
+DTEND;TZID=Asia/Riyadh:20261228T192700
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T054100
+DTEND;TZID=Asia/Riyadh:20261229T055600
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T122300
+DTEND;TZID=Asia/Riyadh:20261229T123800
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T152300
+DTEND;TZID=Asia/Riyadh:20261229T153800
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T174200
+DTEND;TZID=Asia/Riyadh:20261229T175700
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T191200
+DTEND;TZID=Asia/Riyadh:20261229T192700
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T054200
+DTEND;TZID=Asia/Riyadh:20261230T055700
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T122400
+DTEND;TZID=Asia/Riyadh:20261230T123900
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T152300
+DTEND;TZID=Asia/Riyadh:20261230T153800
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T174300
+DTEND;TZID=Asia/Riyadh:20261230T175800
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T191300
+DTEND;TZID=Asia/Riyadh:20261230T192800
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T054200
+DTEND;TZID=Asia/Riyadh:20261231T055700
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T122400
+DTEND;TZID=Asia/Riyadh:20261231T123900
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T152400
+DTEND;TZID=Asia/Riyadh:20261231T153900
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T174400
+DTEND;TZID=Asia/Riyadh:20261231T175900
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T191400
+DTEND;TZID=Asia/Riyadh:20261231T192900
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T054200
+DTEND;TZID=Asia/Riyadh:20270101T055700
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T122500
+DTEND;TZID=Asia/Riyadh:20270101T124000
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T152400
+DTEND;TZID=Asia/Riyadh:20270101T153900
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T174400
+DTEND;TZID=Asia/Riyadh:20270101T175900
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T191400
+DTEND;TZID=Asia/Riyadh:20270101T192900
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T054300
+DTEND;TZID=Asia/Riyadh:20270102T055800
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T122500
+DTEND;TZID=Asia/Riyadh:20270102T124000
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T152500
+DTEND;TZID=Asia/Riyadh:20270102T154000
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T174500
+DTEND;TZID=Asia/Riyadh:20270102T180000
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T191500
+DTEND;TZID=Asia/Riyadh:20270102T193000
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T054300
+DTEND;TZID=Asia/Riyadh:20270103T055800
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T122600
+DTEND;TZID=Asia/Riyadh:20270103T124100
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T152600
+DTEND;TZID=Asia/Riyadh:20270103T154100
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T174600
+DTEND;TZID=Asia/Riyadh:20270103T180100
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T191600
+DTEND;TZID=Asia/Riyadh:20270103T193100
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T054300
+DTEND;TZID=Asia/Riyadh:20270104T055800
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T122600
+DTEND;TZID=Asia/Riyadh:20270104T124100
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T152600
+DTEND;TZID=Asia/Riyadh:20270104T154100
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T174600
+DTEND;TZID=Asia/Riyadh:20270104T180100
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T191600
+DTEND;TZID=Asia/Riyadh:20270104T193100
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T054400
+DTEND;TZID=Asia/Riyadh:20270105T055900
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T122700
+DTEND;TZID=Asia/Riyadh:20270105T124200
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T152700
+DTEND;TZID=Asia/Riyadh:20270105T154200
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T174700
+DTEND;TZID=Asia/Riyadh:20270105T180200
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T191700
+DTEND;TZID=Asia/Riyadh:20270105T193200
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T054400
+DTEND;TZID=Asia/Riyadh:20270106T055900
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T122700
+DTEND;TZID=Asia/Riyadh:20270106T124200
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T152800
+DTEND;TZID=Asia/Riyadh:20270106T154300
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T174800
+DTEND;TZID=Asia/Riyadh:20270106T180300
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T191800
+DTEND;TZID=Asia/Riyadh:20270106T193300
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T054400
+DTEND;TZID=Asia/Riyadh:20270107T055900
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T122800
+DTEND;TZID=Asia/Riyadh:20270107T124300
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T152800
+DTEND;TZID=Asia/Riyadh:20270107T154300
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T174800
+DTEND;TZID=Asia/Riyadh:20270107T180300
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T191800
+DTEND;TZID=Asia/Riyadh:20270107T193300
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T054400
+DTEND;TZID=Asia/Riyadh:20270108T055900
+SUMMARY:الفجر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T122800
+DTEND;TZID=Asia/Riyadh:20270108T124300
+SUMMARY:الظهر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T152900
+DTEND;TZID=Asia/Riyadh:20270108T154400
+SUMMARY:العصر — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T174900
+DTEND;TZID=Asia/Riyadh:20270108T180400
+SUMMARY:المغرب — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-al-madina@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T191900
+DTEND;TZID=Asia/Riyadh:20270108T193400
+SUMMARY:العشاء — المدينة المنورة
+LOCATION:المدينة المنورة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-madina.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

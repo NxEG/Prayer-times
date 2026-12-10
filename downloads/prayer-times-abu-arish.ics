@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — أبو عريش
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T050800
+DTEND;TZID=Asia/Riyadh:20261210T052300
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T120100
+DTEND;TZID=Asia/Riyadh:20261210T121600
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T151300
+DTEND;TZID=Asia/Riyadh:20261210T152800
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T173600
+DTEND;TZID=Asia/Riyadh:20261210T175100
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T190600
+DTEND;TZID=Asia/Riyadh:20261210T192100
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T050900
+DTEND;TZID=Asia/Riyadh:20261211T052400
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T120200
+DTEND;TZID=Asia/Riyadh:20261211T121700
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T151300
+DTEND;TZID=Asia/Riyadh:20261211T152800
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T173600
+DTEND;TZID=Asia/Riyadh:20261211T175100
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T190600
+DTEND;TZID=Asia/Riyadh:20261211T192100
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T050900
+DTEND;TZID=Asia/Riyadh:20261212T052400
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T120200
+DTEND;TZID=Asia/Riyadh:20261212T121700
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T151300
+DTEND;TZID=Asia/Riyadh:20261212T152800
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T173600
+DTEND;TZID=Asia/Riyadh:20261212T175100
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T190600
+DTEND;TZID=Asia/Riyadh:20261212T192100
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T051000
+DTEND;TZID=Asia/Riyadh:20261213T052500
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T120300
+DTEND;TZID=Asia/Riyadh:20261213T121800
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T151400
+DTEND;TZID=Asia/Riyadh:20261213T152900
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T173700
+DTEND;TZID=Asia/Riyadh:20261213T175200
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T190700
+DTEND;TZID=Asia/Riyadh:20261213T192200
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T051000
+DTEND;TZID=Asia/Riyadh:20261214T052500
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T120300
+DTEND;TZID=Asia/Riyadh:20261214T121800
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T151400
+DTEND;TZID=Asia/Riyadh:20261214T152900
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T173700
+DTEND;TZID=Asia/Riyadh:20261214T175200
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T190700
+DTEND;TZID=Asia/Riyadh:20261214T192200
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T051100
+DTEND;TZID=Asia/Riyadh:20261215T052600
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T120400
+DTEND;TZID=Asia/Riyadh:20261215T121900
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T151400
+DTEND;TZID=Asia/Riyadh:20261215T152900
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T173700
+DTEND;TZID=Asia/Riyadh:20261215T175200
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T190700
+DTEND;TZID=Asia/Riyadh:20261215T192200
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T051100
+DTEND;TZID=Asia/Riyadh:20261216T052600
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T120400
+DTEND;TZID=Asia/Riyadh:20261216T121900
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T151500
+DTEND;TZID=Asia/Riyadh:20261216T153000
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T173800
+DTEND;TZID=Asia/Riyadh:20261216T175300
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T190800
+DTEND;TZID=Asia/Riyadh:20261216T192300
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T051200
+DTEND;TZID=Asia/Riyadh:20261217T052700
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T120500
+DTEND;TZID=Asia/Riyadh:20261217T122000
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T151500
+DTEND;TZID=Asia/Riyadh:20261217T153000
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T173800
+DTEND;TZID=Asia/Riyadh:20261217T175300
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T190800
+DTEND;TZID=Asia/Riyadh:20261217T192300
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T051200
+DTEND;TZID=Asia/Riyadh:20261218T052700
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T120500
+DTEND;TZID=Asia/Riyadh:20261218T122000
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T151600
+DTEND;TZID=Asia/Riyadh:20261218T153100
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T173900
+DTEND;TZID=Asia/Riyadh:20261218T175400
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T190900
+DTEND;TZID=Asia/Riyadh:20261218T192400
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T051300
+DTEND;TZID=Asia/Riyadh:20261219T052800
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T120600
+DTEND;TZID=Asia/Riyadh:20261219T122100
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T151600
+DTEND;TZID=Asia/Riyadh:20261219T153100
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T173900
+DTEND;TZID=Asia/Riyadh:20261219T175400
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T190900
+DTEND;TZID=Asia/Riyadh:20261219T192400
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T051300
+DTEND;TZID=Asia/Riyadh:20261220T052800
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T120600
+DTEND;TZID=Asia/Riyadh:20261220T122100
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T151700
+DTEND;TZID=Asia/Riyadh:20261220T153200
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T174000
+DTEND;TZID=Asia/Riyadh:20261220T175500
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T191000
+DTEND;TZID=Asia/Riyadh:20261220T192500
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T051400
+DTEND;TZID=Asia/Riyadh:20261221T052900
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T120700
+DTEND;TZID=Asia/Riyadh:20261221T122200
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T151700
+DTEND;TZID=Asia/Riyadh:20261221T153200
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T174000
+DTEND;TZID=Asia/Riyadh:20261221T175500
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T191000
+DTEND;TZID=Asia/Riyadh:20261221T192500
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T051400
+DTEND;TZID=Asia/Riyadh:20261222T052900
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T120700
+DTEND;TZID=Asia/Riyadh:20261222T122200
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T151800
+DTEND;TZID=Asia/Riyadh:20261222T153300
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T174100
+DTEND;TZID=Asia/Riyadh:20261222T175600
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T191100
+DTEND;TZID=Asia/Riyadh:20261222T192600
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T051500
+DTEND;TZID=Asia/Riyadh:20261223T053000
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T120800
+DTEND;TZID=Asia/Riyadh:20261223T122300
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T151800
+DTEND;TZID=Asia/Riyadh:20261223T153300
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T174100
+DTEND;TZID=Asia/Riyadh:20261223T175600
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T191100
+DTEND;TZID=Asia/Riyadh:20261223T192600
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T051500
+DTEND;TZID=Asia/Riyadh:20261224T053000
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T120800
+DTEND;TZID=Asia/Riyadh:20261224T122300
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T151900
+DTEND;TZID=Asia/Riyadh:20261224T153400
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T174200
+DTEND;TZID=Asia/Riyadh:20261224T175700
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T191200
+DTEND;TZID=Asia/Riyadh:20261224T192700
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T051600
+DTEND;TZID=Asia/Riyadh:20261225T053100
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T120900
+DTEND;TZID=Asia/Riyadh:20261225T122400
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T151900
+DTEND;TZID=Asia/Riyadh:20261225T153400
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T174200
+DTEND;TZID=Asia/Riyadh:20261225T175700
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T191200
+DTEND;TZID=Asia/Riyadh:20261225T192700
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T051600
+DTEND;TZID=Asia/Riyadh:20261226T053100
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T120900
+DTEND;TZID=Asia/Riyadh:20261226T122400
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T152000
+DTEND;TZID=Asia/Riyadh:20261226T153500
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T174300
+DTEND;TZID=Asia/Riyadh:20261226T175800
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T191300
+DTEND;TZID=Asia/Riyadh:20261226T192800
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T051700
+DTEND;TZID=Asia/Riyadh:20261227T053200
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T121000
+DTEND;TZID=Asia/Riyadh:20261227T122500
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T152000
+DTEND;TZID=Asia/Riyadh:20261227T153500
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T174300
+DTEND;TZID=Asia/Riyadh:20261227T175800
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T191300
+DTEND;TZID=Asia/Riyadh:20261227T192800
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T051700
+DTEND;TZID=Asia/Riyadh:20261228T053200
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T121000
+DTEND;TZID=Asia/Riyadh:20261228T122500
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T152100
+DTEND;TZID=Asia/Riyadh:20261228T153600
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T174400
+DTEND;TZID=Asia/Riyadh:20261228T175900
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T191400
+DTEND;TZID=Asia/Riyadh:20261228T192900
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T051700
+DTEND;TZID=Asia/Riyadh:20261229T053200
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T121100
+DTEND;TZID=Asia/Riyadh:20261229T122600
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T152200
+DTEND;TZID=Asia/Riyadh:20261229T153700
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T174400
+DTEND;TZID=Asia/Riyadh:20261229T175900
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T191400
+DTEND;TZID=Asia/Riyadh:20261229T192900
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T051800
+DTEND;TZID=Asia/Riyadh:20261230T053300
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T121100
+DTEND;TZID=Asia/Riyadh:20261230T122600
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T152200
+DTEND;TZID=Asia/Riyadh:20261230T153700
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T174500
+DTEND;TZID=Asia/Riyadh:20261230T180000
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T191500
+DTEND;TZID=Asia/Riyadh:20261230T193000
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T051800
+DTEND;TZID=Asia/Riyadh:20261231T053300
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T121200
+DTEND;TZID=Asia/Riyadh:20261231T122700
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T152300
+DTEND;TZID=Asia/Riyadh:20261231T153800
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T174600
+DTEND;TZID=Asia/Riyadh:20261231T180100
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T191600
+DTEND;TZID=Asia/Riyadh:20261231T193100
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T051900
+DTEND;TZID=Asia/Riyadh:20270101T053400
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T121200
+DTEND;TZID=Asia/Riyadh:20270101T122700
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T152300
+DTEND;TZID=Asia/Riyadh:20270101T153800
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T174600
+DTEND;TZID=Asia/Riyadh:20270101T180100
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T191600
+DTEND;TZID=Asia/Riyadh:20270101T193100
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T051900
+DTEND;TZID=Asia/Riyadh:20270102T053400
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T121300
+DTEND;TZID=Asia/Riyadh:20270102T122800
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T152400
+DTEND;TZID=Asia/Riyadh:20270102T153900
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T174700
+DTEND;TZID=Asia/Riyadh:20270102T180200
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T191700
+DTEND;TZID=Asia/Riyadh:20270102T193200
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T052000
+DTEND;TZID=Asia/Riyadh:20270103T053500
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T121300
+DTEND;TZID=Asia/Riyadh:20270103T122800
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T152400
+DTEND;TZID=Asia/Riyadh:20270103T153900
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T174700
+DTEND;TZID=Asia/Riyadh:20270103T180200
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T191700
+DTEND;TZID=Asia/Riyadh:20270103T193200
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T052000
+DTEND;TZID=Asia/Riyadh:20270104T053500
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T121400
+DTEND;TZID=Asia/Riyadh:20270104T122900
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T152500
+DTEND;TZID=Asia/Riyadh:20270104T154000
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T174800
+DTEND;TZID=Asia/Riyadh:20270104T180300
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T191800
+DTEND;TZID=Asia/Riyadh:20270104T193300
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T052000
+DTEND;TZID=Asia/Riyadh:20270105T053500
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T121400
+DTEND;TZID=Asia/Riyadh:20270105T122900
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T152500
+DTEND;TZID=Asia/Riyadh:20270105T154000
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T174900
+DTEND;TZID=Asia/Riyadh:20270105T180400
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T191900
+DTEND;TZID=Asia/Riyadh:20270105T193400
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T052100
+DTEND;TZID=Asia/Riyadh:20270106T053600
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T121400
+DTEND;TZID=Asia/Riyadh:20270106T122900
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T152600
+DTEND;TZID=Asia/Riyadh:20270106T154100
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T174900
+DTEND;TZID=Asia/Riyadh:20270106T180400
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T191900
+DTEND;TZID=Asia/Riyadh:20270106T193400
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T052100
+DTEND;TZID=Asia/Riyadh:20270107T053600
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T121500
+DTEND;TZID=Asia/Riyadh:20270107T123000
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T152700
+DTEND;TZID=Asia/Riyadh:20270107T154200
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T175000
+DTEND;TZID=Asia/Riyadh:20270107T180500
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T192000
+DTEND;TZID=Asia/Riyadh:20270107T193500
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T052100
+DTEND;TZID=Asia/Riyadh:20270108T053600
+SUMMARY:الفجر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T121500
+DTEND;TZID=Asia/Riyadh:20270108T123000
+SUMMARY:الظهر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T152700
+DTEND;TZID=Asia/Riyadh:20270108T154200
+SUMMARY:العصر — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T175000
+DTEND;TZID=Asia/Riyadh:20270108T180500
+SUMMARY:المغرب — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-abu-arish@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T192000
+DTEND;TZID=Asia/Riyadh:20270108T193500
+SUMMARY:العشاء — أبو عريش
+LOCATION:أبو عريش, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-abu-arish.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -123,7 +123,8 @@ def index_page(cities):
         f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld) + "</head>")
     rows = "".join(
         f'<tr><td><a href="/prayer-times-{s}.html">{META[s]["name"]}</a></td><td>{META[s]["region"]}</td>'
-        f'<td><a href="/downloads/prayer-times-{TAG}-{s}.pdf" download>PDF</a></td></tr>' for s in cities)
+        f'<td><a href="/downloads/prayer-times-{TAG}-{s}.pdf" download>PDF</a></td>'
+        f'<td><a href="/downloads/prayer-times-{s}.ics" download>تقويم .ics</a></td></tr>' for s in cities)
     return head + f"""<main id="main"><article>
 <nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="{SITE}/">الرئيسية</a></li><li aria-current="page">مواقيت الصلاة الشهرية PDF</li></ol></nav>
 <h1>مواقيت الصلاة الشهرية PDF لكل مدينة</h1>
@@ -134,9 +135,12 @@ def index_page(cities):
 <section>
 <h2>نزّل جدول مدينتك</h2>
 <div class="table-wrap"><table><caption>مواقيت الصلاة {MONTHS[M-1]} {ar(Y)} — ملف PDF لكل مدينة</caption>
-<thead><tr><th>المدينة</th><th>المنطقة</th><th>الملف</th></tr></thead><tbody>{rows}</tbody></table></div>
+<thead><tr><th>المدينة</th><th>المنطقة</th><th>ملف PDF</th><th>تقويم .ics</th></tr></thead><tbody>{rows}</tbody></table></div>
 </section>
 <section>
+<h2>أضف المواقيت لتقويمك</h2>
+<p>ملف <code>.ics</code> لكل مدينة: نزّله وافتحه، هيتضاف لتقويم جوجل أو تقويم آبل، وفيه الفجر والظهر والعصر والمغرب
+والعشاء كل يوم لمدة ٣٠ يوم من تاريخ النهاردة. الملف بيتجدد مع تحديث الموقع، فلو خلصت مدته نزّله تاني.</p>
 <h2>إيه اللي جوه الملف</h2>
 <p>الملف صفحة واحدة فيها {ar(len(DAYS))} صف، صف لكل يوم في الشهر، وسبع أعمدة: الفجر، الشروق، الظهر، العصر، المغرب،
 العشاء، واليوم. مفيش زخرفة ولا صور، لأن الملف معمول للطباعة على ورق أبيض عادي وتعليقه في البيت أو المسجد.</p>

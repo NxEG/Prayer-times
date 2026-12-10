@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — الأرطاوي
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T051300
+DTEND;TZID=Asia/Riyadh:20261210T052800
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T115500
+DTEND;TZID=Asia/Riyadh:20261210T121000
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T145300
+DTEND;TZID=Asia/Riyadh:20261210T150800
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T171300
+DTEND;TZID=Asia/Riyadh:20261210T172800
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T184300
+DTEND;TZID=Asia/Riyadh:20261210T185800
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T051400
+DTEND;TZID=Asia/Riyadh:20261211T052900
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T115500
+DTEND;TZID=Asia/Riyadh:20261211T121000
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T145300
+DTEND;TZID=Asia/Riyadh:20261211T150800
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T171300
+DTEND;TZID=Asia/Riyadh:20261211T172800
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T184300
+DTEND;TZID=Asia/Riyadh:20261211T185800
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T051400
+DTEND;TZID=Asia/Riyadh:20261212T052900
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T115600
+DTEND;TZID=Asia/Riyadh:20261212T121100
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T145400
+DTEND;TZID=Asia/Riyadh:20261212T150900
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T171300
+DTEND;TZID=Asia/Riyadh:20261212T172800
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T184300
+DTEND;TZID=Asia/Riyadh:20261212T185800
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T051500
+DTEND;TZID=Asia/Riyadh:20261213T053000
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T115600
+DTEND;TZID=Asia/Riyadh:20261213T121100
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T145400
+DTEND;TZID=Asia/Riyadh:20261213T150900
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T171300
+DTEND;TZID=Asia/Riyadh:20261213T172800
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T184300
+DTEND;TZID=Asia/Riyadh:20261213T185800
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T051500
+DTEND;TZID=Asia/Riyadh:20261214T053000
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T115700
+DTEND;TZID=Asia/Riyadh:20261214T121200
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T145400
+DTEND;TZID=Asia/Riyadh:20261214T150900
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T171400
+DTEND;TZID=Asia/Riyadh:20261214T172900
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T184400
+DTEND;TZID=Asia/Riyadh:20261214T185900
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T051600
+DTEND;TZID=Asia/Riyadh:20261215T053100
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T115700
+DTEND;TZID=Asia/Riyadh:20261215T121200
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T145500
+DTEND;TZID=Asia/Riyadh:20261215T151000
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T171400
+DTEND;TZID=Asia/Riyadh:20261215T172900
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T184400
+DTEND;TZID=Asia/Riyadh:20261215T185900
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T051700
+DTEND;TZID=Asia/Riyadh:20261216T053200
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T115800
+DTEND;TZID=Asia/Riyadh:20261216T121300
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T145500
+DTEND;TZID=Asia/Riyadh:20261216T151000
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T171400
+DTEND;TZID=Asia/Riyadh:20261216T172900
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T184400
+DTEND;TZID=Asia/Riyadh:20261216T185900
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T051700
+DTEND;TZID=Asia/Riyadh:20261217T053200
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T115800
+DTEND;TZID=Asia/Riyadh:20261217T121300
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T145500
+DTEND;TZID=Asia/Riyadh:20261217T151000
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T171500
+DTEND;TZID=Asia/Riyadh:20261217T173000
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T184500
+DTEND;TZID=Asia/Riyadh:20261217T190000
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T051800
+DTEND;TZID=Asia/Riyadh:20261218T053300
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T115900
+DTEND;TZID=Asia/Riyadh:20261218T121400
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T145600
+DTEND;TZID=Asia/Riyadh:20261218T151100
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T171500
+DTEND;TZID=Asia/Riyadh:20261218T173000
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T184500
+DTEND;TZID=Asia/Riyadh:20261218T190000
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T051800
+DTEND;TZID=Asia/Riyadh:20261219T053300
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T115900
+DTEND;TZID=Asia/Riyadh:20261219T121400
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T145600
+DTEND;TZID=Asia/Riyadh:20261219T151100
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T171600
+DTEND;TZID=Asia/Riyadh:20261219T173100
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T184600
+DTEND;TZID=Asia/Riyadh:20261219T190100
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T051900
+DTEND;TZID=Asia/Riyadh:20261220T053400
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T120000
+DTEND;TZID=Asia/Riyadh:20261220T121500
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T145700
+DTEND;TZID=Asia/Riyadh:20261220T151200
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T171600
+DTEND;TZID=Asia/Riyadh:20261220T173100
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T184600
+DTEND;TZID=Asia/Riyadh:20261220T190100
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T051900
+DTEND;TZID=Asia/Riyadh:20261221T053400
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T120000
+DTEND;TZID=Asia/Riyadh:20261221T121500
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T145700
+DTEND;TZID=Asia/Riyadh:20261221T151200
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T171700
+DTEND;TZID=Asia/Riyadh:20261221T173200
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T184700
+DTEND;TZID=Asia/Riyadh:20261221T190200
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T052000
+DTEND;TZID=Asia/Riyadh:20261222T053500
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T120100
+DTEND;TZID=Asia/Riyadh:20261222T121600
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T145800
+DTEND;TZID=Asia/Riyadh:20261222T151300
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T171700
+DTEND;TZID=Asia/Riyadh:20261222T173200
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T184700
+DTEND;TZID=Asia/Riyadh:20261222T190200
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T052000
+DTEND;TZID=Asia/Riyadh:20261223T053500
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T120100
+DTEND;TZID=Asia/Riyadh:20261223T121600
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T145800
+DTEND;TZID=Asia/Riyadh:20261223T151300
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T171800
+DTEND;TZID=Asia/Riyadh:20261223T173300
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T184800
+DTEND;TZID=Asia/Riyadh:20261223T190300
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T052100
+DTEND;TZID=Asia/Riyadh:20261224T053600
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T120200
+DTEND;TZID=Asia/Riyadh:20261224T121700
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T145900
+DTEND;TZID=Asia/Riyadh:20261224T151400
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T171800
+DTEND;TZID=Asia/Riyadh:20261224T173300
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T184800
+DTEND;TZID=Asia/Riyadh:20261224T190300
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T052100
+DTEND;TZID=Asia/Riyadh:20261225T053600
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T120200
+DTEND;TZID=Asia/Riyadh:20261225T121700
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T145900
+DTEND;TZID=Asia/Riyadh:20261225T151400
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T171900
+DTEND;TZID=Asia/Riyadh:20261225T173400
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T184900
+DTEND;TZID=Asia/Riyadh:20261225T190400
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T052200
+DTEND;TZID=Asia/Riyadh:20261226T053700
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T120300
+DTEND;TZID=Asia/Riyadh:20261226T121800
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T150000
+DTEND;TZID=Asia/Riyadh:20261226T151500
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T171900
+DTEND;TZID=Asia/Riyadh:20261226T173400
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T184900
+DTEND;TZID=Asia/Riyadh:20261226T190400
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T052200
+DTEND;TZID=Asia/Riyadh:20261227T053700
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T120300
+DTEND;TZID=Asia/Riyadh:20261227T121800
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T150000
+DTEND;TZID=Asia/Riyadh:20261227T151500
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T172000
+DTEND;TZID=Asia/Riyadh:20261227T173500
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T185000
+DTEND;TZID=Asia/Riyadh:20261227T190500
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T052200
+DTEND;TZID=Asia/Riyadh:20261228T053700
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T120400
+DTEND;TZID=Asia/Riyadh:20261228T121900
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T150100
+DTEND;TZID=Asia/Riyadh:20261228T151600
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T172100
+DTEND;TZID=Asia/Riyadh:20261228T173600
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T185100
+DTEND;TZID=Asia/Riyadh:20261228T190600
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T052300
+DTEND;TZID=Asia/Riyadh:20261229T053800
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T120400
+DTEND;TZID=Asia/Riyadh:20261229T121900
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T150200
+DTEND;TZID=Asia/Riyadh:20261229T151700
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T172100
+DTEND;TZID=Asia/Riyadh:20261229T173600
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T185100
+DTEND;TZID=Asia/Riyadh:20261229T190600
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T052300
+DTEND;TZID=Asia/Riyadh:20261230T053800
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T120500
+DTEND;TZID=Asia/Riyadh:20261230T122000
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T150200
+DTEND;TZID=Asia/Riyadh:20261230T151700
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T172200
+DTEND;TZID=Asia/Riyadh:20261230T173700
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T185200
+DTEND;TZID=Asia/Riyadh:20261230T190700
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T052400
+DTEND;TZID=Asia/Riyadh:20261231T053900
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T120500
+DTEND;TZID=Asia/Riyadh:20261231T122000
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T150300
+DTEND;TZID=Asia/Riyadh:20261231T151800
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T172200
+DTEND;TZID=Asia/Riyadh:20261231T173700
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T185200
+DTEND;TZID=Asia/Riyadh:20261231T190700
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T052400
+DTEND;TZID=Asia/Riyadh:20270101T053900
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T120500
+DTEND;TZID=Asia/Riyadh:20270101T122000
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T150400
+DTEND;TZID=Asia/Riyadh:20270101T151900
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T172300
+DTEND;TZID=Asia/Riyadh:20270101T173800
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T185300
+DTEND;TZID=Asia/Riyadh:20270101T190800
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T052400
+DTEND;TZID=Asia/Riyadh:20270102T053900
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T120600
+DTEND;TZID=Asia/Riyadh:20270102T122100
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T150400
+DTEND;TZID=Asia/Riyadh:20270102T151900
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T172400
+DTEND;TZID=Asia/Riyadh:20270102T173900
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T185400
+DTEND;TZID=Asia/Riyadh:20270102T190900
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T052500
+DTEND;TZID=Asia/Riyadh:20270103T054000
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T120600
+DTEND;TZID=Asia/Riyadh:20270103T122100
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T150500
+DTEND;TZID=Asia/Riyadh:20270103T152000
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T172400
+DTEND;TZID=Asia/Riyadh:20270103T173900
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T185400
+DTEND;TZID=Asia/Riyadh:20270103T190900
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T052500
+DTEND;TZID=Asia/Riyadh:20270104T054000
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T120700
+DTEND;TZID=Asia/Riyadh:20270104T122200
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T150500
+DTEND;TZID=Asia/Riyadh:20270104T152000
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T172500
+DTEND;TZID=Asia/Riyadh:20270104T174000
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T185500
+DTEND;TZID=Asia/Riyadh:20270104T191000
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T052500
+DTEND;TZID=Asia/Riyadh:20270105T054000
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T120700
+DTEND;TZID=Asia/Riyadh:20270105T122200
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T150600
+DTEND;TZID=Asia/Riyadh:20270105T152100
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T172600
+DTEND;TZID=Asia/Riyadh:20270105T174100
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T185600
+DTEND;TZID=Asia/Riyadh:20270105T191100
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T052500
+DTEND;TZID=Asia/Riyadh:20270106T054000
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T120800
+DTEND;TZID=Asia/Riyadh:20270106T122300
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T150700
+DTEND;TZID=Asia/Riyadh:20270106T152200
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T172700
+DTEND;TZID=Asia/Riyadh:20270106T174200
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T185700
+DTEND;TZID=Asia/Riyadh:20270106T191200
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T052600
+DTEND;TZID=Asia/Riyadh:20270107T054100
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T120800
+DTEND;TZID=Asia/Riyadh:20270107T122300
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T150700
+DTEND;TZID=Asia/Riyadh:20270107T152200
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T172700
+DTEND;TZID=Asia/Riyadh:20270107T174200
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T185700
+DTEND;TZID=Asia/Riyadh:20270107T191200
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T052600
+DTEND;TZID=Asia/Riyadh:20270108T054100
+SUMMARY:الفجر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T120900
+DTEND;TZID=Asia/Riyadh:20270108T122400
+SUMMARY:الظهر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T150800
+DTEND;TZID=Asia/Riyadh:20270108T152300
+SUMMARY:العصر — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T172800
+DTEND;TZID=Asia/Riyadh:20270108T174300
+SUMMARY:المغرب — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-al-artawi@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T185800
+DTEND;TZID=Asia/Riyadh:20270108T191300
+SUMMARY:العشاء — الأرطاوي
+LOCATION:الأرطاوي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-al-artawi.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

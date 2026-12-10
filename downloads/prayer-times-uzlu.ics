@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — الزلفي
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T051300
+DTEND;TZID=Asia/Riyadh:20261210T052800
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T115300
+DTEND;TZID=Asia/Riyadh:20261210T120800
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T145000
+DTEND;TZID=Asia/Riyadh:20261210T150500
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T170900
+DTEND;TZID=Asia/Riyadh:20261210T172400
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T183900
+DTEND;TZID=Asia/Riyadh:20261210T185400
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T051400
+DTEND;TZID=Asia/Riyadh:20261211T052900
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T115400
+DTEND;TZID=Asia/Riyadh:20261211T120900
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T145000
+DTEND;TZID=Asia/Riyadh:20261211T150500
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T171000
+DTEND;TZID=Asia/Riyadh:20261211T172500
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T184000
+DTEND;TZID=Asia/Riyadh:20261211T185500
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T051400
+DTEND;TZID=Asia/Riyadh:20261212T052900
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T115400
+DTEND;TZID=Asia/Riyadh:20261212T120900
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T145100
+DTEND;TZID=Asia/Riyadh:20261212T150600
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T171000
+DTEND;TZID=Asia/Riyadh:20261212T172500
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T184000
+DTEND;TZID=Asia/Riyadh:20261212T185500
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T051500
+DTEND;TZID=Asia/Riyadh:20261213T053000
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T115500
+DTEND;TZID=Asia/Riyadh:20261213T121000
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T145100
+DTEND;TZID=Asia/Riyadh:20261213T150600
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T171000
+DTEND;TZID=Asia/Riyadh:20261213T172500
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T184000
+DTEND;TZID=Asia/Riyadh:20261213T185500
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T051500
+DTEND;TZID=Asia/Riyadh:20261214T053000
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T115500
+DTEND;TZID=Asia/Riyadh:20261214T121000
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T145100
+DTEND;TZID=Asia/Riyadh:20261214T150600
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T171100
+DTEND;TZID=Asia/Riyadh:20261214T172600
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T184100
+DTEND;TZID=Asia/Riyadh:20261214T185600
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T051600
+DTEND;TZID=Asia/Riyadh:20261215T053100
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T115600
+DTEND;TZID=Asia/Riyadh:20261215T121100
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T145200
+DTEND;TZID=Asia/Riyadh:20261215T150700
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T171100
+DTEND;TZID=Asia/Riyadh:20261215T172600
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T184100
+DTEND;TZID=Asia/Riyadh:20261215T185600
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T051700
+DTEND;TZID=Asia/Riyadh:20261216T053200
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T115600
+DTEND;TZID=Asia/Riyadh:20261216T121100
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T145200
+DTEND;TZID=Asia/Riyadh:20261216T150700
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T171100
+DTEND;TZID=Asia/Riyadh:20261216T172600
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T184100
+DTEND;TZID=Asia/Riyadh:20261216T185600
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T051700
+DTEND;TZID=Asia/Riyadh:20261217T053200
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T115700
+DTEND;TZID=Asia/Riyadh:20261217T121200
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T145200
+DTEND;TZID=Asia/Riyadh:20261217T150700
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T171200
+DTEND;TZID=Asia/Riyadh:20261217T172700
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T184200
+DTEND;TZID=Asia/Riyadh:20261217T185700
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T051800
+DTEND;TZID=Asia/Riyadh:20261218T053300
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T115700
+DTEND;TZID=Asia/Riyadh:20261218T121200
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T145300
+DTEND;TZID=Asia/Riyadh:20261218T150800
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T171200
+DTEND;TZID=Asia/Riyadh:20261218T172700
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T184200
+DTEND;TZID=Asia/Riyadh:20261218T185700
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T051800
+DTEND;TZID=Asia/Riyadh:20261219T053300
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T115800
+DTEND;TZID=Asia/Riyadh:20261219T121300
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T145300
+DTEND;TZID=Asia/Riyadh:20261219T150800
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T171200
+DTEND;TZID=Asia/Riyadh:20261219T172700
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T184200
+DTEND;TZID=Asia/Riyadh:20261219T185700
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T051900
+DTEND;TZID=Asia/Riyadh:20261220T053400
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T115800
+DTEND;TZID=Asia/Riyadh:20261220T121300
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T145400
+DTEND;TZID=Asia/Riyadh:20261220T150900
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T171300
+DTEND;TZID=Asia/Riyadh:20261220T172800
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T184300
+DTEND;TZID=Asia/Riyadh:20261220T185800
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T051900
+DTEND;TZID=Asia/Riyadh:20261221T053400
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T115900
+DTEND;TZID=Asia/Riyadh:20261221T121400
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T145400
+DTEND;TZID=Asia/Riyadh:20261221T150900
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T171300
+DTEND;TZID=Asia/Riyadh:20261221T172800
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T184300
+DTEND;TZID=Asia/Riyadh:20261221T185800
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T052000
+DTEND;TZID=Asia/Riyadh:20261222T053500
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T115900
+DTEND;TZID=Asia/Riyadh:20261222T121400
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T145500
+DTEND;TZID=Asia/Riyadh:20261222T151000
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T171400
+DTEND;TZID=Asia/Riyadh:20261222T172900
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T184400
+DTEND;TZID=Asia/Riyadh:20261222T185900
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T052000
+DTEND;TZID=Asia/Riyadh:20261223T053500
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T120000
+DTEND;TZID=Asia/Riyadh:20261223T121500
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T145500
+DTEND;TZID=Asia/Riyadh:20261223T151000
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T171400
+DTEND;TZID=Asia/Riyadh:20261223T172900
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T184400
+DTEND;TZID=Asia/Riyadh:20261223T185900
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T052100
+DTEND;TZID=Asia/Riyadh:20261224T053600
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T120000
+DTEND;TZID=Asia/Riyadh:20261224T121500
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T145600
+DTEND;TZID=Asia/Riyadh:20261224T151100
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T171500
+DTEND;TZID=Asia/Riyadh:20261224T173000
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T184500
+DTEND;TZID=Asia/Riyadh:20261224T190000
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T052100
+DTEND;TZID=Asia/Riyadh:20261225T053600
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T120100
+DTEND;TZID=Asia/Riyadh:20261225T121600
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T145600
+DTEND;TZID=Asia/Riyadh:20261225T151100
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T171600
+DTEND;TZID=Asia/Riyadh:20261225T173100
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T184600
+DTEND;TZID=Asia/Riyadh:20261225T190100
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T052200
+DTEND;TZID=Asia/Riyadh:20261226T053700
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T120100
+DTEND;TZID=Asia/Riyadh:20261226T121600
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T145700
+DTEND;TZID=Asia/Riyadh:20261226T151200
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T171600
+DTEND;TZID=Asia/Riyadh:20261226T173100
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T184600
+DTEND;TZID=Asia/Riyadh:20261226T190100
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T052200
+DTEND;TZID=Asia/Riyadh:20261227T053700
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T120200
+DTEND;TZID=Asia/Riyadh:20261227T121700
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T145700
+DTEND;TZID=Asia/Riyadh:20261227T151200
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T171700
+DTEND;TZID=Asia/Riyadh:20261227T173200
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T184700
+DTEND;TZID=Asia/Riyadh:20261227T190200
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T052200
+DTEND;TZID=Asia/Riyadh:20261228T053700
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T120200
+DTEND;TZID=Asia/Riyadh:20261228T121700
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T145800
+DTEND;TZID=Asia/Riyadh:20261228T151300
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T171700
+DTEND;TZID=Asia/Riyadh:20261228T173200
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T184700
+DTEND;TZID=Asia/Riyadh:20261228T190200
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T052300
+DTEND;TZID=Asia/Riyadh:20261229T053800
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T120300
+DTEND;TZID=Asia/Riyadh:20261229T121800
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T145900
+DTEND;TZID=Asia/Riyadh:20261229T151400
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T171800
+DTEND;TZID=Asia/Riyadh:20261229T173300
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T184800
+DTEND;TZID=Asia/Riyadh:20261229T190300
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T052300
+DTEND;TZID=Asia/Riyadh:20261230T053800
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T120300
+DTEND;TZID=Asia/Riyadh:20261230T121800
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T145900
+DTEND;TZID=Asia/Riyadh:20261230T151400
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T171900
+DTEND;TZID=Asia/Riyadh:20261230T173400
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T184900
+DTEND;TZID=Asia/Riyadh:20261230T190400
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T052400
+DTEND;TZID=Asia/Riyadh:20261231T053900
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T120400
+DTEND;TZID=Asia/Riyadh:20261231T121900
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T150000
+DTEND;TZID=Asia/Riyadh:20261231T151500
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T171900
+DTEND;TZID=Asia/Riyadh:20261231T173400
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T184900
+DTEND;TZID=Asia/Riyadh:20261231T190400
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T052400
+DTEND;TZID=Asia/Riyadh:20270101T053900
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T120400
+DTEND;TZID=Asia/Riyadh:20270101T121900
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T150100
+DTEND;TZID=Asia/Riyadh:20270101T151600
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T172000
+DTEND;TZID=Asia/Riyadh:20270101T173500
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T185000
+DTEND;TZID=Asia/Riyadh:20270101T190500
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T052400
+DTEND;TZID=Asia/Riyadh:20270102T053900
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T120500
+DTEND;TZID=Asia/Riyadh:20270102T122000
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T150100
+DTEND;TZID=Asia/Riyadh:20270102T151600
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T172100
+DTEND;TZID=Asia/Riyadh:20270102T173600
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T185100
+DTEND;TZID=Asia/Riyadh:20270102T190600
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T052500
+DTEND;TZID=Asia/Riyadh:20270103T054000
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T120500
+DTEND;TZID=Asia/Riyadh:20270103T122000
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T150200
+DTEND;TZID=Asia/Riyadh:20270103T151700
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T172100
+DTEND;TZID=Asia/Riyadh:20270103T173600
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T185100
+DTEND;TZID=Asia/Riyadh:20270103T190600
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T052500
+DTEND;TZID=Asia/Riyadh:20270104T054000
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T120600
+DTEND;TZID=Asia/Riyadh:20270104T122100
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T150200
+DTEND;TZID=Asia/Riyadh:20270104T151700
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T172200
+DTEND;TZID=Asia/Riyadh:20270104T173700
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T185200
+DTEND;TZID=Asia/Riyadh:20270104T190700
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T052500
+DTEND;TZID=Asia/Riyadh:20270105T054000
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T120600
+DTEND;TZID=Asia/Riyadh:20270105T122100
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T150300
+DTEND;TZID=Asia/Riyadh:20270105T151800
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T172300
+DTEND;TZID=Asia/Riyadh:20270105T173800
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T185300
+DTEND;TZID=Asia/Riyadh:20270105T190800
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T052500
+DTEND;TZID=Asia/Riyadh:20270106T054000
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T120600
+DTEND;TZID=Asia/Riyadh:20270106T122100
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T150400
+DTEND;TZID=Asia/Riyadh:20270106T151900
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T172300
+DTEND;TZID=Asia/Riyadh:20270106T173800
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T185300
+DTEND;TZID=Asia/Riyadh:20270106T190800
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T052600
+DTEND;TZID=Asia/Riyadh:20270107T054100
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T120700
+DTEND;TZID=Asia/Riyadh:20270107T122200
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T150400
+DTEND;TZID=Asia/Riyadh:20270107T151900
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T172400
+DTEND;TZID=Asia/Riyadh:20270107T173900
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T185400
+DTEND;TZID=Asia/Riyadh:20270107T190900
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T052600
+DTEND;TZID=Asia/Riyadh:20270108T054100
+SUMMARY:الفجر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T120700
+DTEND;TZID=Asia/Riyadh:20270108T122200
+SUMMARY:الظهر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T150500
+DTEND;TZID=Asia/Riyadh:20270108T152000
+SUMMARY:العصر — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T172500
+DTEND;TZID=Asia/Riyadh:20270108T174000
+SUMMARY:المغرب — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-uzlu@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T185500
+DTEND;TZID=Asia/Riyadh:20270108T191000
+SUMMARY:العشاء — الزلفي
+LOCATION:الزلفي, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-uzlu.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

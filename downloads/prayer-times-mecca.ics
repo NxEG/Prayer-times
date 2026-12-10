@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — مكة المكرمة
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T052600
+DTEND;TZID=Asia/Riyadh:20261210T054100
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T121300
+DTEND;TZID=Asia/Riyadh:20261210T122800
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T151800
+DTEND;TZID=Asia/Riyadh:20261210T153300
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T173900
+DTEND;TZID=Asia/Riyadh:20261210T175400
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T190900
+DTEND;TZID=Asia/Riyadh:20261210T192400
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T052700
+DTEND;TZID=Asia/Riyadh:20261211T054200
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T121400
+DTEND;TZID=Asia/Riyadh:20261211T122900
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T151800
+DTEND;TZID=Asia/Riyadh:20261211T153300
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T173900
+DTEND;TZID=Asia/Riyadh:20261211T175400
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T190900
+DTEND;TZID=Asia/Riyadh:20261211T192400
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T052700
+DTEND;TZID=Asia/Riyadh:20261212T054200
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T121400
+DTEND;TZID=Asia/Riyadh:20261212T122900
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T151900
+DTEND;TZID=Asia/Riyadh:20261212T153400
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T174000
+DTEND;TZID=Asia/Riyadh:20261212T175500
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T191000
+DTEND;TZID=Asia/Riyadh:20261212T192500
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T052800
+DTEND;TZID=Asia/Riyadh:20261213T054300
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T121500
+DTEND;TZID=Asia/Riyadh:20261213T123000
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T151900
+DTEND;TZID=Asia/Riyadh:20261213T153400
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T174000
+DTEND;TZID=Asia/Riyadh:20261213T175500
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T191000
+DTEND;TZID=Asia/Riyadh:20261213T192500
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T052900
+DTEND;TZID=Asia/Riyadh:20261214T054400
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T121500
+DTEND;TZID=Asia/Riyadh:20261214T123000
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T152000
+DTEND;TZID=Asia/Riyadh:20261214T153500
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T174000
+DTEND;TZID=Asia/Riyadh:20261214T175500
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T191000
+DTEND;TZID=Asia/Riyadh:20261214T192500
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T052900
+DTEND;TZID=Asia/Riyadh:20261215T054400
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T121600
+DTEND;TZID=Asia/Riyadh:20261215T123100
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T152000
+DTEND;TZID=Asia/Riyadh:20261215T153500
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T174100
+DTEND;TZID=Asia/Riyadh:20261215T175600
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T191100
+DTEND;TZID=Asia/Riyadh:20261215T192600
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T053000
+DTEND;TZID=Asia/Riyadh:20261216T054500
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T121600
+DTEND;TZID=Asia/Riyadh:20261216T123100
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T152000
+DTEND;TZID=Asia/Riyadh:20261216T153500
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T174100
+DTEND;TZID=Asia/Riyadh:20261216T175600
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T191100
+DTEND;TZID=Asia/Riyadh:20261216T192600
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T053000
+DTEND;TZID=Asia/Riyadh:20261217T054500
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T121700
+DTEND;TZID=Asia/Riyadh:20261217T123200
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T152100
+DTEND;TZID=Asia/Riyadh:20261217T153600
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T174200
+DTEND;TZID=Asia/Riyadh:20261217T175700
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T191200
+DTEND;TZID=Asia/Riyadh:20261217T192700
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T053100
+DTEND;TZID=Asia/Riyadh:20261218T054600
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T121700
+DTEND;TZID=Asia/Riyadh:20261218T123200
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T152100
+DTEND;TZID=Asia/Riyadh:20261218T153600
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T174200
+DTEND;TZID=Asia/Riyadh:20261218T175700
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T191200
+DTEND;TZID=Asia/Riyadh:20261218T192700
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T053100
+DTEND;TZID=Asia/Riyadh:20261219T054600
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T121800
+DTEND;TZID=Asia/Riyadh:20261219T123300
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T152200
+DTEND;TZID=Asia/Riyadh:20261219T153700
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T174300
+DTEND;TZID=Asia/Riyadh:20261219T175800
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T191300
+DTEND;TZID=Asia/Riyadh:20261219T192800
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T053200
+DTEND;TZID=Asia/Riyadh:20261220T054700
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T121800
+DTEND;TZID=Asia/Riyadh:20261220T123300
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T152200
+DTEND;TZID=Asia/Riyadh:20261220T153700
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T174300
+DTEND;TZID=Asia/Riyadh:20261220T175800
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T191300
+DTEND;TZID=Asia/Riyadh:20261220T192800
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T053200
+DTEND;TZID=Asia/Riyadh:20261221T054700
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T121900
+DTEND;TZID=Asia/Riyadh:20261221T123400
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T152300
+DTEND;TZID=Asia/Riyadh:20261221T153800
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T174400
+DTEND;TZID=Asia/Riyadh:20261221T175900
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T191400
+DTEND;TZID=Asia/Riyadh:20261221T192900
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T053300
+DTEND;TZID=Asia/Riyadh:20261222T054800
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T121900
+DTEND;TZID=Asia/Riyadh:20261222T123400
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T152300
+DTEND;TZID=Asia/Riyadh:20261222T153800
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T174400
+DTEND;TZID=Asia/Riyadh:20261222T175900
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T191400
+DTEND;TZID=Asia/Riyadh:20261222T192900
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T053300
+DTEND;TZID=Asia/Riyadh:20261223T054800
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T122000
+DTEND;TZID=Asia/Riyadh:20261223T123500
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T152400
+DTEND;TZID=Asia/Riyadh:20261223T153900
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T174500
+DTEND;TZID=Asia/Riyadh:20261223T180000
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T191500
+DTEND;TZID=Asia/Riyadh:20261223T193000
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T053400
+DTEND;TZID=Asia/Riyadh:20261224T054900
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T122000
+DTEND;TZID=Asia/Riyadh:20261224T123500
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T152400
+DTEND;TZID=Asia/Riyadh:20261224T153900
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T174500
+DTEND;TZID=Asia/Riyadh:20261224T180000
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T191500
+DTEND;TZID=Asia/Riyadh:20261224T193000
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T053400
+DTEND;TZID=Asia/Riyadh:20261225T054900
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T122100
+DTEND;TZID=Asia/Riyadh:20261225T123600
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T152500
+DTEND;TZID=Asia/Riyadh:20261225T154000
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T174600
+DTEND;TZID=Asia/Riyadh:20261225T180100
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T191600
+DTEND;TZID=Asia/Riyadh:20261225T193100
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T053500
+DTEND;TZID=Asia/Riyadh:20261226T055000
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T122100
+DTEND;TZID=Asia/Riyadh:20261226T123600
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T152500
+DTEND;TZID=Asia/Riyadh:20261226T154000
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T174600
+DTEND;TZID=Asia/Riyadh:20261226T180100
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T191600
+DTEND;TZID=Asia/Riyadh:20261226T193100
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T053500
+DTEND;TZID=Asia/Riyadh:20261227T055000
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T122200
+DTEND;TZID=Asia/Riyadh:20261227T123700
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T152600
+DTEND;TZID=Asia/Riyadh:20261227T154100
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T174700
+DTEND;TZID=Asia/Riyadh:20261227T180200
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T191700
+DTEND;TZID=Asia/Riyadh:20261227T193200
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T053600
+DTEND;TZID=Asia/Riyadh:20261228T055100
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T122200
+DTEND;TZID=Asia/Riyadh:20261228T123700
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T152600
+DTEND;TZID=Asia/Riyadh:20261228T154100
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T174700
+DTEND;TZID=Asia/Riyadh:20261228T180200
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T191700
+DTEND;TZID=Asia/Riyadh:20261228T193200
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T053600
+DTEND;TZID=Asia/Riyadh:20261229T055100
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T122300
+DTEND;TZID=Asia/Riyadh:20261229T123800
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T152700
+DTEND;TZID=Asia/Riyadh:20261229T154200
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T174800
+DTEND;TZID=Asia/Riyadh:20261229T180300
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T191800
+DTEND;TZID=Asia/Riyadh:20261229T193300
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T053600
+DTEND;TZID=Asia/Riyadh:20261230T055100
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T122300
+DTEND;TZID=Asia/Riyadh:20261230T123800
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T152800
+DTEND;TZID=Asia/Riyadh:20261230T154300
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T174900
+DTEND;TZID=Asia/Riyadh:20261230T180400
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T191900
+DTEND;TZID=Asia/Riyadh:20261230T193400
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T053700
+DTEND;TZID=Asia/Riyadh:20261231T055200
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T122400
+DTEND;TZID=Asia/Riyadh:20261231T123900
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T152800
+DTEND;TZID=Asia/Riyadh:20261231T154300
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T174900
+DTEND;TZID=Asia/Riyadh:20261231T180400
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T191900
+DTEND;TZID=Asia/Riyadh:20261231T193400
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T053700
+DTEND;TZID=Asia/Riyadh:20270101T055200
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T122400
+DTEND;TZID=Asia/Riyadh:20270101T123900
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T152900
+DTEND;TZID=Asia/Riyadh:20270101T154400
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T175000
+DTEND;TZID=Asia/Riyadh:20270101T180500
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T192000
+DTEND;TZID=Asia/Riyadh:20270101T193500
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T053800
+DTEND;TZID=Asia/Riyadh:20270102T055300
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T122500
+DTEND;TZID=Asia/Riyadh:20270102T124000
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T152900
+DTEND;TZID=Asia/Riyadh:20270102T154400
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T175000
+DTEND;TZID=Asia/Riyadh:20270102T180500
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T192000
+DTEND;TZID=Asia/Riyadh:20270102T193500
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T053800
+DTEND;TZID=Asia/Riyadh:20270103T055300
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T122500
+DTEND;TZID=Asia/Riyadh:20270103T124000
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T153000
+DTEND;TZID=Asia/Riyadh:20270103T154500
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T175100
+DTEND;TZID=Asia/Riyadh:20270103T180600
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T192100
+DTEND;TZID=Asia/Riyadh:20270103T193600
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T053800
+DTEND;TZID=Asia/Riyadh:20270104T055300
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T122600
+DTEND;TZID=Asia/Riyadh:20270104T124100
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T153100
+DTEND;TZID=Asia/Riyadh:20270104T154600
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T175200
+DTEND;TZID=Asia/Riyadh:20270104T180700
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T192200
+DTEND;TZID=Asia/Riyadh:20270104T193700
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T053900
+DTEND;TZID=Asia/Riyadh:20270105T055400
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T122600
+DTEND;TZID=Asia/Riyadh:20270105T124100
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T153100
+DTEND;TZID=Asia/Riyadh:20270105T154600
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T175200
+DTEND;TZID=Asia/Riyadh:20270105T180700
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T192200
+DTEND;TZID=Asia/Riyadh:20270105T193700
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T053900
+DTEND;TZID=Asia/Riyadh:20270106T055400
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T122600
+DTEND;TZID=Asia/Riyadh:20270106T124100
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T153200
+DTEND;TZID=Asia/Riyadh:20270106T154700
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T175300
+DTEND;TZID=Asia/Riyadh:20270106T180800
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T192300
+DTEND;TZID=Asia/Riyadh:20270106T193800
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T053900
+DTEND;TZID=Asia/Riyadh:20270107T055400
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T122700
+DTEND;TZID=Asia/Riyadh:20270107T124200
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T153200
+DTEND;TZID=Asia/Riyadh:20270107T154700
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T175400
+DTEND;TZID=Asia/Riyadh:20270107T180900
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T192400
+DTEND;TZID=Asia/Riyadh:20270107T193900
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T053900
+DTEND;TZID=Asia/Riyadh:20270108T055400
+SUMMARY:الفجر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T122700
+DTEND;TZID=Asia/Riyadh:20270108T124200
+SUMMARY:الظهر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T153300
+DTEND;TZID=Asia/Riyadh:20270108T154800
+SUMMARY:العصر — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T175400
+DTEND;TZID=Asia/Riyadh:20270108T180900
+SUMMARY:المغرب — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-mecca@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T192400
+DTEND;TZID=Asia/Riyadh:20270108T193900
+SUMMARY:العشاء — مكة المكرمة
+LOCATION:مكة المكرمة, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-mecca.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

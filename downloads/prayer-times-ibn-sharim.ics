@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — ابن شريم
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T052400
+DTEND;TZID=Asia/Riyadh:20261210T053900
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T115900
+DTEND;TZID=Asia/Riyadh:20261210T121400
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T144900
+DTEND;TZID=Asia/Riyadh:20261210T150400
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T170700
+DTEND;TZID=Asia/Riyadh:20261210T172200
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T183700
+DTEND;TZID=Asia/Riyadh:20261210T185200
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T052400
+DTEND;TZID=Asia/Riyadh:20261211T053900
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T120000
+DTEND;TZID=Asia/Riyadh:20261211T121500
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T144900
+DTEND;TZID=Asia/Riyadh:20261211T150400
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T170700
+DTEND;TZID=Asia/Riyadh:20261211T172200
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T183700
+DTEND;TZID=Asia/Riyadh:20261211T185200
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T052500
+DTEND;TZID=Asia/Riyadh:20261212T054000
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T120000
+DTEND;TZID=Asia/Riyadh:20261212T121500
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T144900
+DTEND;TZID=Asia/Riyadh:20261212T150400
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T170800
+DTEND;TZID=Asia/Riyadh:20261212T172300
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T183800
+DTEND;TZID=Asia/Riyadh:20261212T185300
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T052600
+DTEND;TZID=Asia/Riyadh:20261213T054100
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T120100
+DTEND;TZID=Asia/Riyadh:20261213T121600
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T144900
+DTEND;TZID=Asia/Riyadh:20261213T150400
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T170800
+DTEND;TZID=Asia/Riyadh:20261213T172300
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T183800
+DTEND;TZID=Asia/Riyadh:20261213T185300
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T052600
+DTEND;TZID=Asia/Riyadh:20261214T054100
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T120100
+DTEND;TZID=Asia/Riyadh:20261214T121600
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T145000
+DTEND;TZID=Asia/Riyadh:20261214T150500
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T170800
+DTEND;TZID=Asia/Riyadh:20261214T172300
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T183800
+DTEND;TZID=Asia/Riyadh:20261214T185300
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T052700
+DTEND;TZID=Asia/Riyadh:20261215T054200
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T120200
+DTEND;TZID=Asia/Riyadh:20261215T121700
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T145000
+DTEND;TZID=Asia/Riyadh:20261215T150500
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T170900
+DTEND;TZID=Asia/Riyadh:20261215T172400
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T183900
+DTEND;TZID=Asia/Riyadh:20261215T185400
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T052800
+DTEND;TZID=Asia/Riyadh:20261216T054300
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T120200
+DTEND;TZID=Asia/Riyadh:20261216T121700
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T145000
+DTEND;TZID=Asia/Riyadh:20261216T150500
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T170900
+DTEND;TZID=Asia/Riyadh:20261216T172400
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T183900
+DTEND;TZID=Asia/Riyadh:20261216T185400
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T052800
+DTEND;TZID=Asia/Riyadh:20261217T054300
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T120300
+DTEND;TZID=Asia/Riyadh:20261217T121800
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T145100
+DTEND;TZID=Asia/Riyadh:20261217T150600
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T170900
+DTEND;TZID=Asia/Riyadh:20261217T172400
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T183900
+DTEND;TZID=Asia/Riyadh:20261217T185400
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T052900
+DTEND;TZID=Asia/Riyadh:20261218T054400
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T120300
+DTEND;TZID=Asia/Riyadh:20261218T121800
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T145100
+DTEND;TZID=Asia/Riyadh:20261218T150600
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T171000
+DTEND;TZID=Asia/Riyadh:20261218T172500
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T184000
+DTEND;TZID=Asia/Riyadh:20261218T185500
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T052900
+DTEND;TZID=Asia/Riyadh:20261219T054400
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T120400
+DTEND;TZID=Asia/Riyadh:20261219T121900
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T145200
+DTEND;TZID=Asia/Riyadh:20261219T150700
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T171000
+DTEND;TZID=Asia/Riyadh:20261219T172500
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T184000
+DTEND;TZID=Asia/Riyadh:20261219T185500
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T053000
+DTEND;TZID=Asia/Riyadh:20261220T054500
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T120400
+DTEND;TZID=Asia/Riyadh:20261220T121900
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T145200
+DTEND;TZID=Asia/Riyadh:20261220T150700
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T171100
+DTEND;TZID=Asia/Riyadh:20261220T172600
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T184100
+DTEND;TZID=Asia/Riyadh:20261220T185600
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T053000
+DTEND;TZID=Asia/Riyadh:20261221T054500
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T120500
+DTEND;TZID=Asia/Riyadh:20261221T122000
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T145300
+DTEND;TZID=Asia/Riyadh:20261221T150800
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T171100
+DTEND;TZID=Asia/Riyadh:20261221T172600
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T184100
+DTEND;TZID=Asia/Riyadh:20261221T185600
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T053100
+DTEND;TZID=Asia/Riyadh:20261222T054600
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T120500
+DTEND;TZID=Asia/Riyadh:20261222T122000
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T145300
+DTEND;TZID=Asia/Riyadh:20261222T150800
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T171200
+DTEND;TZID=Asia/Riyadh:20261222T172700
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T184200
+DTEND;TZID=Asia/Riyadh:20261222T185700
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T053100
+DTEND;TZID=Asia/Riyadh:20261223T054600
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T120600
+DTEND;TZID=Asia/Riyadh:20261223T122100
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T145400
+DTEND;TZID=Asia/Riyadh:20261223T150900
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T171200
+DTEND;TZID=Asia/Riyadh:20261223T172700
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T184200
+DTEND;TZID=Asia/Riyadh:20261223T185700
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T053200
+DTEND;TZID=Asia/Riyadh:20261224T054700
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T120600
+DTEND;TZID=Asia/Riyadh:20261224T122100
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T145400
+DTEND;TZID=Asia/Riyadh:20261224T150900
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T171300
+DTEND;TZID=Asia/Riyadh:20261224T172800
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T184300
+DTEND;TZID=Asia/Riyadh:20261224T185800
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T053200
+DTEND;TZID=Asia/Riyadh:20261225T054700
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T120700
+DTEND;TZID=Asia/Riyadh:20261225T122200
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T145500
+DTEND;TZID=Asia/Riyadh:20261225T151000
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T171300
+DTEND;TZID=Asia/Riyadh:20261225T172800
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T184300
+DTEND;TZID=Asia/Riyadh:20261225T185800
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T053300
+DTEND;TZID=Asia/Riyadh:20261226T054800
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T120700
+DTEND;TZID=Asia/Riyadh:20261226T122200
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T145500
+DTEND;TZID=Asia/Riyadh:20261226T151000
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T171400
+DTEND;TZID=Asia/Riyadh:20261226T172900
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T184400
+DTEND;TZID=Asia/Riyadh:20261226T185900
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T053300
+DTEND;TZID=Asia/Riyadh:20261227T054800
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T120800
+DTEND;TZID=Asia/Riyadh:20261227T122300
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T145600
+DTEND;TZID=Asia/Riyadh:20261227T151100
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T171400
+DTEND;TZID=Asia/Riyadh:20261227T172900
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T184400
+DTEND;TZID=Asia/Riyadh:20261227T185900
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T053300
+DTEND;TZID=Asia/Riyadh:20261228T054800
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T120800
+DTEND;TZID=Asia/Riyadh:20261228T122300
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T145700
+DTEND;TZID=Asia/Riyadh:20261228T151200
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T171500
+DTEND;TZID=Asia/Riyadh:20261228T173000
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T184500
+DTEND;TZID=Asia/Riyadh:20261228T190000
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T053400
+DTEND;TZID=Asia/Riyadh:20261229T054900
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T120900
+DTEND;TZID=Asia/Riyadh:20261229T122400
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T145700
+DTEND;TZID=Asia/Riyadh:20261229T151200
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T171600
+DTEND;TZID=Asia/Riyadh:20261229T173100
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T184600
+DTEND;TZID=Asia/Riyadh:20261229T190100
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T053400
+DTEND;TZID=Asia/Riyadh:20261230T054900
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T120900
+DTEND;TZID=Asia/Riyadh:20261230T122400
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T145800
+DTEND;TZID=Asia/Riyadh:20261230T151300
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T171600
+DTEND;TZID=Asia/Riyadh:20261230T173100
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T184600
+DTEND;TZID=Asia/Riyadh:20261230T190100
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T053400
+DTEND;TZID=Asia/Riyadh:20261231T054900
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T121000
+DTEND;TZID=Asia/Riyadh:20261231T122500
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T145800
+DTEND;TZID=Asia/Riyadh:20261231T151300
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T171700
+DTEND;TZID=Asia/Riyadh:20261231T173200
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T184700
+DTEND;TZID=Asia/Riyadh:20261231T190200
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T053500
+DTEND;TZID=Asia/Riyadh:20270101T055000
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T121000
+DTEND;TZID=Asia/Riyadh:20270101T122500
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T145900
+DTEND;TZID=Asia/Riyadh:20270101T151400
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T171800
+DTEND;TZID=Asia/Riyadh:20270101T173300
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T184800
+DTEND;TZID=Asia/Riyadh:20270101T190300
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T053500
+DTEND;TZID=Asia/Riyadh:20270102T055000
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T121000
+DTEND;TZID=Asia/Riyadh:20270102T122500
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T150000
+DTEND;TZID=Asia/Riyadh:20270102T151500
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T171800
+DTEND;TZID=Asia/Riyadh:20270102T173300
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T184800
+DTEND;TZID=Asia/Riyadh:20270102T190300
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T053500
+DTEND;TZID=Asia/Riyadh:20270103T055000
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T121100
+DTEND;TZID=Asia/Riyadh:20270103T122600
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T150000
+DTEND;TZID=Asia/Riyadh:20270103T151500
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T171900
+DTEND;TZID=Asia/Riyadh:20270103T173400
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T184900
+DTEND;TZID=Asia/Riyadh:20270103T190400
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T053600
+DTEND;TZID=Asia/Riyadh:20270104T055100
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T121100
+DTEND;TZID=Asia/Riyadh:20270104T122600
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T150100
+DTEND;TZID=Asia/Riyadh:20270104T151600
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T172000
+DTEND;TZID=Asia/Riyadh:20270104T173500
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T185000
+DTEND;TZID=Asia/Riyadh:20270104T190500
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T053600
+DTEND;TZID=Asia/Riyadh:20270105T055100
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T121200
+DTEND;TZID=Asia/Riyadh:20270105T122700
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T150200
+DTEND;TZID=Asia/Riyadh:20270105T151700
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T172100
+DTEND;TZID=Asia/Riyadh:20270105T173600
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T185100
+DTEND;TZID=Asia/Riyadh:20270105T190600
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T053600
+DTEND;TZID=Asia/Riyadh:20270106T055100
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T121200
+DTEND;TZID=Asia/Riyadh:20270106T122700
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T150300
+DTEND;TZID=Asia/Riyadh:20270106T151800
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T172100
+DTEND;TZID=Asia/Riyadh:20270106T173600
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T185100
+DTEND;TZID=Asia/Riyadh:20270106T190600
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T053600
+DTEND;TZID=Asia/Riyadh:20270107T055100
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T121300
+DTEND;TZID=Asia/Riyadh:20270107T122800
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T150300
+DTEND;TZID=Asia/Riyadh:20270107T151800
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T172200
+DTEND;TZID=Asia/Riyadh:20270107T173700
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T185200
+DTEND;TZID=Asia/Riyadh:20270107T190700
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T053600
+DTEND;TZID=Asia/Riyadh:20270108T055100
+SUMMARY:الفجر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T121300
+DTEND;TZID=Asia/Riyadh:20270108T122800
+SUMMARY:الظهر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T150400
+DTEND;TZID=Asia/Riyadh:20270108T151900
+SUMMARY:العصر — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T172300
+DTEND;TZID=Asia/Riyadh:20270108T173800
+SUMMARY:المغرب — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-ibn-sharim@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T185300
+DTEND;TZID=Asia/Riyadh:20270108T190800
+SUMMARY:العشاء — ابن شريم
+LOCATION:ابن شريم, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-ibn-sharim.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

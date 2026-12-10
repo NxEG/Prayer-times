@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — دومة الجندل
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T053800
+DTEND;TZID=Asia/Riyadh:20261210T055300
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T121300
+DTEND;TZID=Asia/Riyadh:20261210T122800
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T150300
+DTEND;TZID=Asia/Riyadh:20261210T151800
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T172100
+DTEND;TZID=Asia/Riyadh:20261210T173600
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T185100
+DTEND;TZID=Asia/Riyadh:20261210T190600
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T053800
+DTEND;TZID=Asia/Riyadh:20261211T055300
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T121400
+DTEND;TZID=Asia/Riyadh:20261211T122900
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T150300
+DTEND;TZID=Asia/Riyadh:20261211T151800
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T172200
+DTEND;TZID=Asia/Riyadh:20261211T173700
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T185200
+DTEND;TZID=Asia/Riyadh:20261211T190700
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T053900
+DTEND;TZID=Asia/Riyadh:20261212T055400
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T121400
+DTEND;TZID=Asia/Riyadh:20261212T122900
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T150300
+DTEND;TZID=Asia/Riyadh:20261212T151800
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T172200
+DTEND;TZID=Asia/Riyadh:20261212T173700
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T185200
+DTEND;TZID=Asia/Riyadh:20261212T190700
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T054000
+DTEND;TZID=Asia/Riyadh:20261213T055500
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T121500
+DTEND;TZID=Asia/Riyadh:20261213T123000
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T150400
+DTEND;TZID=Asia/Riyadh:20261213T151900
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T172200
+DTEND;TZID=Asia/Riyadh:20261213T173700
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T185200
+DTEND;TZID=Asia/Riyadh:20261213T190700
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T054000
+DTEND;TZID=Asia/Riyadh:20261214T055500
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T121500
+DTEND;TZID=Asia/Riyadh:20261214T123000
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T150400
+DTEND;TZID=Asia/Riyadh:20261214T151900
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T172300
+DTEND;TZID=Asia/Riyadh:20261214T173800
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T185300
+DTEND;TZID=Asia/Riyadh:20261214T190800
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T054100
+DTEND;TZID=Asia/Riyadh:20261215T055600
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T121600
+DTEND;TZID=Asia/Riyadh:20261215T123100
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T150400
+DTEND;TZID=Asia/Riyadh:20261215T151900
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T172300
+DTEND;TZID=Asia/Riyadh:20261215T173800
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T185300
+DTEND;TZID=Asia/Riyadh:20261215T190800
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T054100
+DTEND;TZID=Asia/Riyadh:20261216T055600
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T121600
+DTEND;TZID=Asia/Riyadh:20261216T123100
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T150500
+DTEND;TZID=Asia/Riyadh:20261216T152000
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T172300
+DTEND;TZID=Asia/Riyadh:20261216T173800
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T185300
+DTEND;TZID=Asia/Riyadh:20261216T190800
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T054200
+DTEND;TZID=Asia/Riyadh:20261217T055700
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T121700
+DTEND;TZID=Asia/Riyadh:20261217T123200
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T150500
+DTEND;TZID=Asia/Riyadh:20261217T152000
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T172400
+DTEND;TZID=Asia/Riyadh:20261217T173900
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T185400
+DTEND;TZID=Asia/Riyadh:20261217T190900
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T054200
+DTEND;TZID=Asia/Riyadh:20261218T055700
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T121700
+DTEND;TZID=Asia/Riyadh:20261218T123200
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T150600
+DTEND;TZID=Asia/Riyadh:20261218T152100
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T172400
+DTEND;TZID=Asia/Riyadh:20261218T173900
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T185400
+DTEND;TZID=Asia/Riyadh:20261218T190900
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T054300
+DTEND;TZID=Asia/Riyadh:20261219T055800
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T121800
+DTEND;TZID=Asia/Riyadh:20261219T123300
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T150600
+DTEND;TZID=Asia/Riyadh:20261219T152100
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T172400
+DTEND;TZID=Asia/Riyadh:20261219T173900
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T185400
+DTEND;TZID=Asia/Riyadh:20261219T190900
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T054400
+DTEND;TZID=Asia/Riyadh:20261220T055900
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T121800
+DTEND;TZID=Asia/Riyadh:20261220T123300
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T150600
+DTEND;TZID=Asia/Riyadh:20261220T152100
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T172500
+DTEND;TZID=Asia/Riyadh:20261220T174000
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T185500
+DTEND;TZID=Asia/Riyadh:20261220T191000
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T054400
+DTEND;TZID=Asia/Riyadh:20261221T055900
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T121900
+DTEND;TZID=Asia/Riyadh:20261221T123400
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T150700
+DTEND;TZID=Asia/Riyadh:20261221T152200
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T172500
+DTEND;TZID=Asia/Riyadh:20261221T174000
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T185500
+DTEND;TZID=Asia/Riyadh:20261221T191000
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T054500
+DTEND;TZID=Asia/Riyadh:20261222T060000
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T121900
+DTEND;TZID=Asia/Riyadh:20261222T123400
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T150700
+DTEND;TZID=Asia/Riyadh:20261222T152200
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T172600
+DTEND;TZID=Asia/Riyadh:20261222T174100
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T185600
+DTEND;TZID=Asia/Riyadh:20261222T191100
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T054500
+DTEND;TZID=Asia/Riyadh:20261223T060000
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T122000
+DTEND;TZID=Asia/Riyadh:20261223T123500
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T150800
+DTEND;TZID=Asia/Riyadh:20261223T152300
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T172600
+DTEND;TZID=Asia/Riyadh:20261223T174100
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T185600
+DTEND;TZID=Asia/Riyadh:20261223T191100
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T054500
+DTEND;TZID=Asia/Riyadh:20261224T060000
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T122000
+DTEND;TZID=Asia/Riyadh:20261224T123500
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T150800
+DTEND;TZID=Asia/Riyadh:20261224T152300
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T172700
+DTEND;TZID=Asia/Riyadh:20261224T174200
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T185700
+DTEND;TZID=Asia/Riyadh:20261224T191200
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T054600
+DTEND;TZID=Asia/Riyadh:20261225T060100
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T122100
+DTEND;TZID=Asia/Riyadh:20261225T123600
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T150900
+DTEND;TZID=Asia/Riyadh:20261225T152400
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T172800
+DTEND;TZID=Asia/Riyadh:20261225T174300
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T185800
+DTEND;TZID=Asia/Riyadh:20261225T191300
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T054600
+DTEND;TZID=Asia/Riyadh:20261226T060100
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T122100
+DTEND;TZID=Asia/Riyadh:20261226T123600
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T151000
+DTEND;TZID=Asia/Riyadh:20261226T152500
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T172800
+DTEND;TZID=Asia/Riyadh:20261226T174300
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T185800
+DTEND;TZID=Asia/Riyadh:20261226T191300
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T054700
+DTEND;TZID=Asia/Riyadh:20261227T060200
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T122200
+DTEND;TZID=Asia/Riyadh:20261227T123700
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T151000
+DTEND;TZID=Asia/Riyadh:20261227T152500
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T172900
+DTEND;TZID=Asia/Riyadh:20261227T174400
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T185900
+DTEND;TZID=Asia/Riyadh:20261227T191400
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T054700
+DTEND;TZID=Asia/Riyadh:20261228T060200
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T122200
+DTEND;TZID=Asia/Riyadh:20261228T123700
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T151100
+DTEND;TZID=Asia/Riyadh:20261228T152600
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T172900
+DTEND;TZID=Asia/Riyadh:20261228T174400
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T185900
+DTEND;TZID=Asia/Riyadh:20261228T191400
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T054800
+DTEND;TZID=Asia/Riyadh:20261229T060300
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T122300
+DTEND;TZID=Asia/Riyadh:20261229T123800
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T151100
+DTEND;TZID=Asia/Riyadh:20261229T152600
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T173000
+DTEND;TZID=Asia/Riyadh:20261229T174500
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T190000
+DTEND;TZID=Asia/Riyadh:20261229T191500
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T054800
+DTEND;TZID=Asia/Riyadh:20261230T060300
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T122300
+DTEND;TZID=Asia/Riyadh:20261230T123800
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T151200
+DTEND;TZID=Asia/Riyadh:20261230T152700
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T173100
+DTEND;TZID=Asia/Riyadh:20261230T174600
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T190100
+DTEND;TZID=Asia/Riyadh:20261230T191600
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T054800
+DTEND;TZID=Asia/Riyadh:20261231T060300
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T122300
+DTEND;TZID=Asia/Riyadh:20261231T123800
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T151300
+DTEND;TZID=Asia/Riyadh:20261231T152800
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T173100
+DTEND;TZID=Asia/Riyadh:20261231T174600
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T190100
+DTEND;TZID=Asia/Riyadh:20261231T191600
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T054900
+DTEND;TZID=Asia/Riyadh:20270101T060400
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T122400
+DTEND;TZID=Asia/Riyadh:20270101T123900
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T151300
+DTEND;TZID=Asia/Riyadh:20270101T152800
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T173200
+DTEND;TZID=Asia/Riyadh:20270101T174700
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T190200
+DTEND;TZID=Asia/Riyadh:20270101T191700
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T054900
+DTEND;TZID=Asia/Riyadh:20270102T060400
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T122400
+DTEND;TZID=Asia/Riyadh:20270102T123900
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T151400
+DTEND;TZID=Asia/Riyadh:20270102T152900
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T173300
+DTEND;TZID=Asia/Riyadh:20270102T174800
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T190300
+DTEND;TZID=Asia/Riyadh:20270102T191800
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T054900
+DTEND;TZID=Asia/Riyadh:20270103T060400
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T122500
+DTEND;TZID=Asia/Riyadh:20270103T124000
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T151500
+DTEND;TZID=Asia/Riyadh:20270103T153000
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T173300
+DTEND;TZID=Asia/Riyadh:20270103T174800
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T190300
+DTEND;TZID=Asia/Riyadh:20270103T191800
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T054900
+DTEND;TZID=Asia/Riyadh:20270104T060400
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T122500
+DTEND;TZID=Asia/Riyadh:20270104T124000
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T151500
+DTEND;TZID=Asia/Riyadh:20270104T153000
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T173400
+DTEND;TZID=Asia/Riyadh:20270104T174900
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T190400
+DTEND;TZID=Asia/Riyadh:20270104T191900
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T055000
+DTEND;TZID=Asia/Riyadh:20270105T060500
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T122600
+DTEND;TZID=Asia/Riyadh:20270105T124100
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T151600
+DTEND;TZID=Asia/Riyadh:20270105T153100
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T173500
+DTEND;TZID=Asia/Riyadh:20270105T175000
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T190500
+DTEND;TZID=Asia/Riyadh:20270105T192000
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T055000
+DTEND;TZID=Asia/Riyadh:20270106T060500
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T122600
+DTEND;TZID=Asia/Riyadh:20270106T124100
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T151700
+DTEND;TZID=Asia/Riyadh:20270106T153200
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T173600
+DTEND;TZID=Asia/Riyadh:20270106T175100
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T190600
+DTEND;TZID=Asia/Riyadh:20270106T192100
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T055000
+DTEND;TZID=Asia/Riyadh:20270107T060500
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T122700
+DTEND;TZID=Asia/Riyadh:20270107T124200
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T151800
+DTEND;TZID=Asia/Riyadh:20270107T153300
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T173600
+DTEND;TZID=Asia/Riyadh:20270107T175100
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T190600
+DTEND;TZID=Asia/Riyadh:20270107T192100
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T055000
+DTEND;TZID=Asia/Riyadh:20270108T060500
+SUMMARY:الفجر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T122700
+DTEND;TZID=Asia/Riyadh:20270108T124200
+SUMMARY:الظهر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T151800
+DTEND;TZID=Asia/Riyadh:20270108T153300
+SUMMARY:العصر — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T173700
+DTEND;TZID=Asia/Riyadh:20270108T175200
+SUMMARY:المغرب — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-dumat-al-jandal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T190700
+DTEND;TZID=Asia/Riyadh:20270108T192200
+SUMMARY:العشاء — دومة الجندل
+LOCATION:دومة الجندل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-dumat-al-jandal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

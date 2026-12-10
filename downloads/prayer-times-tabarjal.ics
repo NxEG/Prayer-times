@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — طبرجل
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T054500
+DTEND;TZID=Asia/Riyadh:20261210T060000
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T122000
+DTEND;TZID=Asia/Riyadh:20261210T123500
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T150800
+DTEND;TZID=Asia/Riyadh:20261210T152300
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T172600
+DTEND;TZID=Asia/Riyadh:20261210T174100
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T185600
+DTEND;TZID=Asia/Riyadh:20261210T191100
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T054600
+DTEND;TZID=Asia/Riyadh:20261211T060100
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T122000
+DTEND;TZID=Asia/Riyadh:20261211T123500
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T150800
+DTEND;TZID=Asia/Riyadh:20261211T152300
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T172700
+DTEND;TZID=Asia/Riyadh:20261211T174200
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T185700
+DTEND;TZID=Asia/Riyadh:20261211T191200
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T054600
+DTEND;TZID=Asia/Riyadh:20261212T060100
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T122100
+DTEND;TZID=Asia/Riyadh:20261212T123600
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T150800
+DTEND;TZID=Asia/Riyadh:20261212T152300
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T172700
+DTEND;TZID=Asia/Riyadh:20261212T174200
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T185700
+DTEND;TZID=Asia/Riyadh:20261212T191200
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T054700
+DTEND;TZID=Asia/Riyadh:20261213T060200
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T122100
+DTEND;TZID=Asia/Riyadh:20261213T123600
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T150900
+DTEND;TZID=Asia/Riyadh:20261213T152400
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T172700
+DTEND;TZID=Asia/Riyadh:20261213T174200
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T185700
+DTEND;TZID=Asia/Riyadh:20261213T191200
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T054800
+DTEND;TZID=Asia/Riyadh:20261214T060300
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T122200
+DTEND;TZID=Asia/Riyadh:20261214T123700
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T150900
+DTEND;TZID=Asia/Riyadh:20261214T152400
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T172800
+DTEND;TZID=Asia/Riyadh:20261214T174300
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T185800
+DTEND;TZID=Asia/Riyadh:20261214T191300
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T054800
+DTEND;TZID=Asia/Riyadh:20261215T060300
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T122200
+DTEND;TZID=Asia/Riyadh:20261215T123700
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T150900
+DTEND;TZID=Asia/Riyadh:20261215T152400
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T172800
+DTEND;TZID=Asia/Riyadh:20261215T174300
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T185800
+DTEND;TZID=Asia/Riyadh:20261215T191300
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T054900
+DTEND;TZID=Asia/Riyadh:20261216T060400
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T122300
+DTEND;TZID=Asia/Riyadh:20261216T123800
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T151000
+DTEND;TZID=Asia/Riyadh:20261216T152500
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T172800
+DTEND;TZID=Asia/Riyadh:20261216T174300
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T185800
+DTEND;TZID=Asia/Riyadh:20261216T191300
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T054900
+DTEND;TZID=Asia/Riyadh:20261217T060400
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T122300
+DTEND;TZID=Asia/Riyadh:20261217T123800
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T151000
+DTEND;TZID=Asia/Riyadh:20261217T152500
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T172900
+DTEND;TZID=Asia/Riyadh:20261217T174400
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T185900
+DTEND;TZID=Asia/Riyadh:20261217T191400
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T055000
+DTEND;TZID=Asia/Riyadh:20261218T060500
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T122400
+DTEND;TZID=Asia/Riyadh:20261218T123900
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T151100
+DTEND;TZID=Asia/Riyadh:20261218T152600
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T172900
+DTEND;TZID=Asia/Riyadh:20261218T174400
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T185900
+DTEND;TZID=Asia/Riyadh:20261218T191400
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T055100
+DTEND;TZID=Asia/Riyadh:20261219T060600
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T122400
+DTEND;TZID=Asia/Riyadh:20261219T123900
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T151100
+DTEND;TZID=Asia/Riyadh:20261219T152600
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T172900
+DTEND;TZID=Asia/Riyadh:20261219T174400
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T185900
+DTEND;TZID=Asia/Riyadh:20261219T191400
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T055100
+DTEND;TZID=Asia/Riyadh:20261220T060600
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T122500
+DTEND;TZID=Asia/Riyadh:20261220T124000
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T151200
+DTEND;TZID=Asia/Riyadh:20261220T152700
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T173000
+DTEND;TZID=Asia/Riyadh:20261220T174500
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T190000
+DTEND;TZID=Asia/Riyadh:20261220T191500
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T055200
+DTEND;TZID=Asia/Riyadh:20261221T060700
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T122500
+DTEND;TZID=Asia/Riyadh:20261221T124000
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T151200
+DTEND;TZID=Asia/Riyadh:20261221T152700
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T173000
+DTEND;TZID=Asia/Riyadh:20261221T174500
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T190000
+DTEND;TZID=Asia/Riyadh:20261221T191500
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T055200
+DTEND;TZID=Asia/Riyadh:20261222T060700
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T122600
+DTEND;TZID=Asia/Riyadh:20261222T124100
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T151300
+DTEND;TZID=Asia/Riyadh:20261222T152800
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T173100
+DTEND;TZID=Asia/Riyadh:20261222T174600
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T190100
+DTEND;TZID=Asia/Riyadh:20261222T191600
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T055300
+DTEND;TZID=Asia/Riyadh:20261223T060800
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T122600
+DTEND;TZID=Asia/Riyadh:20261223T124100
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T151300
+DTEND;TZID=Asia/Riyadh:20261223T152800
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T173100
+DTEND;TZID=Asia/Riyadh:20261223T174600
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T190100
+DTEND;TZID=Asia/Riyadh:20261223T191600
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T055300
+DTEND;TZID=Asia/Riyadh:20261224T060800
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T122700
+DTEND;TZID=Asia/Riyadh:20261224T124200
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T151400
+DTEND;TZID=Asia/Riyadh:20261224T152900
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T173200
+DTEND;TZID=Asia/Riyadh:20261224T174700
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T190200
+DTEND;TZID=Asia/Riyadh:20261224T191700
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T055300
+DTEND;TZID=Asia/Riyadh:20261225T060800
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T122700
+DTEND;TZID=Asia/Riyadh:20261225T124200
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T151400
+DTEND;TZID=Asia/Riyadh:20261225T152900
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T173200
+DTEND;TZID=Asia/Riyadh:20261225T174700
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T190200
+DTEND;TZID=Asia/Riyadh:20261225T191700
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T055400
+DTEND;TZID=Asia/Riyadh:20261226T060900
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T122800
+DTEND;TZID=Asia/Riyadh:20261226T124300
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T151500
+DTEND;TZID=Asia/Riyadh:20261226T153000
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T173300
+DTEND;TZID=Asia/Riyadh:20261226T174800
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T190300
+DTEND;TZID=Asia/Riyadh:20261226T191800
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T055400
+DTEND;TZID=Asia/Riyadh:20261227T060900
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T122800
+DTEND;TZID=Asia/Riyadh:20261227T124300
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T151500
+DTEND;TZID=Asia/Riyadh:20261227T153000
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T173400
+DTEND;TZID=Asia/Riyadh:20261227T174900
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T190400
+DTEND;TZID=Asia/Riyadh:20261227T191900
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T055500
+DTEND;TZID=Asia/Riyadh:20261228T061000
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T122900
+DTEND;TZID=Asia/Riyadh:20261228T124400
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T151600
+DTEND;TZID=Asia/Riyadh:20261228T153100
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T173400
+DTEND;TZID=Asia/Riyadh:20261228T174900
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T190400
+DTEND;TZID=Asia/Riyadh:20261228T191900
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T055500
+DTEND;TZID=Asia/Riyadh:20261229T061000
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T122900
+DTEND;TZID=Asia/Riyadh:20261229T124400
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T151700
+DTEND;TZID=Asia/Riyadh:20261229T153200
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T173500
+DTEND;TZID=Asia/Riyadh:20261229T175000
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T190500
+DTEND;TZID=Asia/Riyadh:20261229T192000
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T055500
+DTEND;TZID=Asia/Riyadh:20261230T061000
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T123000
+DTEND;TZID=Asia/Riyadh:20261230T124500
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T151700
+DTEND;TZID=Asia/Riyadh:20261230T153200
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T173600
+DTEND;TZID=Asia/Riyadh:20261230T175100
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T190600
+DTEND;TZID=Asia/Riyadh:20261230T192100
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T055600
+DTEND;TZID=Asia/Riyadh:20261231T061100
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T123000
+DTEND;TZID=Asia/Riyadh:20261231T124500
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T151800
+DTEND;TZID=Asia/Riyadh:20261231T153300
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T173600
+DTEND;TZID=Asia/Riyadh:20261231T175100
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T190600
+DTEND;TZID=Asia/Riyadh:20261231T192100
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T055600
+DTEND;TZID=Asia/Riyadh:20270101T061100
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T123100
+DTEND;TZID=Asia/Riyadh:20270101T124600
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T151800
+DTEND;TZID=Asia/Riyadh:20270101T153300
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T173700
+DTEND;TZID=Asia/Riyadh:20270101T175200
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T190700
+DTEND;TZID=Asia/Riyadh:20270101T192200
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T055600
+DTEND;TZID=Asia/Riyadh:20270102T061100
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T123100
+DTEND;TZID=Asia/Riyadh:20270102T124600
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T151900
+DTEND;TZID=Asia/Riyadh:20270102T153400
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T173800
+DTEND;TZID=Asia/Riyadh:20270102T175300
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T190800
+DTEND;TZID=Asia/Riyadh:20270102T192300
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T055700
+DTEND;TZID=Asia/Riyadh:20270103T061200
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T123100
+DTEND;TZID=Asia/Riyadh:20270103T124600
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T152000
+DTEND;TZID=Asia/Riyadh:20270103T153500
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T173800
+DTEND;TZID=Asia/Riyadh:20270103T175300
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T190800
+DTEND;TZID=Asia/Riyadh:20270103T192300
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T055700
+DTEND;TZID=Asia/Riyadh:20270104T061200
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T123200
+DTEND;TZID=Asia/Riyadh:20270104T124700
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T152100
+DTEND;TZID=Asia/Riyadh:20270104T153600
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T173900
+DTEND;TZID=Asia/Riyadh:20270104T175400
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T190900
+DTEND;TZID=Asia/Riyadh:20270104T192400
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T055700
+DTEND;TZID=Asia/Riyadh:20270105T061200
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T123200
+DTEND;TZID=Asia/Riyadh:20270105T124700
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T152100
+DTEND;TZID=Asia/Riyadh:20270105T153600
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T174000
+DTEND;TZID=Asia/Riyadh:20270105T175500
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T191000
+DTEND;TZID=Asia/Riyadh:20270105T192500
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T055700
+DTEND;TZID=Asia/Riyadh:20270106T061200
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T123300
+DTEND;TZID=Asia/Riyadh:20270106T124800
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T152200
+DTEND;TZID=Asia/Riyadh:20270106T153700
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T174100
+DTEND;TZID=Asia/Riyadh:20270106T175600
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T191100
+DTEND;TZID=Asia/Riyadh:20270106T192600
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T055800
+DTEND;TZID=Asia/Riyadh:20270107T061300
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T123300
+DTEND;TZID=Asia/Riyadh:20270107T124800
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T152300
+DTEND;TZID=Asia/Riyadh:20270107T153800
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T174200
+DTEND;TZID=Asia/Riyadh:20270107T175700
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T191200
+DTEND;TZID=Asia/Riyadh:20270107T192700
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T055800
+DTEND;TZID=Asia/Riyadh:20270108T061300
+SUMMARY:الفجر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T123400
+DTEND;TZID=Asia/Riyadh:20270108T124900
+SUMMARY:الظهر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T152300
+DTEND;TZID=Asia/Riyadh:20270108T153800
+SUMMARY:العصر — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T174200
+DTEND;TZID=Asia/Riyadh:20270108T175700
+SUMMARY:المغرب — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-tabarjal@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T191200
+DTEND;TZID=Asia/Riyadh:20270108T192700
+SUMMARY:العشاء — طبرجل
+LOCATION:طبرجل, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-tabarjal.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

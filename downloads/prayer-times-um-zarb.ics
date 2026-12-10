@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — أم زرب
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T053800
+DTEND;TZID=Asia/Riyadh:20261210T055300
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T121900
+DTEND;TZID=Asia/Riyadh:20261210T123400
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T151700
+DTEND;TZID=Asia/Riyadh:20261210T153200
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T173600
+DTEND;TZID=Asia/Riyadh:20261210T175100
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T190600
+DTEND;TZID=Asia/Riyadh:20261210T192100
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T053800
+DTEND;TZID=Asia/Riyadh:20261211T055300
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T121900
+DTEND;TZID=Asia/Riyadh:20261211T123400
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T151700
+DTEND;TZID=Asia/Riyadh:20261211T153200
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T173600
+DTEND;TZID=Asia/Riyadh:20261211T175100
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T190600
+DTEND;TZID=Asia/Riyadh:20261211T192100
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T053900
+DTEND;TZID=Asia/Riyadh:20261212T055400
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T122000
+DTEND;TZID=Asia/Riyadh:20261212T123500
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T151700
+DTEND;TZID=Asia/Riyadh:20261212T153200
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T173700
+DTEND;TZID=Asia/Riyadh:20261212T175200
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T190700
+DTEND;TZID=Asia/Riyadh:20261212T192200
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T053900
+DTEND;TZID=Asia/Riyadh:20261213T055400
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T122000
+DTEND;TZID=Asia/Riyadh:20261213T123500
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T151800
+DTEND;TZID=Asia/Riyadh:20261213T153300
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T173700
+DTEND;TZID=Asia/Riyadh:20261213T175200
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T190700
+DTEND;TZID=Asia/Riyadh:20261213T192200
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T054000
+DTEND;TZID=Asia/Riyadh:20261214T055500
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T122100
+DTEND;TZID=Asia/Riyadh:20261214T123600
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T151800
+DTEND;TZID=Asia/Riyadh:20261214T153300
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T173700
+DTEND;TZID=Asia/Riyadh:20261214T175200
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T190700
+DTEND;TZID=Asia/Riyadh:20261214T192200
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T054100
+DTEND;TZID=Asia/Riyadh:20261215T055600
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T122100
+DTEND;TZID=Asia/Riyadh:20261215T123600
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T151800
+DTEND;TZID=Asia/Riyadh:20261215T153300
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T173800
+DTEND;TZID=Asia/Riyadh:20261215T175300
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T190800
+DTEND;TZID=Asia/Riyadh:20261215T192300
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T054100
+DTEND;TZID=Asia/Riyadh:20261216T055600
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T122200
+DTEND;TZID=Asia/Riyadh:20261216T123700
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T151900
+DTEND;TZID=Asia/Riyadh:20261216T153400
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T173800
+DTEND;TZID=Asia/Riyadh:20261216T175300
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T190800
+DTEND;TZID=Asia/Riyadh:20261216T192300
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T054200
+DTEND;TZID=Asia/Riyadh:20261217T055700
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T122200
+DTEND;TZID=Asia/Riyadh:20261217T123700
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T151900
+DTEND;TZID=Asia/Riyadh:20261217T153400
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T173900
+DTEND;TZID=Asia/Riyadh:20261217T175400
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T190900
+DTEND;TZID=Asia/Riyadh:20261217T192400
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T054200
+DTEND;TZID=Asia/Riyadh:20261218T055700
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T122300
+DTEND;TZID=Asia/Riyadh:20261218T123800
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T152000
+DTEND;TZID=Asia/Riyadh:20261218T153500
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T173900
+DTEND;TZID=Asia/Riyadh:20261218T175400
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T190900
+DTEND;TZID=Asia/Riyadh:20261218T192400
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T054300
+DTEND;TZID=Asia/Riyadh:20261219T055800
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T122300
+DTEND;TZID=Asia/Riyadh:20261219T123800
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T152000
+DTEND;TZID=Asia/Riyadh:20261219T153500
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T173900
+DTEND;TZID=Asia/Riyadh:20261219T175400
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T190900
+DTEND;TZID=Asia/Riyadh:20261219T192400
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T054300
+DTEND;TZID=Asia/Riyadh:20261220T055800
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T122400
+DTEND;TZID=Asia/Riyadh:20261220T123900
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T152000
+DTEND;TZID=Asia/Riyadh:20261220T153500
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T174000
+DTEND;TZID=Asia/Riyadh:20261220T175500
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T191000
+DTEND;TZID=Asia/Riyadh:20261220T192500
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T054400
+DTEND;TZID=Asia/Riyadh:20261221T055900
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T122400
+DTEND;TZID=Asia/Riyadh:20261221T123900
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T152100
+DTEND;TZID=Asia/Riyadh:20261221T153600
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T174000
+DTEND;TZID=Asia/Riyadh:20261221T175500
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T191000
+DTEND;TZID=Asia/Riyadh:20261221T192500
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T054400
+DTEND;TZID=Asia/Riyadh:20261222T055900
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T122500
+DTEND;TZID=Asia/Riyadh:20261222T124000
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T152100
+DTEND;TZID=Asia/Riyadh:20261222T153600
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T174100
+DTEND;TZID=Asia/Riyadh:20261222T175600
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T191100
+DTEND;TZID=Asia/Riyadh:20261222T192600
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T054500
+DTEND;TZID=Asia/Riyadh:20261223T060000
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T122500
+DTEND;TZID=Asia/Riyadh:20261223T124000
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T152200
+DTEND;TZID=Asia/Riyadh:20261223T153700
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T174100
+DTEND;TZID=Asia/Riyadh:20261223T175600
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T191100
+DTEND;TZID=Asia/Riyadh:20261223T192600
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T054500
+DTEND;TZID=Asia/Riyadh:20261224T060000
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T122600
+DTEND;TZID=Asia/Riyadh:20261224T124100
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T152300
+DTEND;TZID=Asia/Riyadh:20261224T153800
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T174200
+DTEND;TZID=Asia/Riyadh:20261224T175700
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T191200
+DTEND;TZID=Asia/Riyadh:20261224T192700
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T054600
+DTEND;TZID=Asia/Riyadh:20261225T060100
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T122600
+DTEND;TZID=Asia/Riyadh:20261225T124100
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T152300
+DTEND;TZID=Asia/Riyadh:20261225T153800
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T174200
+DTEND;TZID=Asia/Riyadh:20261225T175700
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T191200
+DTEND;TZID=Asia/Riyadh:20261225T192700
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T054600
+DTEND;TZID=Asia/Riyadh:20261226T060100
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T122700
+DTEND;TZID=Asia/Riyadh:20261226T124200
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T152400
+DTEND;TZID=Asia/Riyadh:20261226T153900
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T174300
+DTEND;TZID=Asia/Riyadh:20261226T175800
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T191300
+DTEND;TZID=Asia/Riyadh:20261226T192800
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T054700
+DTEND;TZID=Asia/Riyadh:20261227T060200
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T122700
+DTEND;TZID=Asia/Riyadh:20261227T124200
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T152400
+DTEND;TZID=Asia/Riyadh:20261227T153900
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T174400
+DTEND;TZID=Asia/Riyadh:20261227T175900
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T191400
+DTEND;TZID=Asia/Riyadh:20261227T192900
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T054700
+DTEND;TZID=Asia/Riyadh:20261228T060200
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T122800
+DTEND;TZID=Asia/Riyadh:20261228T124300
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T152500
+DTEND;TZID=Asia/Riyadh:20261228T154000
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T174400
+DTEND;TZID=Asia/Riyadh:20261228T175900
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T191400
+DTEND;TZID=Asia/Riyadh:20261228T192900
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T054700
+DTEND;TZID=Asia/Riyadh:20261229T060200
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T122800
+DTEND;TZID=Asia/Riyadh:20261229T124300
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T152500
+DTEND;TZID=Asia/Riyadh:20261229T154000
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T174500
+DTEND;TZID=Asia/Riyadh:20261229T180000
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T191500
+DTEND;TZID=Asia/Riyadh:20261229T193000
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T054800
+DTEND;TZID=Asia/Riyadh:20261230T060300
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T122900
+DTEND;TZID=Asia/Riyadh:20261230T124400
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T152600
+DTEND;TZID=Asia/Riyadh:20261230T154100
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T174500
+DTEND;TZID=Asia/Riyadh:20261230T180000
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T191500
+DTEND;TZID=Asia/Riyadh:20261230T193000
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T054800
+DTEND;TZID=Asia/Riyadh:20261231T060300
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T122900
+DTEND;TZID=Asia/Riyadh:20261231T124400
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T152700
+DTEND;TZID=Asia/Riyadh:20261231T154200
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T174600
+DTEND;TZID=Asia/Riyadh:20261231T180100
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T191600
+DTEND;TZID=Asia/Riyadh:20261231T193100
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T054900
+DTEND;TZID=Asia/Riyadh:20270101T060400
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T123000
+DTEND;TZID=Asia/Riyadh:20270101T124500
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T152700
+DTEND;TZID=Asia/Riyadh:20270101T154200
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T174700
+DTEND;TZID=Asia/Riyadh:20270101T180200
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T191700
+DTEND;TZID=Asia/Riyadh:20270101T193200
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T054900
+DTEND;TZID=Asia/Riyadh:20270102T060400
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T123000
+DTEND;TZID=Asia/Riyadh:20270102T124500
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T152800
+DTEND;TZID=Asia/Riyadh:20270102T154300
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T174700
+DTEND;TZID=Asia/Riyadh:20270102T180200
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T191700
+DTEND;TZID=Asia/Riyadh:20270102T193200
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T054900
+DTEND;TZID=Asia/Riyadh:20270103T060400
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T123100
+DTEND;TZID=Asia/Riyadh:20270103T124600
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T152900
+DTEND;TZID=Asia/Riyadh:20270103T154400
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T174800
+DTEND;TZID=Asia/Riyadh:20270103T180300
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T191800
+DTEND;TZID=Asia/Riyadh:20270103T193300
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T054900
+DTEND;TZID=Asia/Riyadh:20270104T060400
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T123100
+DTEND;TZID=Asia/Riyadh:20270104T124600
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T152900
+DTEND;TZID=Asia/Riyadh:20270104T154400
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T174900
+DTEND;TZID=Asia/Riyadh:20270104T180400
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T191900
+DTEND;TZID=Asia/Riyadh:20270104T193400
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T055000
+DTEND;TZID=Asia/Riyadh:20270105T060500
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T123100
+DTEND;TZID=Asia/Riyadh:20270105T124600
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T153000
+DTEND;TZID=Asia/Riyadh:20270105T154500
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T175000
+DTEND;TZID=Asia/Riyadh:20270105T180500
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T192000
+DTEND;TZID=Asia/Riyadh:20270105T193500
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T055000
+DTEND;TZID=Asia/Riyadh:20270106T060500
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T123200
+DTEND;TZID=Asia/Riyadh:20270106T124700
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T153000
+DTEND;TZID=Asia/Riyadh:20270106T154500
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T175000
+DTEND;TZID=Asia/Riyadh:20270106T180500
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T192000
+DTEND;TZID=Asia/Riyadh:20270106T193500
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T055000
+DTEND;TZID=Asia/Riyadh:20270107T060500
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T123200
+DTEND;TZID=Asia/Riyadh:20270107T124700
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T153100
+DTEND;TZID=Asia/Riyadh:20270107T154600
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T175100
+DTEND;TZID=Asia/Riyadh:20270107T180600
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T192100
+DTEND;TZID=Asia/Riyadh:20270107T193600
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T055000
+DTEND;TZID=Asia/Riyadh:20270108T060500
+SUMMARY:الفجر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T123300
+DTEND;TZID=Asia/Riyadh:20270108T124800
+SUMMARY:الظهر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T153200
+DTEND;TZID=Asia/Riyadh:20270108T154700
+SUMMARY:العصر — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T175200
+DTEND;TZID=Asia/Riyadh:20270108T180700
+SUMMARY:المغرب — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-um-zarb@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T192200
+DTEND;TZID=Asia/Riyadh:20270108T193700
+SUMMARY:العشاء — أم زرب
+LOCATION:أم زرب, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-zarb.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

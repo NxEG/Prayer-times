@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — الأفلاج
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T050000
+DTEND;TZID=Asia/Riyadh:20261210T051500
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T114600
+DTEND;TZID=Asia/Riyadh:20261210T120100
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T145000
+DTEND;TZID=Asia/Riyadh:20261210T150500
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T171000
+DTEND;TZID=Asia/Riyadh:20261210T172500
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T184000
+DTEND;TZID=Asia/Riyadh:20261210T185500
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T050100
+DTEND;TZID=Asia/Riyadh:20261211T051600
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T114700
+DTEND;TZID=Asia/Riyadh:20261211T120200
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T145000
+DTEND;TZID=Asia/Riyadh:20261211T150500
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T171100
+DTEND;TZID=Asia/Riyadh:20261211T172600
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T184100
+DTEND;TZID=Asia/Riyadh:20261211T185600
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T050100
+DTEND;TZID=Asia/Riyadh:20261212T051600
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T114700
+DTEND;TZID=Asia/Riyadh:20261212T120200
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T145000
+DTEND;TZID=Asia/Riyadh:20261212T150500
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T171100
+DTEND;TZID=Asia/Riyadh:20261212T172600
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T184100
+DTEND;TZID=Asia/Riyadh:20261212T185600
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T050200
+DTEND;TZID=Asia/Riyadh:20261213T051700
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T114800
+DTEND;TZID=Asia/Riyadh:20261213T120300
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T145100
+DTEND;TZID=Asia/Riyadh:20261213T150600
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T171100
+DTEND;TZID=Asia/Riyadh:20261213T172600
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T184100
+DTEND;TZID=Asia/Riyadh:20261213T185600
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T050200
+DTEND;TZID=Asia/Riyadh:20261214T051700
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T114800
+DTEND;TZID=Asia/Riyadh:20261214T120300
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T145100
+DTEND;TZID=Asia/Riyadh:20261214T150600
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T171200
+DTEND;TZID=Asia/Riyadh:20261214T172700
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T184200
+DTEND;TZID=Asia/Riyadh:20261214T185700
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T050300
+DTEND;TZID=Asia/Riyadh:20261215T051800
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T114800
+DTEND;TZID=Asia/Riyadh:20261215T120300
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T145100
+DTEND;TZID=Asia/Riyadh:20261215T150600
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T171200
+DTEND;TZID=Asia/Riyadh:20261215T172700
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T184200
+DTEND;TZID=Asia/Riyadh:20261215T185700
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T050300
+DTEND;TZID=Asia/Riyadh:20261216T051800
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T114900
+DTEND;TZID=Asia/Riyadh:20261216T120400
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T145200
+DTEND;TZID=Asia/Riyadh:20261216T150700
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T171200
+DTEND;TZID=Asia/Riyadh:20261216T172700
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T184200
+DTEND;TZID=Asia/Riyadh:20261216T185700
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T050400
+DTEND;TZID=Asia/Riyadh:20261217T051900
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T114900
+DTEND;TZID=Asia/Riyadh:20261217T120400
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T145200
+DTEND;TZID=Asia/Riyadh:20261217T150700
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T171300
+DTEND;TZID=Asia/Riyadh:20261217T172800
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T184300
+DTEND;TZID=Asia/Riyadh:20261217T185800
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T050500
+DTEND;TZID=Asia/Riyadh:20261218T052000
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T115000
+DTEND;TZID=Asia/Riyadh:20261218T120500
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T145300
+DTEND;TZID=Asia/Riyadh:20261218T150800
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T171300
+DTEND;TZID=Asia/Riyadh:20261218T172800
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T184300
+DTEND;TZID=Asia/Riyadh:20261218T185800
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T050500
+DTEND;TZID=Asia/Riyadh:20261219T052000
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T115000
+DTEND;TZID=Asia/Riyadh:20261219T120500
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T145300
+DTEND;TZID=Asia/Riyadh:20261219T150800
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T171400
+DTEND;TZID=Asia/Riyadh:20261219T172900
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T184400
+DTEND;TZID=Asia/Riyadh:20261219T185900
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T050600
+DTEND;TZID=Asia/Riyadh:20261220T052100
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T115100
+DTEND;TZID=Asia/Riyadh:20261220T120600
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T145400
+DTEND;TZID=Asia/Riyadh:20261220T150900
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T171400
+DTEND;TZID=Asia/Riyadh:20261220T172900
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T184400
+DTEND;TZID=Asia/Riyadh:20261220T185900
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T050600
+DTEND;TZID=Asia/Riyadh:20261221T052100
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T115100
+DTEND;TZID=Asia/Riyadh:20261221T120600
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T145400
+DTEND;TZID=Asia/Riyadh:20261221T150900
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T171500
+DTEND;TZID=Asia/Riyadh:20261221T173000
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T184500
+DTEND;TZID=Asia/Riyadh:20261221T190000
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T050700
+DTEND;TZID=Asia/Riyadh:20261222T052200
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T115200
+DTEND;TZID=Asia/Riyadh:20261222T120700
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T145500
+DTEND;TZID=Asia/Riyadh:20261222T151000
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T171500
+DTEND;TZID=Asia/Riyadh:20261222T173000
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T184500
+DTEND;TZID=Asia/Riyadh:20261222T190000
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T050700
+DTEND;TZID=Asia/Riyadh:20261223T052200
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T115200
+DTEND;TZID=Asia/Riyadh:20261223T120700
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T145500
+DTEND;TZID=Asia/Riyadh:20261223T151000
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T171600
+DTEND;TZID=Asia/Riyadh:20261223T173100
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T184600
+DTEND;TZID=Asia/Riyadh:20261223T190100
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T050800
+DTEND;TZID=Asia/Riyadh:20261224T052300
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T115300
+DTEND;TZID=Asia/Riyadh:20261224T120800
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T145600
+DTEND;TZID=Asia/Riyadh:20261224T151100
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T171600
+DTEND;TZID=Asia/Riyadh:20261224T173100
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T184600
+DTEND;TZID=Asia/Riyadh:20261224T190100
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T050800
+DTEND;TZID=Asia/Riyadh:20261225T052300
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T115300
+DTEND;TZID=Asia/Riyadh:20261225T120800
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T145600
+DTEND;TZID=Asia/Riyadh:20261225T151100
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T171700
+DTEND;TZID=Asia/Riyadh:20261225T173200
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T184700
+DTEND;TZID=Asia/Riyadh:20261225T190200
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T050800
+DTEND;TZID=Asia/Riyadh:20261226T052300
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T115400
+DTEND;TZID=Asia/Riyadh:20261226T120900
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T145700
+DTEND;TZID=Asia/Riyadh:20261226T151200
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T171700
+DTEND;TZID=Asia/Riyadh:20261226T173200
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T184700
+DTEND;TZID=Asia/Riyadh:20261226T190200
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T050900
+DTEND;TZID=Asia/Riyadh:20261227T052400
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T115400
+DTEND;TZID=Asia/Riyadh:20261227T120900
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T145700
+DTEND;TZID=Asia/Riyadh:20261227T151200
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T171800
+DTEND;TZID=Asia/Riyadh:20261227T173300
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T184800
+DTEND;TZID=Asia/Riyadh:20261227T190300
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T050900
+DTEND;TZID=Asia/Riyadh:20261228T052400
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T115500
+DTEND;TZID=Asia/Riyadh:20261228T121000
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T145800
+DTEND;TZID=Asia/Riyadh:20261228T151300
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T171800
+DTEND;TZID=Asia/Riyadh:20261228T173300
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T184800
+DTEND;TZID=Asia/Riyadh:20261228T190300
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T051000
+DTEND;TZID=Asia/Riyadh:20261229T052500
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T115500
+DTEND;TZID=Asia/Riyadh:20261229T121000
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T145800
+DTEND;TZID=Asia/Riyadh:20261229T151300
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T171900
+DTEND;TZID=Asia/Riyadh:20261229T173400
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T184900
+DTEND;TZID=Asia/Riyadh:20261229T190400
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T051000
+DTEND;TZID=Asia/Riyadh:20261230T052500
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T115600
+DTEND;TZID=Asia/Riyadh:20261230T121100
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T145900
+DTEND;TZID=Asia/Riyadh:20261230T151400
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T172000
+DTEND;TZID=Asia/Riyadh:20261230T173500
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T185000
+DTEND;TZID=Asia/Riyadh:20261230T190500
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T051100
+DTEND;TZID=Asia/Riyadh:20261231T052600
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T115600
+DTEND;TZID=Asia/Riyadh:20261231T121100
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T150000
+DTEND;TZID=Asia/Riyadh:20261231T151500
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T172000
+DTEND;TZID=Asia/Riyadh:20261231T173500
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T185000
+DTEND;TZID=Asia/Riyadh:20261231T190500
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T051100
+DTEND;TZID=Asia/Riyadh:20270101T052600
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T115700
+DTEND;TZID=Asia/Riyadh:20270101T121200
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T150000
+DTEND;TZID=Asia/Riyadh:20270101T151500
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T172100
+DTEND;TZID=Asia/Riyadh:20270101T173600
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T185100
+DTEND;TZID=Asia/Riyadh:20270101T190600
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T051100
+DTEND;TZID=Asia/Riyadh:20270102T052600
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T115700
+DTEND;TZID=Asia/Riyadh:20270102T121200
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T150100
+DTEND;TZID=Asia/Riyadh:20270102T151600
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T172200
+DTEND;TZID=Asia/Riyadh:20270102T173700
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T185200
+DTEND;TZID=Asia/Riyadh:20270102T190700
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T051200
+DTEND;TZID=Asia/Riyadh:20270103T052700
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T115800
+DTEND;TZID=Asia/Riyadh:20270103T121300
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T150100
+DTEND;TZID=Asia/Riyadh:20270103T151600
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T172200
+DTEND;TZID=Asia/Riyadh:20270103T173700
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T185200
+DTEND;TZID=Asia/Riyadh:20270103T190700
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T051200
+DTEND;TZID=Asia/Riyadh:20270104T052700
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T115800
+DTEND;TZID=Asia/Riyadh:20270104T121300
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T150200
+DTEND;TZID=Asia/Riyadh:20270104T151700
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T172300
+DTEND;TZID=Asia/Riyadh:20270104T173800
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T185300
+DTEND;TZID=Asia/Riyadh:20270104T190800
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T051200
+DTEND;TZID=Asia/Riyadh:20270105T052700
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T115900
+DTEND;TZID=Asia/Riyadh:20270105T121400
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T150300
+DTEND;TZID=Asia/Riyadh:20270105T151800
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T172300
+DTEND;TZID=Asia/Riyadh:20270105T173800
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T185300
+DTEND;TZID=Asia/Riyadh:20270105T190800
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T051300
+DTEND;TZID=Asia/Riyadh:20270106T052800
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T115900
+DTEND;TZID=Asia/Riyadh:20270106T121400
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T150300
+DTEND;TZID=Asia/Riyadh:20270106T151800
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T172400
+DTEND;TZID=Asia/Riyadh:20270106T173900
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T185400
+DTEND;TZID=Asia/Riyadh:20270106T190900
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T051300
+DTEND;TZID=Asia/Riyadh:20270107T052800
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T120000
+DTEND;TZID=Asia/Riyadh:20270107T121500
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T150400
+DTEND;TZID=Asia/Riyadh:20270107T151900
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T172500
+DTEND;TZID=Asia/Riyadh:20270107T174000
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T185500
+DTEND;TZID=Asia/Riyadh:20270107T191000
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T051300
+DTEND;TZID=Asia/Riyadh:20270108T052800
+SUMMARY:الفجر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T120000
+DTEND;TZID=Asia/Riyadh:20270108T121500
+SUMMARY:الظهر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T150500
+DTEND;TZID=Asia/Riyadh:20270108T152000
+SUMMARY:العصر — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T172500
+DTEND;TZID=Asia/Riyadh:20270108T174000
+SUMMARY:المغرب — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-alaflaj@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T185500
+DTEND;TZID=Asia/Riyadh:20270108T191000
+SUMMARY:العشاء — الأفلاج
+LOCATION:الأفلاج, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-alaflaj.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

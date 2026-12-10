@@ -1,0 +1,1667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//prayertimessaudi.com//prayer times//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مواقيت الصلاة — أم غور
+X-WR-TIMEZONE:Asia/Riyadh
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261210-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T050500
+DTEND;TZID=Asia/Riyadh:20261210T052000
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T114400
+DTEND;TZID=Asia/Riyadh:20261210T115900
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T143900
+DTEND;TZID=Asia/Riyadh:20261210T145400
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T165900
+DTEND;TZID=Asia/Riyadh:20261210T171400
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261210T182900
+DTEND;TZID=Asia/Riyadh:20261210T184400
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T050600
+DTEND;TZID=Asia/Riyadh:20261211T052100
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T114500
+DTEND;TZID=Asia/Riyadh:20261211T120000
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T144000
+DTEND;TZID=Asia/Riyadh:20261211T145500
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T165900
+DTEND;TZID=Asia/Riyadh:20261211T171400
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261211T182900
+DTEND;TZID=Asia/Riyadh:20261211T184400
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T050600
+DTEND;TZID=Asia/Riyadh:20261212T052100
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T114500
+DTEND;TZID=Asia/Riyadh:20261212T120000
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T144000
+DTEND;TZID=Asia/Riyadh:20261212T145500
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T165900
+DTEND;TZID=Asia/Riyadh:20261212T171400
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261212T182900
+DTEND;TZID=Asia/Riyadh:20261212T184400
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T050700
+DTEND;TZID=Asia/Riyadh:20261213T052200
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T114600
+DTEND;TZID=Asia/Riyadh:20261213T120100
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T144000
+DTEND;TZID=Asia/Riyadh:20261213T145500
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T165900
+DTEND;TZID=Asia/Riyadh:20261213T171400
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261213T182900
+DTEND;TZID=Asia/Riyadh:20261213T184400
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T050700
+DTEND;TZID=Asia/Riyadh:20261214T052200
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T114600
+DTEND;TZID=Asia/Riyadh:20261214T120100
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T144100
+DTEND;TZID=Asia/Riyadh:20261214T145600
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T170000
+DTEND;TZID=Asia/Riyadh:20261214T171500
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261214T183000
+DTEND;TZID=Asia/Riyadh:20261214T184500
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T050800
+DTEND;TZID=Asia/Riyadh:20261215T052300
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T114700
+DTEND;TZID=Asia/Riyadh:20261215T120200
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T144100
+DTEND;TZID=Asia/Riyadh:20261215T145600
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T170000
+DTEND;TZID=Asia/Riyadh:20261215T171500
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261215T183000
+DTEND;TZID=Asia/Riyadh:20261215T184500
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T050900
+DTEND;TZID=Asia/Riyadh:20261216T052400
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T114700
+DTEND;TZID=Asia/Riyadh:20261216T120200
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T144100
+DTEND;TZID=Asia/Riyadh:20261216T145600
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T170000
+DTEND;TZID=Asia/Riyadh:20261216T171500
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261216T183000
+DTEND;TZID=Asia/Riyadh:20261216T184500
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T050900
+DTEND;TZID=Asia/Riyadh:20261217T052400
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T114800
+DTEND;TZID=Asia/Riyadh:20261217T120300
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T144200
+DTEND;TZID=Asia/Riyadh:20261217T145700
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T170100
+DTEND;TZID=Asia/Riyadh:20261217T171600
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261217T183100
+DTEND;TZID=Asia/Riyadh:20261217T184600
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T051000
+DTEND;TZID=Asia/Riyadh:20261218T052500
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T114800
+DTEND;TZID=Asia/Riyadh:20261218T120300
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T144200
+DTEND;TZID=Asia/Riyadh:20261218T145700
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T170100
+DTEND;TZID=Asia/Riyadh:20261218T171600
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261218T183100
+DTEND;TZID=Asia/Riyadh:20261218T184600
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T051000
+DTEND;TZID=Asia/Riyadh:20261219T052500
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T114900
+DTEND;TZID=Asia/Riyadh:20261219T120400
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T144300
+DTEND;TZID=Asia/Riyadh:20261219T145800
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T170200
+DTEND;TZID=Asia/Riyadh:20261219T171700
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261219T183200
+DTEND;TZID=Asia/Riyadh:20261219T184700
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T051100
+DTEND;TZID=Asia/Riyadh:20261220T052600
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T114900
+DTEND;TZID=Asia/Riyadh:20261220T120400
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T144300
+DTEND;TZID=Asia/Riyadh:20261220T145800
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T170200
+DTEND;TZID=Asia/Riyadh:20261220T171700
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261220T183200
+DTEND;TZID=Asia/Riyadh:20261220T184700
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T051100
+DTEND;TZID=Asia/Riyadh:20261221T052600
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T115000
+DTEND;TZID=Asia/Riyadh:20261221T120500
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T144400
+DTEND;TZID=Asia/Riyadh:20261221T145900
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T170300
+DTEND;TZID=Asia/Riyadh:20261221T171800
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261221T183300
+DTEND;TZID=Asia/Riyadh:20261221T184800
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T051200
+DTEND;TZID=Asia/Riyadh:20261222T052700
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T115000
+DTEND;TZID=Asia/Riyadh:20261222T120500
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T144400
+DTEND;TZID=Asia/Riyadh:20261222T145900
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T170300
+DTEND;TZID=Asia/Riyadh:20261222T171800
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261222T183300
+DTEND;TZID=Asia/Riyadh:20261222T184800
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T051200
+DTEND;TZID=Asia/Riyadh:20261223T052700
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T115100
+DTEND;TZID=Asia/Riyadh:20261223T120600
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T144500
+DTEND;TZID=Asia/Riyadh:20261223T150000
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T170400
+DTEND;TZID=Asia/Riyadh:20261223T171900
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261223T183400
+DTEND;TZID=Asia/Riyadh:20261223T184900
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T051300
+DTEND;TZID=Asia/Riyadh:20261224T052800
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T115100
+DTEND;TZID=Asia/Riyadh:20261224T120600
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T144500
+DTEND;TZID=Asia/Riyadh:20261224T150000
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T170400
+DTEND;TZID=Asia/Riyadh:20261224T171900
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261224T183400
+DTEND;TZID=Asia/Riyadh:20261224T184900
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T051300
+DTEND;TZID=Asia/Riyadh:20261225T052800
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T115200
+DTEND;TZID=Asia/Riyadh:20261225T120700
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T144600
+DTEND;TZID=Asia/Riyadh:20261225T150100
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T170500
+DTEND;TZID=Asia/Riyadh:20261225T172000
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261225T183500
+DTEND;TZID=Asia/Riyadh:20261225T185000
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T051400
+DTEND;TZID=Asia/Riyadh:20261226T052900
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T115200
+DTEND;TZID=Asia/Riyadh:20261226T120700
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T144600
+DTEND;TZID=Asia/Riyadh:20261226T150100
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T170500
+DTEND;TZID=Asia/Riyadh:20261226T172000
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261226T183500
+DTEND;TZID=Asia/Riyadh:20261226T185000
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T051400
+DTEND;TZID=Asia/Riyadh:20261227T052900
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T115300
+DTEND;TZID=Asia/Riyadh:20261227T120800
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T144700
+DTEND;TZID=Asia/Riyadh:20261227T150200
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T170600
+DTEND;TZID=Asia/Riyadh:20261227T172100
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261227T183600
+DTEND;TZID=Asia/Riyadh:20261227T185100
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T051400
+DTEND;TZID=Asia/Riyadh:20261228T052900
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T115300
+DTEND;TZID=Asia/Riyadh:20261228T120800
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T144800
+DTEND;TZID=Asia/Riyadh:20261228T150300
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T170700
+DTEND;TZID=Asia/Riyadh:20261228T172200
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261228T183700
+DTEND;TZID=Asia/Riyadh:20261228T185200
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T051500
+DTEND;TZID=Asia/Riyadh:20261229T053000
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T115400
+DTEND;TZID=Asia/Riyadh:20261229T120900
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T144800
+DTEND;TZID=Asia/Riyadh:20261229T150300
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T170700
+DTEND;TZID=Asia/Riyadh:20261229T172200
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261229T183700
+DTEND;TZID=Asia/Riyadh:20261229T185200
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T051500
+DTEND;TZID=Asia/Riyadh:20261230T053000
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T115400
+DTEND;TZID=Asia/Riyadh:20261230T120900
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T144900
+DTEND;TZID=Asia/Riyadh:20261230T150400
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T170800
+DTEND;TZID=Asia/Riyadh:20261230T172300
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261230T183800
+DTEND;TZID=Asia/Riyadh:20261230T185300
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T051600
+DTEND;TZID=Asia/Riyadh:20261231T053100
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T115500
+DTEND;TZID=Asia/Riyadh:20261231T121000
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T144900
+DTEND;TZID=Asia/Riyadh:20261231T150400
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T170900
+DTEND;TZID=Asia/Riyadh:20261231T172400
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20261231T183900
+DTEND;TZID=Asia/Riyadh:20261231T185400
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T051600
+DTEND;TZID=Asia/Riyadh:20270101T053100
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T115500
+DTEND;TZID=Asia/Riyadh:20270101T121000
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T145000
+DTEND;TZID=Asia/Riyadh:20270101T150500
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T170900
+DTEND;TZID=Asia/Riyadh:20270101T172400
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270101T183900
+DTEND;TZID=Asia/Riyadh:20270101T185400
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T051600
+DTEND;TZID=Asia/Riyadh:20270102T053100
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T115600
+DTEND;TZID=Asia/Riyadh:20270102T121100
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T145100
+DTEND;TZID=Asia/Riyadh:20270102T150600
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T171000
+DTEND;TZID=Asia/Riyadh:20270102T172500
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270102T184000
+DTEND;TZID=Asia/Riyadh:20270102T185500
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T051700
+DTEND;TZID=Asia/Riyadh:20270103T053200
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T115600
+DTEND;TZID=Asia/Riyadh:20270103T121100
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T145100
+DTEND;TZID=Asia/Riyadh:20270103T150600
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T171100
+DTEND;TZID=Asia/Riyadh:20270103T172600
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270103T184100
+DTEND;TZID=Asia/Riyadh:20270103T185600
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T051700
+DTEND;TZID=Asia/Riyadh:20270104T053200
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T115600
+DTEND;TZID=Asia/Riyadh:20270104T121100
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T145200
+DTEND;TZID=Asia/Riyadh:20270104T150700
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T171100
+DTEND;TZID=Asia/Riyadh:20270104T172600
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270104T184100
+DTEND;TZID=Asia/Riyadh:20270104T185600
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T051700
+DTEND;TZID=Asia/Riyadh:20270105T053200
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T115700
+DTEND;TZID=Asia/Riyadh:20270105T121200
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T145300
+DTEND;TZID=Asia/Riyadh:20270105T150800
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T171200
+DTEND;TZID=Asia/Riyadh:20270105T172700
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270105T184200
+DTEND;TZID=Asia/Riyadh:20270105T185700
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T051700
+DTEND;TZID=Asia/Riyadh:20270106T053200
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T115700
+DTEND;TZID=Asia/Riyadh:20270106T121200
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T145300
+DTEND;TZID=Asia/Riyadh:20270106T150800
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T171300
+DTEND;TZID=Asia/Riyadh:20270106T172800
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270106T184300
+DTEND;TZID=Asia/Riyadh:20270106T185800
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T051800
+DTEND;TZID=Asia/Riyadh:20270107T053300
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T115800
+DTEND;TZID=Asia/Riyadh:20270107T121300
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T145400
+DTEND;TZID=Asia/Riyadh:20270107T150900
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T171300
+DTEND;TZID=Asia/Riyadh:20270107T172800
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270107T184300
+DTEND;TZID=Asia/Riyadh:20270107T185800
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-fajr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T051800
+DTEND;TZID=Asia/Riyadh:20270108T053300
+SUMMARY:الفجر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-dhuhr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T115800
+DTEND;TZID=Asia/Riyadh:20270108T121300
+SUMMARY:الظهر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-asr-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T145500
+DTEND;TZID=Asia/Riyadh:20270108T151000
+SUMMARY:العصر — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-maghrib-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T171400
+DTEND;TZID=Asia/Riyadh:20270108T172900
+SUMMARY:المغرب — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108-isha-um-ghour@prayertimessaudi.com
+DTSTAMP:20261210T184847Z
+DTSTART;TZID=Asia/Riyadh:20270108T184400
+DTEND;TZID=Asia/Riyadh:20270108T185900
+SUMMARY:العشاء — أم غور
+LOCATION:أم غور, السعودية
+DESCRIPTION:مواقيت أم القرى — https://prayertimessaudi.com
+ /prayer-times-um-ghour.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
