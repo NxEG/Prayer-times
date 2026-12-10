@@ -107,6 +107,31 @@ def render(hp, pp):
                    check=True, capture_output=True, timeout=180)
 
 
+def ics_window():
+    """First and last day the published .ics calendars actually cover, read from the files.
+
+    The copy on this page must describe the file a visitor downloads, so the dates come
+    from the .ics itself and not from a number written into the template.
+    """
+    import glob
+    for path in sorted(glob.glob(os.path.join(ROOT, "downloads", "prayer-times-*.ics"))):
+        try:
+            raw = open(path, encoding="utf-8").read()
+        except OSError:
+            continue
+        days = re.findall(r"^DTSTART;TZID=Asia/Riyadh:(\d{8})T", raw, re.M)
+        if not days:
+            continue
+        f = datetime.date(int(days[0][:4]), int(days[0][4:6]), int(days[0][6:]))
+        l = datetime.date(int(days[-1][:4]), int(days[-1][4:6]), int(days[-1][6:]))
+        return f, l, (l - f).days + 1
+    return None
+
+
+def long_ar(d):
+    return f"{ar(d.day)} {MONTHS[d.month - 1]} {ar(d.year)}"
+
+
 def index_page(cities):
     head = open(os.path.join(ROOT, "scripts", "_shell_head.html"), encoding="utf-8").read()
     foot = open(os.path.join(ROOT, "scripts", "_shell_foot.html"), encoding="utf-8").read()
@@ -127,6 +152,11 @@ def index_page(cities):
            "isPartOf": {"@type": "WebSite", "name": "مواقيت الصلاة في السعودية", "url": SITE + "/"}}]
     head = head.replace("</head>", "".join(
         f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld) + "</head>")
+    win = ics_window()
+    if win:
+        win_from, win_to, win_days = long_ar(win[0]), long_ar(win[1]), win[2]
+    else:
+        win_from, win_to, win_days = long_ar(TODAY), long_ar(TODAY), 0
     rows = "".join(
         f'<tr><td><a href="/prayer-times-{s}.html">{META[s]["name"]}</a></td><td>{META[s]["region"]}</td>'
         f'<td><a href="/downloads/prayer-times-{TAG}-{s}.pdf" download>PDF</a></td>'
@@ -146,7 +176,8 @@ def index_page(cities):
 <section>
 <h2>أضف المواقيت لتقويمك</h2>
 <p>ملف <code>.ics</code> لكل مدينة: نزّله وافتحه، هيتضاف لتقويم جوجل أو تقويم آبل، وفيه الفجر والظهر والعصر والمغرب
-والعشاء كل يوم لمدة ٣٠ يوم من تاريخ النهاردة. الملف بيتجدد مع تحديث الموقع، فلو خلصت مدته نزّله تاني.</p>
+والعشاء كل يوم من {win_from} لـ{win_to} ({ar(win_days)} يوم). الملف بيتجدد أول كل شهر مع تحديث الموقع،
+فلو خلصت مدته نزّله تاني.</p>
 <h2>إيه اللي جوه الملف</h2>
 <p>الملف صفحة واحدة فيها {ar(len(DAYS))} صف، صف لكل يوم في الشهر، وسبع أعمدة: الفجر، الشروق، الظهر، العصر، المغرب،
 العشاء، واليوم. مفيش زخرفة ولا صور، لأن الملف معمول للطباعة على ورق أبيض عادي وتعليقه في البيت أو المسجد.</p>

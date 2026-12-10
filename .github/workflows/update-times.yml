@@ -32,8 +32,8 @@ jobs:
       - name: Roll the sunrise page, the monthly PDFs and the .ics calendars
         run: |
           python scripts/build_sunrise.py
-          python scripts/build_monthly_pdf.py
           python scripts/build_ics.py
+          python scripts/build_monthly_pdf.py
       - name: Stamp sitemap lastmod for the pages this job owns
         run: |
           python - <<'PY'
