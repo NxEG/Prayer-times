@@ -23,9 +23,18 @@ _hm = _ns["_hm"]
 SITE = "https://prayertimessaudi.com"
 
 
+RIYADH = datetime.timezone(datetime.timedelta(hours=3))
+
+
 def _today():
+    """Today in Asia/Riyadh, never the runner's UTC date.
+
+    GitHub's runner is UTC, so between 21:00 and 24:00 UTC it is already the next
+    day in Riyadh; date.today() there built yesterday's pages while the sitemap
+    stamp wrote Riyadh's date. BUILD_TODAY still overrides for tests.
+    """
     v = os.environ.get("BUILD_TODAY")
-    return datetime.date.fromisoformat(v) if v else datetime.date.today()
+    return datetime.date.fromisoformat(v) if v else datetime.datetime.now(RIYADH).date()
 
 
 def _end_of_next_month(d):
@@ -96,7 +105,7 @@ def covers(path, start, end):
         return False
     days = [datetime.date(int(m[0:4]), int(m[4:6]), int(m[6:8]))
             for m in re.findall(r"^DTSTART;TZID=Asia/Riyadh:(\d{8})T", raw, re.M)]
-    return bool(days) and min(days) <= start and max(days) >= end
+    return bool(days) and min(days) == start and max(days) >= end
 
 
 def main():

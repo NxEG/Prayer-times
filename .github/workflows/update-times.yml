@@ -31,6 +31,10 @@ jobs:
       # daily (it carries today's row), the PDFs once a month, the .ics once a month.
       - name: Roll the sunrise page, the monthly PDFs and the .ics calendars
         run: |
+          # The runner's clock is UTC; every date these builders write must be Riyadh's,
+          # or a run at 00:30 Riyadh (21:30 UTC) rebuilds yesterday's page under today's date.
+          export BUILD_TODAY=$(TZ=Asia/Riyadh date +%F)
+          echo "building for $BUILD_TODAY (Asia/Riyadh)"
           python scripts/build_sunrise.py
           python scripts/build_ics.py
           python scripts/build_monthly_pdf.py

@@ -26,9 +26,18 @@ SITE = "https://prayertimessaudi.com"
 MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو",
           "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+RIYADH = datetime.timezone(datetime.timedelta(hours=3))
+
+
 def _today():
+    """Today in Asia/Riyadh, never the runner's UTC date.
+
+    GitHub's runner is UTC, so between 21:00 and 24:00 UTC it is already the next
+    day in Riyadh; date.today() there built yesterday's pages while the sitemap
+    stamp wrote Riyadh's date. BUILD_TODAY still overrides for tests.
+    """
     v = os.environ.get("BUILD_TODAY")
-    return datetime.date.fromisoformat(v) if v else datetime.date.today()
+    return datetime.date.fromisoformat(v) if v else datetime.datetime.now(RIYADH).date()
 
 
 TODAY = _today()
@@ -176,8 +185,8 @@ def index_page(cities):
 <section>
 <h2>أضف المواقيت لتقويمك</h2>
 <p>ملف <code>.ics</code> لكل مدينة: نزّله وافتحه، هيتضاف لتقويم جوجل أو تقويم آبل، وفيه الفجر والظهر والعصر والمغرب
-والعشاء كل يوم من {win_from} لـ{win_to} ({ar(win_days)} يوم). الملف بيتجدد أول كل شهر مع تحديث الموقع،
-فلو خلصت مدته نزّله تاني.</p>
+والعشاء كل يوم من {win_from} لـ{win_to} ({ar(win_days)} يوم). الملف بيتجدد كل يوم مع تحديث الموقع،
+وآخره دايمًا آخر الشهر اللي بعد الشهر الحالي، فممكن تنزّله في أي وقت وتبقى نسختك هي الأخيرة.</p>
 <h2>إيه اللي جوه الملف</h2>
 <p>الملف صفحة واحدة فيها {ar(len(DAYS))} صف، صف لكل يوم في الشهر، وسبع أعمدة: الفجر، الشروق، الظهر، العصر، المغرب،
 العشاء، واليوم. مفيش زخرفة ولا صور، لأن الملف معمول للطباعة على ورق أبيض عادي وتعليقه في البيت أو المسجد.</p>
