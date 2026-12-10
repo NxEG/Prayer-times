@@ -28,7 +28,7 @@ CITIES = ["riyadh", "jeddah", "mecca", "al-madina", "dammam", "khobar",
 MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو",
           "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
-TODAY = datetime.date(2026, 12, 10)
+TODAY = datetime.date.today()
 MONTH = (TODAY.year, TODAY.month)
 
 
@@ -90,7 +90,7 @@ def page(rows_by_city):
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": title, "inLanguage": "ar",
-         "description": desc, "url": url, "datePublished": "2026-12-10", "dateModified": "2026-12-10",
+         "description": desc, "url": url, "datePublished": "2026-12-10", "dateModified": TODAY.isoformat(),
          "author": {"@type": "Organization", "name": "مواقيت الصلاة في السعودية"},
          "publisher": {"@type": "Organization", "name": "مواقيت الصلاة في السعودية"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -129,7 +129,7 @@ def page(rows_by_city):
 <article>
 <nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="{SITE}/">الرئيسية</a></li><li aria-current="page">وقت الشروق</li></ol></nav>
 <h1>وقت الشروق في المدن السعودية</h1>
-<p class="date-line">آخر تحديث: <time datetime="2026-12-10">2026-12-10</time></p>
+<p class="date-line">آخر تحديث: <time datetime="{TODAY.isoformat()}">{ar(TODAY.day)} {MONTHS[TODAY.month-1]} {ar(TODAY.year)}</time></p>
 <p class="lead">وقت الشروق هو اللحظة اللي بيطلع فيها قرص الشمس، وبينتهي عندها وقت صلاة الفجر. الصفحة دي فيها شروق
 {today_row('riyadh')} في الرياض النهاردة، وشروق ١١ مدينة تانية، وجدول شهر {MONTHS[MONTH[1]-1]} كامل لكل مدينة
 بطريقة أم القرى، مع طول النهار وملف PDF تقدر تطبعه.</p>
