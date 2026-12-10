@@ -431,8 +431,8 @@ def page(slug, f):
 <section class="tool" id="download">
 <h2>حمّل الإمساكية PDF</h2>
 <p>{DOWNLOAD_BLURB[slug]}</p>
-<p><a class="btn" href="{a4}" download>تحميل نسخة A4 للطباعة</a>
-<a class="btn" href="{mob}" download>تحميل نسخة الموبايل</a></p>
+<p><a class="tb-btn" href="{a4}" download>تحميل نسخة A4 للطباعة</a>
+<a class="tb-btn" href="{mob}" download>تحميل نسخة الموبايل</a></p>
 </section>
 
 <section>
@@ -491,7 +491,7 @@ def main():
         html = page(slug, f)
         with open(os.path.join(ROOT, f"ramadan-imsakiya-{slug}.html"), "w", encoding="utf-8") as fh:
             fh.write(html)
-        for variant, suffix in (("a4", "a4"), ("mobile", "mobile")):
+        for variant, suffix in (() if os.environ.get("SKIP_PDF") else (("a4", "a4"), ("mobile", "mobile"))):
             hp = os.path.join(tmp, f"{slug}-{suffix}.html")
             with open(hp, "w", encoding="utf-8") as fh:
                 fh.write(pdf_html(slug, f, variant))
