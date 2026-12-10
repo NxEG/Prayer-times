@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Rolling 30-day prayer-time calendar (.ics) for every city.
+"""Prayer-time calendar (.ics) for every city.
 
 Run: python3 scripts/build_ics.py
-One VEVENT per prayer per day, all-day-free timed events in Asia/Riyadh.
-The window starts today and runs 30 days, so a monthly rerun keeps it fresh.
+One VEVENT per prayer per day, timed events in Asia/Riyadh.
+The window runs from today to the end of NEXT month, so a subscriber's calendar
+never lapses; the file is only rewritten when that window no longer covers it
+(roughly once a month), which keeps the git history small.
 """
 import datetime
 import os
@@ -19,8 +21,22 @@ _times = _ns["_times"]
 _hm = _ns["_hm"]
 
 SITE = "https://prayertimessaudi.com"
-START = datetime.date.today()
-DAYS = 30
+
+
+def _today():
+    v = os.environ.get("BUILD_TODAY")
+    return datetime.date.fromisoformat(v) if v else datetime.date.today()
+
+
+def _end_of_next_month(d):
+    y, m = (d.year + 1, 1) if d.month == 12 else (d.year, d.month + 1)
+    ny, nm = (y + 1, 1) if m == 12 else (y, m + 1)
+    return datetime.date(ny, nm, 1) - datetime.timedelta(days=1)
+
+
+START = _today()
+END = _end_of_next_month(START)
+DAYS = (END - START).days + 1
 STAMP = datetime.datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
 NAMES = [("fajr", "الفجر"), ("dhuhr", "الظهر"), ("asr", "العصر"),
          ("maghrib", "المغرب"), ("isha", "العشاء")]
@@ -72,15 +88,30 @@ def build(slug):
     return "\r\n".join(fold(x) for x in lines) + "\r\n"
 
 
+def covers(path, start, end):
+    """True when an existing .ics already spans [start, end]."""
+    try:
+        raw = open(path, encoding="utf-8").read()
+    except OSError:
+        return False
+    days = [datetime.date(int(m[0:4]), int(m[4:6]), int(m[6:8]))
+            for m in re.findall(r"^DTSTART;TZID=Asia/Riyadh:(\d{8})T", raw, re.M)]
+    return bool(days) and min(days) <= start and max(days) >= end
+
+
 def main():
     dl = os.path.join(ROOT, "downloads")
     os.makedirs(dl, exist_ok=True)
-    n = 0
+    n = skipped = 0
     for slug in META:
-        with open(os.path.join(dl, f"prayer-times-{slug}.ics"), "w", encoding="utf-8", newline="") as fh:
+        path = os.path.join(dl, f"prayer-times-{slug}.ics")
+        if covers(path, START, END):
+            skipped += 1
+            continue
+        with open(path, "w", encoding="utf-8", newline="") as fh:
             fh.write(build(slug))
         n += 1
-    print("ics files", n)
+    print(f"ics written {n} skipped {skipped} window {START}..{END} ({DAYS} days)")
 
 
 if __name__ == "__main__":

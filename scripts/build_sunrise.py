@@ -28,7 +28,12 @@ CITIES = ["riyadh", "jeddah", "mecca", "al-madina", "dammam", "khobar",
 MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو",
           "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
-TODAY = datetime.date.today()
+def _today():
+    v = os.environ.get("BUILD_TODAY")
+    return datetime.date.fromisoformat(v) if v else datetime.date.today()
+
+
+TODAY = _today()
 MONTH = (TODAY.year, TODAY.month)
 
 
@@ -222,6 +227,8 @@ def main():
         with open(hp, "w", encoding="utf-8") as fh:
             fh.write(pdf_html(s, rows[s]))
         pp = os.path.join(ROOT, "downloads", f"sunrise-{MONTH[0]}-{MONTH[1]:02d}-{s}-a4.pdf")
+        if os.path.exists(pp) and os.path.getsize(pp) > 40000:
+            continue
         render(hp, pp)
         print(f"{s:16s} {os.path.getsize(pp)//1024} KB")
 

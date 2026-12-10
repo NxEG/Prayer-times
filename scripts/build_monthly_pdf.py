@@ -26,7 +26,12 @@ SITE = "https://prayertimessaudi.com"
 MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو",
           "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
-TODAY = datetime.date.today()
+def _today():
+    v = os.environ.get("BUILD_TODAY")
+    return datetime.date.fromisoformat(v) if v else datetime.date.today()
+
+
+TODAY = _today()
 Y, M = TODAY.year, TODAY.month
 TAG = f"{Y}-{M:02d}"
 
@@ -118,6 +123,7 @@ def index_page(cities):
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
            "inLanguage": "ar", "url": url, "description": desc,
+           "datePublished": "2026-12-10", "dateModified": TODAY.isoformat(),
            "isPartOf": {"@type": "WebSite", "name": "مواقيت الصلاة في السعودية", "url": SITE + "/"}}]
     head = head.replace("</head>", "".join(
         f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld) + "</head>")

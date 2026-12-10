@@ -24,6 +24,16 @@ jobs:
           python-version: "3.12"
       - name: Refresh today's times, month table, descriptions and FAQs
         run: python scripts/update_times.py
+      # The nightly refresh used to stop at update_times.py, so the sunrise page kept
+      # yesterday's date, the .ics calendars ran out and the monthly PDFs stayed on
+      # the old month. All three builders are idempotent and skip work that is still
+      # current, so running them on every fire is cheap: the sunrise page is rewritten
+      # daily (it carries today's row), the PDFs once a month, the .ics once a month.
+      - name: Roll the sunrise page, the monthly PDFs and the .ics calendars
+        run: |
+          python scripts/build_sunrise.py
+          python scripts/build_monthly_pdf.py
+          python scripts/build_ics.py
       - name: Stamp sitemap lastmod for the pages this job owns
         run: |
           python - <<'PY'
@@ -40,12 +50,19 @@ jobs:
               if not owned.match(loc):
                   return m.group(0)
               return "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (loc, today)
+          # these two are rebuilt by the step above, so this job owns their lastmod too
+          rolling = ("https://prayertimessaudi.com/sunrise-times-saudi-arabia.html",
+                     "https://prayertimessaudi.com/prayer-times-monthly-pdf.html")
+          def stamp_rolling(m):
+              return m.group(0) if m.group(1) not in rolling else \
+                  "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (m.group(1), today)
           for name in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "articles.xml"):
               p = pathlib.Path(name)
               if not p.exists():
                   continue
               s = p.read_text(encoding="utf-8")
-              new = re.sub(r"<url><loc>([^<]*)</loc><lastmod>[0-9-]*</lastmod></url>", stamp, s)
+              new = re.sub(r"<url><loc>([^<]*)</loc><lastmod>[0-9-]*</lastmod></url>", stamp_rolling, s)
+              new = re.sub(r"<url><loc>([^<]*)</loc><lastmod>[0-9-]*</lastmod></url>", stamp, new)
               if new != s:
                   p.write_text(new, encoding="utf-8")
                   print("stamped", name)
