@@ -377,6 +377,99 @@ for slug in META:
         open(p, "w", encoding="utf-8").write(s); dl_fixed += 1
 print("download blocks:", dl_fixed)
 
+# city facts: qibla bearing, month extremes, minute differences vs the nearest cities.
+# Every number is computed from this city's own coordinates and the month's own times.
+_KA = (21.4225, 39.8262)
+_COMPASS = ["الشمال","شمال شمال شرق","الشمال الشرقي","شرق شمال شرق","الشرق","شرق جنوب شرق",
+            "الجنوب الشرقي","جنوب جنوب شرق","الجنوب","جنوب جنوب غرب","الجنوب الغربي","غرب جنوب غرب",
+            "الغرب","غرب شمال غرب","الشمال الغربي","شمال شمال غرب"]
+
+def _qibla(lat, lon):
+    la1, lo1 = _rad(lat), _rad(lon)
+    la2, lo2 = _rad(_KA[0]), _rad(_KA[1])
+    dl = lo2 - lo1
+    y = math.sin(dl)
+    x = math.cos(la1) * math.tan(la2) - math.sin(la1) * math.cos(dl)
+    b = (_deg(math.atan2(y, x)) + 360) % 360
+    return b, _COMPASS[int((b + 11.25) % 360 // 22.5)]
+
+def _dist(a, b):
+    la1, lo1, la2, lo2 = _rad(a[0]), _rad(a[1]), _rad(b[0]), _rad(b[1])
+    h = math.sin((la2-la1)/2)**2 + math.cos(la1)*math.cos(la2)*math.sin((lo2-lo1)/2)**2
+    return 2 * 6371 * math.asin(math.sqrt(h))
+
+def _hm(m):
+    h, mi = divmod(int(m), 60)
+    if h and mi:
+        return "%s و%s" % (_ar(h, "ساعة", "ساعتين", "ساعات", "ساعة"), _ar(mi, "دقيقة", "دقيقتين", "دقائق", "دقيقة"))
+    if h:
+        return _ar(h, "ساعة", "ساعتين", "ساعات", "ساعة")
+    return _ar(mi, "دقيقة", "دقيقتين", "دقائق", "دقيقة")
+
+def facts_block(slug):
+    c = META[slug]; n = c["name"]; days = DATA[slug]["days"]
+    rows = []
+    for d in days:
+        tm = d["timings"]
+        rows.append((int(d["date"]["gregorian"]["day"]), {k: mins(tm[k][:5]) for k in KEYS}))
+    dl = [(day, r["Maghrib"] - r["Sunrise"]) for day, r in rows]
+    lo_d, hi_d = min(dl, key=lambda x: x[1]), max(dl, key=lambda x: x[1])
+    fa = [(day, r["Fajr"]) for day, r in rows]; mg = [(day, r["Maghrib"]) for day, r in rows]
+    fa_lo, fa_hi = min(fa, key=lambda x: x[1]), max(fa, key=lambda x: x[1])
+    mg_lo, mg_hi = min(mg, key=lambda x: x[1]), max(mg, key=lambda x: x[1])
+    bearing, compass = _qibla(c["lat"], c["lon"])
+    near = sorted((( _dist((c["lat"], c["lon"]), (m["lat"], m["lon"])), sl, m) for sl, m in META.items() if sl != slug))[:3]
+    t = DATA[slug]["t"]
+    nrows = []
+    for dist, sl, m in near:
+        mt = DATA[sl]["t"]
+        df = mins(mt["Fajr"]) - mins(t["Fajr"]); dm = mins(mt["Maghrib"]) - mins(t["Maghrib"])
+        def _w(x):
+            if x == 0: return "نفس الدقيقة"
+            return "%s %s" % ("مبكر بـ" if x < 0 else "متأخر بـ",
+                              _ar(abs(x), "دقيقة", "دقيقتين", "دقائق", "دقيقة"))
+        _lnk = ('<a href="/prayer-times-%s.html">%s</a>' % (sl, m["name"])
+                if os.path.exists(os.path.join(ROOT, "prayer-times-%s.html" % sl)) else m["name"])
+        nrows.append('<tr><th scope="row">%s</th><td>%s</td><td>%s</td></tr>' % (_lnk, _w(df), _w(dm)))
+    html = ('<!--FACTS:START--><section id="city-facts"><h2>حقائق مواقيت الصلاة في %s</h2>'
+            '<ul class="facts">'
+            '<li><strong>اتجاه القبلة:</strong> %s درجة من الشمال، أي ناحية %s.</li>'
+            '<li><strong>طول النهار هذا الشهر:</strong> أطول نهار يوم %d %s (%s)، وأقصره يوم %d %s (%s).</li>'
+            '<li><strong>الفجر:</strong> أبكر أذان يوم %d %s الساعة %s، وآخره يوم %d %s الساعة %s.</li>'
+            '<li><strong>المغرب:</strong> أبكر أذان يوم %d %s الساعة %s، وآخره يوم %d %s الساعة %s.</li>'
+            '</ul>'
+            '<h3>فرق المواقيت بين %s وأقرب المدن (اليوم %s)</h3>'
+            '<div class="table-wrap"><table><caption>الفروق بين كل مدينة و%s اليوم حسب تقويم أم القرى</caption>'
+            '<thead><tr><th scope="col">المدينة</th><th scope="col">الفجر</th>'
+            '<th scope="col">المغرب</th></tr></thead><tbody>%s</tbody></table></div>'
+            '<p class="month-note">الأرقام محسوبة من إحداثيات كل مدينة على تقويم أم القرى، والفروق بتتغيّر شوية على مدار السنة.</p>'
+            '</section><!--FACTS:END-->') % (
+        n, ("%.1f" % bearing), compass,
+        hi_d[0], ARM[TODAY.month-1], _hm(hi_d[1]), lo_d[0], ARM[TODAY.month-1], _hm(lo_d[1]),
+        fa_lo[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(fa_lo[1], 60)),
+        fa_hi[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(fa_hi[1], 60)),
+        mg_lo[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(mg_lo[1], 60)),
+        mg_hi[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(mg_hi[1], 60)),
+        n, greg, n, "".join(nrows))
+    return html
+
+facts_fixed = 0
+for slug in META:
+    p = os.path.join(ROOT, "prayer-times-%s.html" % slug)
+    if not os.path.exists(p):
+        continue
+    s = open(p, encoding="utf-8").read(); orig = s
+    html = facts_block(slug)
+    if "<!--FACTS:START-->" in s:
+        s = re.sub(r"<!--FACTS:START-->.*?<!--FACTS:END-->", lambda m: html, s, flags=re.S)
+    else:
+        m = re.search(r'<section id="mosques">', s) or re.search(r'<section id="about-city">', s)
+        if m:
+            s = s[:m.start()] + html + s[m.start():]
+    if s != orig:
+        open(p, "w", encoding="utf-8").write(s); facts_fixed += 1
+print("facts blocks:", facts_fixed)
+
 # homepage: hero Riyadh card, maghrib line, TOP table
 hp = os.path.join(ROOT, "index.html")
 s = open(hp, encoding="utf-8").read()
