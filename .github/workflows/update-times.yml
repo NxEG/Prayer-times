@@ -59,8 +59,9 @@ jobs:
                   return m.group(0)
               return "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (loc, today)
           # these two are rebuilt by the step above, so this job owns their lastmod too
-          rolling = ("https://prayertimessaudi.com/sunrise-times-saudi-arabia.html",
-                     "https://prayertimessaudi.com/prayer-times-monthly-pdf.html")
+          # the sunrise page really does change every day; the monthly PDF page is dated by
+          # its own build record and its lastmod is written by build_monthly_pdf.py
+          rolling = ("https://prayertimessaudi.com/sunrise-times-saudi-arabia.html",)
           def stamp_rolling(m):
               return m.group(0) if m.group(1) not in rolling else \
                   "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (m.group(1), today)

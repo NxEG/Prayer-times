@@ -227,8 +227,18 @@ def main():
             with open(hp, "w", encoding="utf-8") as fh:
                 fh.write(pdf_html(s, rows))
             render(hp, pp)
+    html = index_page(cities)
     with open(os.path.join(ROOT, "prayer-times-monthly-pdf.html"), "w", encoding="utf-8") as fh:
-        fh.write(index_page(cities))
+        fh.write(html)
+    # keep the sitemap entry in step with the page's own dateModified, never with today
+    sx = os.path.join(ROOT, "articles.xml")
+    built = built_date()
+    if os.path.exists(sx):
+        x = open(sx, encoding="utf-8").read()
+        nx = re.sub(r'(<loc>%s/prayer-times-monthly-pdf\.html</loc><lastmod>)[0-9-]*' % SITE, lambda m: m.group(1) + built, x)
+        if nx != x:
+            open(sx, "w", encoding="utf-8").write(nx)
+            print("articles.xml lastmod for the monthly page ->", built)
     print("cities", len(cities), "tag", TAG)
 
 
