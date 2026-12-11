@@ -106,7 +106,7 @@ def pdf_html(slug, rows):
 <div class="gold">{MONTHS[M-1]} {ar(Y)} · تقويم أم القرى · العشاء = المغرب + 90 دقيقة</div></div>
 <table><thead><tr><th>اليوم</th><th>الفجر</th><th>الشروق</th><th>الظهر</th><th>العصر</th><th>المغرب</th><th>العشاء</th></tr></thead>
 <tbody>{body}</tbody></table>
-<div class="foot"><div>الأوقات بتوقيت السعودية وبتقويم أم القرى، ويُحسب العصر على ظل المثل وقد يفرق دقيقة عن بعض التقاويم.</div>
+<div class="foot"><div>الأوقات بتوقيت السعودية وحسب تقويم أم القرى، ويُحسب العصر على ظل المثل، وقد تختلف دقيقة عن بعض التقاويم.</div>
 <div class="url">prayertimessaudi.com</div></div></div></body></html>"""
 
 
