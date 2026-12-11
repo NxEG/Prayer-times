@@ -27,7 +27,7 @@ CITIES = ["riyadh", "jeddah", "mecca", "al-madina", "dammam", "khobar",
           "tabuk", "abha", "buraydah", "khamis-mushayt", "hail", "najran"]
 MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو",
           "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
-AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+AR = str.maketrans("0123456789", "0123456789")
 RIYADH = datetime.timezone(datetime.timedelta(hours=3))
 
 
@@ -47,7 +47,8 @@ MONTH = (TODAY.year, TODAY.month)
 
 
 def ar(x):
-    return str(x).translate(AR)
+    # Western numerals, matching every other page on the site
+    return str(x)
 
 
 def h24(t):
@@ -90,7 +91,7 @@ def page(rows_by_city):
     foot = open(os.path.join(ROOT, "scripts", "_shell_foot.html"), encoding="utf-8").read()
     url = f"{SITE}/sunrise-times-saudi-arabia.html"
     title = "وقت الشروق في المدن السعودية: جدول الشهر كامل لكل مدينة"
-    desc = ("وقت الشروق في ١٢ مدينة سعودية اليوم، وجدول شروق شهر ديسمبر ٢٠٢٦ كامل لكل مدينة "
+    desc = ("وقت الشروق في 12 مدينة سعودية اليوم، وجدول شروق شهر ديسمبر 2026 كامل لكل مدينة "
             "بطريقة أم القرى، مع طول النهار وملف PDF للطباعة.")
     head = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">',
@@ -101,6 +102,7 @@ def page(rows_by_city):
     head = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{desc}">', head, count=1)
     head = re.sub(r'<meta name="twitter:title" content=".*?">', f'<meta name="twitter:title" content="{title}">', head, count=1)
     head = re.sub(r'<meta name="twitter:description" content=".*?">', f'<meta name="twitter:description" content="{desc}">', head, count=1)
+    head = head.replace('assets/og-default.png', 'assets/og-sunrise-saudi.png')
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": title, "inLanguage": "ar",
@@ -112,11 +114,11 @@ def page(rows_by_city):
             {"@type": "ListItem", "position": 2, "name": "وقت الشروق", "item": url}]},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": "وقت الشروق في الرياض اليوم؟",
-             "acceptedAnswer": {"@type": "Answer", "text": f"شروق الرياض اليوم {today_row('riyadh')} بتوقيت السعودية، والجدول في الصفحة فيه الشهر كامل."}},
-            {"@type": "Question", "name": "إيه الفرق بين وقت الشروق ووقت الفجر؟",
-             "acceptedAnswer": {"@type": "Answer", "text": "الفجر هو بداية الإمساك، والشروق هو طلوع قرص الشمس ونهاية وقت صلاة الفجر. الفرق بينهم في الرياض حوالي ساعة و٢٠ دقيقة في ديسمبر."}},
-            {"@type": "Question", "name": "طول النهار في ديسمبر بيتغير إزاي؟",
-             "acceptedAnswer": {"@type": "Answer", "text": "النهار بيقصر من أول ديسمبر لحد ٢١ ديسمبر، وبعدها يبدأ يطول تاني. الجدول في الصفحة فيه طول النهار لكل يوم."}}]},
+             "acceptedAnswer": {"@type": "Answer", "text": f"شروق الرياض اليوم {today_row('riyadh')} بتوقيت السعودية، ويتضمن الجدول في الصفحة الشهر كاملًا."}},
+            {"@type": "Question", "name": "ما الفرق بين وقت الشروق ووقت الفجر؟",
+             "acceptedAnswer": {"@type": "Answer", "text": "الفجر هو بداية الإمساك، والشروق هو طلوع قرص الشمس ونهاية وقت صلاة الفجر. ويبلغ الفاصل بينهما في الرياض نحو ساعة وعشرين دقيقة خلال ديسمبر."}},
+            {"@type": "Question", "name": "كيف يتغير طول النهار في ديسمبر؟",
+             "acceptedAnswer": {"@type": "Answer", "text": "يقصر النهار من أول ديسمبر حتى 21 ديسمبر، ثم يبدأ في الطول مرة أخرى. ويتضمن الجدول في الصفحة طول النهار لكل يوم."}}]},
     ]
     head = head.replace("</head>", "".join(
         f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld) + "</head>")
@@ -131,8 +133,8 @@ def page(rows_by_city):
             f'<tr><td>{ar(r["d"].day)}</td><td>{r["sunrise"]}</td><td>{r["day"]}</td></tr>' for r in rows)
         sections.append(f"""<section id="{s}">
 <h2>وقت الشروق في {META[s]['name']} — {MONTHS[MONTH[1]-1]} {ar(MONTH[0])}</h2>
-<p>شروق {META[s]['name']} اليوم {today_row(s)}. الجدول تحت فيه شروق كل يوم في الشهر وطول النهار،
-و<a href="/downloads/sunrise-{MONTH[0]}-{MONTH[1]:02d}-{s}-a4.pdf" download>ملف PDF للطباعة</a>.</p>
+<p>وقت شروق {META[s]['name']} اليوم {today_row(s)}. ويتضمن الجدول أدناه شروق كل يوم في الشهر وطول النهار،
+مع <a href="/downloads/sunrise-{MONTH[0]}-{MONTH[1]:02d}-{s}-a4.pdf" download>ملف PDF للطباعة</a>.</p>
 <div class="table-wrap"><table>
 <caption>وقت الشروق وطول النهار في {META[s]['name']} — {MONTHS[MONTH[1]-1]} {ar(MONTH[0])}</caption>
 <thead><tr><th>اليوم</th><th>الشروق</th><th>طول النهار</th></tr></thead>
@@ -144,12 +146,12 @@ def page(rows_by_city):
 <nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="{SITE}/">الرئيسية</a></li><li aria-current="page">وقت الشروق</li></ol></nav>
 <h1>وقت الشروق في المدن السعودية</h1>
 <p class="date-line">آخر تحديث: <time datetime="{TODAY.isoformat()}">{ar(TODAY.day)} {MONTHS[TODAY.month-1]} {ar(TODAY.year)}</time></p>
-<p class="lead">وقت الشروق هو اللحظة اللي بيطلع فيها قرص الشمس، وبينتهي عندها وقت صلاة الفجر. الصفحة دي فيها شروق
-{today_row('riyadh')} في الرياض النهاردة، وشروق ١١ مدينة تانية، وجدول شهر {MONTHS[MONTH[1]-1]} كامل لكل مدينة
-بطريقة أم القرى، مع طول النهار وملف PDF تقدر تطبعه.</p>
+<p class="lead">وقت الشروق هو اللحظة التي يظهر فيها قرص الشمس فوق الأفق، وينتهي عندها وقت صلاة الفجر. تعرض هذه الصفحة
+شروق اليوم في الرياض ({today_row('riyadh')})، وشروق 11 مدينة أخرى، وجدول شهر {MONTHS[MONTH[1]-1]} كاملًا لكل مدينة
+بطريقة أم القرى، مع طول النهار وملف PDF قابل للطباعة.</p>
 
 <section>
-<h2>شروق اليوم في ١٢ مدينة</h2>
+<h2>شروق اليوم في 12 مدينة</h2>
 <div class="table-wrap"><table>
 <caption>وقت الشروق اليوم {ar(TODAY.day)} {MONTHS[TODAY.month-1]} {ar(TODAY.year)}</caption>
 <thead><tr><th>المدينة</th><th>الشروق</th><th>المنطقة</th></tr></thead>
@@ -157,20 +159,20 @@ def page(rows_by_city):
 </section>
 
 <section>
-<h2>إزاي تقرا الجدول</h2>
-<p>عمود الشروق هو وقت طلوع القرص، وعمود طول النهار هو الوقت بين الشروق والمغرب في نفس اليوم. الفرق بين الفجر والشروق
-مش ثابت: في ديسمبر في الرياض بيقرب من ساعة وعشرين دقيقة، وبيزيد ويقل مع الفصول.</p>
-<p>الشروق نفسه مش وقت صلاة، لكنه بيحدد آخر وقت الفجر، وبيستخدم في حساب صلاة الضحى ووقت الإمساك عند بعض الناس.
-الأرقام هنا محسوبة بطريقة أم القرى زي باقي الموقع، وممكن تفرق دقيقة عن تقويم تاني.</p>
+<h2>كيف تقرأ الجدول</h2>
+<p>عمود الشروق هو وقت ظهور القرص فوق الأفق، وعمود طول النهار هو الفاصل بين الشروق والمغرب في اليوم نفسه. والفاصل بين
+الفجر والشروق ليس ثابتًا: يبلغ في الرياض خلال ديسمبر نحو ساعة وعشرين دقيقة، ويتغير مع تعاقب الفصول.</p>
+<p>الشروق ليس وقت صلاة في نفسه، لكنه يحدد آخر وقت صلاة الفجر، ويُستعمل في حساب وقت صلاة الضحى وفي وقت الإمساك عند
+بعض الناس. والأرقام هنا محسوبة بطريقة أم القرى كما في بقية الموقع، وقد تختلف دقيقة عن تقويم آخر.</p>
 </section>
 
 {''.join(sections)}
 
 <section>
 <h2>ملاحظة على التقويم</h2>
-<p>الجداول دي لشهر {MONTHS[MONTH[1]-1]} {ar(MONTH[0])}، وبتتحدث مع تحديث بيانات الموقع. لو محتاج مدينة مش موجودة،
-الـ٧٢ مدينة كلها موجودة في <a href="/prayer-times-saudi-arabia.html">صفحة مواقيت الصلاة</a>، وفي كل صفحة مدينة وقت الشروق
-اليومي وطول النهار.</p>
+<p>هذه الجداول لشهر {MONTHS[MONTH[1]-1]} {ar(MONTH[0])}، وتُحدَّث مع تحديث بيانات الموقع. وإذا لم تجد مدينتك في القائمة،
+فإن المدن السبعين كلها موجودة في <a href="/prayer-times-saudi-arabia.html">صفحة مواقيت الصلاة</a>، وفي كل صفحة مدينة
+وقت الشروق اليومي وطول النهار.</p>
 </section>
 </article>
 </main>""" + foot
@@ -210,8 +212,8 @@ def pdf_html(slug, rows):
 <div class="sub">{c['region']}</div>
 <div class="gold">{MONTHS[MONTH[1]-1]} {ar(MONTH[0])} · تقويم أم القرى</div></div>
 <table><thead><tr><th>اليوم</th><th>الشروق</th><th>طول النهار</th></tr></thead><tbody>{body}</tbody></table>
-<div class="foot"><div class="note">وقت الشروق هو طلوع قرص الشمس، وبينتهي عنده وقت صلاة الفجر.
-الأرقام محسوبة بطريقة أم القرى وقد تفرق دقيقة عن بعض التقاويم.</div>
+<div class="foot"><div class="note">وقت الشروق هو طلوع قرص الشمس، وينتهي عنده وقت صلاة الفجر.
+والأرقام محسوبة بطريقة أم القرى، وقد تختلف دقيقة عن بعض التقاويم.</div>
 <div class="url">prayertimessaudi.com</div></div></div></body></html>"""
 
 

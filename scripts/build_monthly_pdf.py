@@ -25,7 +25,7 @@ _hm = _ns["_hm"]
 SITE = "https://prayertimessaudi.com"
 MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو",
           "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
-AR = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+AR = str.maketrans("0123456789", "0123456789")
 RIYADH = datetime.timezone(datetime.timedelta(hours=3))
 
 
@@ -46,7 +46,8 @@ TAG = f"{Y}-{M:02d}"
 
 
 def ar(x):
-    return str(x).translate(AR)
+    # Western numerals, matching every other page on the site
+    return str(x)
 
 
 def days_of_month():
@@ -102,7 +103,7 @@ def pdf_html(slug, rows):
     return f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><style>{CSS}</style></head>
 <body><div class="sheet"><div class="head"><div class="brand">مواقيت الصلاة في السعودية</div>
 <h1>مواقيت الصلاة — {c['name']}</h1>
-<div class="gold">{MONTHS[M-1]} {ar(Y)} · تقويم أم القرى · العشاء = المغرب + ٩٠ دقيقة</div></div>
+<div class="gold">{MONTHS[M-1]} {ar(Y)} · تقويم أم القرى · العشاء = المغرب + 90 دقيقة</div></div>
 <table><thead><tr><th>اليوم</th><th>الفجر</th><th>الشروق</th><th>الظهر</th><th>العصر</th><th>المغرب</th><th>العشاء</th></tr></thead>
 <tbody>{body}</tbody></table>
 <div class="foot"><div>الأوقات بتوقيت السعودية وبتقويم أم القرى، ويُحسب العصر على ظل المثل وقد يفرق دقيقة عن بعض التقاويم.</div>
@@ -157,7 +158,7 @@ def index_page(cities):
     foot = open(os.path.join(ROOT, "scripts", "_shell_foot.html"), encoding="utf-8").read()
     url = f"{SITE}/prayer-times-monthly-pdf.html"
     title = f"مواقيت الصلاة الشهرية PDF لكل مدينة سعودية — {MONTHS[M-1]} {Y}"
-    desc = (f"جدول مواقيت الصلاة لشهر {MONTHS[M-1]} {Y} جاهز للطباعة، ملف PDF لكل مدينة من ٧٢ مدينة "
+    desc = (f"جدول مواقيت الصلاة لشهر {MONTHS[M-1]} {Y} جاهز للطباعة، ملف PDF لكل مدينة من 72 مدينة "
             "بطريقة أم القرى: الفجر والشروق والظهر والعصر والمغرب والعشاء.")
     head = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{desc}">', head, count=1, flags=re.S)
@@ -165,6 +166,7 @@ def index_page(cities):
     head = re.sub(r'<meta property="og:url" content=".*?">', f'<meta property="og:url" content="{url}">', head)
     head = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{title}">', head, count=1)
     head = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{desc}">', head, count=1)
+    head = head.replace('assets/og-default.png', 'assets/og-monthly-pdf.png')
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
     built = built_date()
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
@@ -186,23 +188,23 @@ def index_page(cities):
 <nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="{SITE}/">الرئيسية</a></li><li aria-current="page">مواقيت الصلاة الشهرية PDF</li></ol></nav>
 <h1>مواقيت الصلاة الشهرية PDF لكل مدينة</h1>
 <p class="date-line">ملفات شهر {MONTHS[M-1]} {ar(Y)} — آخر تحديث: <time datetime="{built}">{ar(int(built[8:10]))} {MONTHS[int(built[5:7])-1]} {ar(int(built[0:4]))}</time></p>
-<p class="lead">جدول مواقيت الصلاة لشهر {MONTHS[M-1]} {ar(Y)} كامل، ملف PDF لكل مدينة من ٧٢ مدينة سعودية، فيه الفجر
-والشروق والظهر والعصر والمغرب والعشاء لكل يوم، جاهز للطباعة على ورقة A4. الأوقات بطريقة أم القرى، والعشاء بعد
-المغرب بتسعين دقيقة لأن الشهر مش رمضان.</p>
+<p class="lead">جدول مواقيت الصلاة لشهر {MONTHS[M-1]} {ar(Y)} كاملًا، وملف PDF لكل مدينة من 72 مدينة سعودية، يتضمن
+الفجر والشروق والظهر والعصر والمغرب والعشاء لكل يوم، وجاهز للطباعة على ورقة A4. الأوقات محسوبة بطريقة أم القرى،
+والعشاء بعد المغرب بتسعين دقيقة لأن الشهر ليس رمضان.</p>
 <section>
-<h2>نزّل جدول مدينتك</h2>
+<h2>حمّل جدول مدينتك</h2>
 <div class="table-wrap"><table><caption>مواقيت الصلاة {MONTHS[M-1]} {ar(Y)} — ملف PDF لكل مدينة</caption>
 <thead><tr><th>المدينة</th><th>المنطقة</th><th>ملف PDF</th><th>تقويم .ics</th></tr></thead><tbody>{rows}</tbody></table></div>
 </section>
 <section>
 <h2>أضف المواقيت لتقويمك</h2>
-<p>ملف <code>.ics</code> لكل مدينة: نزّله وافتحه، هيتضاف لتقويم جوجل أو تقويم آبل، وفيه الفجر والظهر والعصر والمغرب
-والعشاء كل يوم من {win_from} لـ{win_to} ({ar(win_days)} يوم). الملف بيتجدد تلقائيًا قبل ما مدته تخلص،
-وفيه دايمًا ٢٥ يوم قدام على الأقل، فالتقويم مش هيقف.</p>
-<h2>إيه اللي جوه الملف</h2>
-<p>الملف صفحة واحدة فيها {ar(len(DAYS))} صف، صف لكل يوم في الشهر، وسبع أعمدة: الفجر، الشروق، الظهر، العصر، المغرب،
-العشاء، واليوم. مفيش زخرفة ولا صور، لأن الملف معمول للطباعة على ورق أبيض عادي وتعليقه في البيت أو المسجد.</p>
-<p>الأوقات محسوبة بطريقة أم القرى زي باقي صفحات الموقع، وممكن تفرق دقيقة عن تقويم تاني. المرجع عند الاختلاف أذان بلدك.</p>
+<p>لكل مدينة ملف <code>.ics</code>: حمّله ثم افتحه، فيُضاف إلى تقويم جوجل أو تقويم آبل، ويتضمن الفجر والظهر والعصر
+والمغرب والعشاء كل يوم من {win_from} إلى {win_to} ({ar(win_days)} يومًا). ويُحدَّث الملف تلقائيًا قبل انتهاء مدته،
+ويحتفظ دائمًا بما لا يقل عن 25 يومًا قادمة، فلا يتوقف التقويم.</p>
+<h2>ماذا يتضمن الملف</h2>
+<p>الملف صفحة واحدة تتضمن {ar(len(DAYS))} صفًا، صفًّا لكل يوم في الشهر، وسبعة أعمدة: الفجر، والشروق، والظهر، والعصر،
+والمغرب، والعشاء، واليوم. ولا يحتوي على زخرفة أو صور، لأنه مُعدّ للطباعة على ورق أبيض عادي وللتعليق في البيت أو المسجد.</p>
+<p>الأوقات محسوبة بطريقة أم القرى كما في بقية صفحات الموقع، وقد تختلف دقيقة عن تقويم آخر. والمرجع عند الاختلاف أذان بلدك.</p>
 </section>
 </article></main>""" + foot
 
