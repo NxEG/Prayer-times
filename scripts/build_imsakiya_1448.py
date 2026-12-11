@@ -42,7 +42,8 @@ AR_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
 
 def ar(n):
-    return str(n).translate(AR_DIGITS)
+    # Western numerals, matching every other page and PDF on the site
+    return str(n)
 
 
 def long_date(d):
@@ -316,9 +317,9 @@ def pdf_html(slug, f, variant):
         return f"""<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <style>{PDF_CSS_A4}</style></head><body><div class="sheet">
 <div class="head"><div class="brand">مواقيت الصلاة في السعودية</div>
-<h1>إمساكية رمضان ١٤٤٨هـ</h1>
+<h1>إمساكية رمضان 1448هـ</h1>
 <div class="sub">{f['name']} · {f['region']}</div>
-<div class="gold">٨ فبراير – ٨ مارس ٢٠٢٧ · تقويم أم القرى</div></div>
+<div class="gold">8 فبراير – 8 مارس 2027 · تقويم أم القرى</div></div>
 <div class="stats">
 <div class="stat"><b>{f['iftar1']}</b><span>إفطار أول يوم</span></div>
 <div class="stat"><b>{f['iftar29']}</b><span>إفطار آخر يوم</span></div>
@@ -326,7 +327,7 @@ def pdf_html(slug, f, variant):
 <div class="stat"><b>{f['fast29']}</b><span>مدة الصيام آخر يوم</span></div>
 </div>
 {table}
-<div class="foot"><div class="note">الأوقات بتوقيت السعودية وبتقويم أم القرى، والعشاء بعد المغرب بمئة وعشرين دقيقة في رمضان.
+<div class="foot"><div class="note">الأوقات بتوقيت السعودية وحسب تقويم أم القرى، والعشاء بعد المغرب بمئة وعشرين دقيقة في رمضان.
 {ASR_NOTE} بداية الشهر ونهايته تتبعان إعلان الجهات الشرعية برؤية الهلال.</div>
 <div class="url">prayertimessaudi.com</div></div>
 </div></body></html>"""
@@ -340,13 +341,13 @@ def pdf_html(slug, f, variant):
             body.append(f'<tr class="{cls}"><td class="day">{ar(r["n"])}</td>'
                         f'<td>{short_date(r["date"])}</td>'
                         f'<td class="hi">{r["fajr"]}</td><td class="hi">{r["maghrib"]}</td></tr>')
-        part = "١ من ٢" if idx == 0 else "٢ من ٢"
+        part = "1 من 2" if idx == 0 else "2 من 2"
         table = ('<table><thead><tr><th>اليوم</th><th>التاريخ</th><th>الإمساك</th><th>الإفطار</th>'
                  '</tr></thead><tbody>' + "".join(body) + '</tbody></table>')
         sheets.append(f"""<div class="sheet"><div class="head">
 <div class="brand">مواقيت الصلاة في السعودية · {part}</div>
-<h1>إمساكية رمضان ١٤٤٨ · {f['name']}</h1>
-<div class="sub">٨ فبراير – ٨ مارس ٢٠٢٧ · أم القرى</div></div>{table}
+<h1>إمساكية رمضان 1448 · {f['name']}</h1>
+<div class="sub">8 فبراير – 8 مارس 2027 · أم القرى</div></div>{table}
 <div class="foot">الإمساك = الفجر، والإفطار = المغرب. {ASR_NOTE}
 <span class="url">prayertimessaudi.com</span></div></div>""")
     return ('<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">'
@@ -369,8 +370,8 @@ def page(slug, f):
     head = open(os.path.join(ROOT, "scripts", "_shell_head.html"), encoding="utf-8").read()
     foot = open(os.path.join(ROOT, "scripts", "_shell_foot.html"), encoding="utf-8").read()
     url = f"{SITE}/ramadan-imsakiya-{slug}.html"
-    title = f"إمساكية رمضان ١٤٤٨ في {f['name']}: أوقات الإمساك والإفطار"
-    desc = (f"إمساكية رمضان ١٤٤٨ في {f['name']} كاملة: الإمساك والإفطار لكل يوم من ٨ فبراير لـ٨ مارس ٢٠٢٧ "
+    title = f"إمساكية رمضان 1448 في {f['name']}: أوقات الإمساك والإفطار"
+    desc = (f"إمساكية رمضان 1448 في {f['name']} كاملة: الإمساك والإفطار لكل يوم من ٨ فبراير لـ٨ مارس ٢٠٢٧ "
             f"بتقويم أم القرى، مع ملف PDF للطباعة ونسخة للموبايل.")
     head = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">',
@@ -420,12 +421,12 @@ def page(slug, f):
                          f'<td>{r["asr"]}</td><td>{r["maghrib"]}</td><td>{r["isha"]}</td></tr>')
     others = [s for s in CITIES if s != slug][:1]
     other_links = " ".join(
-        f'<li><a href="/ramadan-imsakiya-{s}.html">إمساكية رمضان ١٤٤٨ في {META[s]["name"]}</a></li>' for s in others)
+        f'<li><a href="/ramadan-imsakiya-{s}.html">إمساكية رمضان 1448 في {META[s]["name"]}</a></li>' for s in others)
 
     return head + f"""<main id="main">
 <article>
 <nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="{SITE}/">الرئيسية</a></li><li><a href="{SITE}/ramadan-imsakiya.html">إمساكية رمضان</a></li><li aria-current="page">إمساكية {f['name']}</li></ol></nav>
-<h1>إمساكية رمضان ١٤٤٨ في {f['name']}</h1>
+<h1>إمساكية رمضان 1448 في {f['name']}</h1>
 <p class="date-line">آخر تحديث: <time datetime="2026-12-10">2026-12-10</time></p>
 <p class="lead">{fill(PROSE[slug]['intro'], f)}</p>
 
@@ -437,9 +438,9 @@ def page(slug, f):
 </section>
 
 <section>
-<h2>جدول إمساكية رمضان ١٤٤٨ في {f['name']}</h2>
+<h2>جدول إمساكية رمضان 1448 في {f['name']}</h2>
 <div class="table-wrap"><table>
-<caption>إمساكية رمضان ١٤٤٨ في {f['name']} حسب تقويم أم القرى</caption>
+<caption>إمساكية رمضان 1448 في {f['name']} حسب تقويم أم القرى</caption>
 <thead><tr><th>اليوم</th><th>التاريخ</th><th>الفجر (بدء الإمساك)</th><th>الشروق</th><th>الظهر</th><th>العصر</th><th>المغرب (الإفطار)</th><th>العشاء</th></tr></thead>
 <tbody>{''.join(rows_html)}</tbody></table></div>
 </section>
