@@ -338,6 +338,45 @@ for slug in META:
         open(p, "w", encoding="utf-8").write(s); about_fixed += 1
 print("about-city prose refreshed:", about_fixed)
 
+# download block: only links to files that actually exist, refreshed on every run
+_DL = os.path.join(ROOT, "downloads")
+_TAG = "%04d-%02d" % (TODAY.year, TODAY.month)
+_MONTH_AR = ARM[TODAY.month - 1]
+dl_fixed = 0
+for slug in META:
+    p = os.path.join(ROOT, "prayer-times-%s.html" % slug)
+    if not os.path.exists(p):
+        continue
+    n = META[slug]["name"]
+    items = []
+    pdf = "prayer-times-%s-%s.pdf" % (_TAG, slug)
+    if os.path.exists(os.path.join(_DL, pdf)):
+        items.append('<li><a href="/downloads/%s" download>تحميل جدول %s لشهر %s PDF جاهز للطباعة</a></li>'
+                     % (pdf, n, _MONTH_AR))
+    ics = "prayer-times-%s.ics" % slug
+    if os.path.exists(os.path.join(_DL, ics)):
+        items.append('<li><a href="/downloads/%s" download>تحميل مواقيت %s ملف تقويم (.ics) لموبايلك</a></li>'
+                     % (ics, n))
+    ims = "imsakiyat-ramadan-1448-%s-a4.pdf" % slug
+    if os.path.exists(os.path.join(_DL, ims)):
+        items.append('<li><a href="/downloads/%s" download>تحميل إمساكية رمضان 1448 في %s PDF</a></li>'
+                     % (ims, n))
+    if not items:
+        continue
+    html = ('<!--DOWNLOADS:START--><section id="downloads"><h2>تحميل مواقيت الصلاة في %s</h2>'
+            '<p>نفس المواقيت اللي في الصفحة، في ملفات تقدر تحتفظ بيها أو تطبعها.</p>'
+            '<ul class="links">%s</ul></section><!--DOWNLOADS:END-->') % (n, "".join(items))
+    s = open(p, encoding="utf-8").read(); orig = s
+    if "<!--DOWNLOADS:START-->" in s:
+        s = re.sub(r"<!--DOWNLOADS:START-->.*?<!--DOWNLOADS:END-->", lambda m: html, s, flags=re.S)
+    else:
+        m = re.search(r'<section id="about-city">', s)
+        if m:
+            s = s[:m.start()] + html + s[m.start():]
+    if s != orig:
+        open(p, "w", encoding="utf-8").write(s); dl_fixed += 1
+print("download blocks:", dl_fixed)
+
 # homepage: hero Riyadh card, maghrib line, TOP table
 hp = os.path.join(ROOT, "index.html")
 s = open(hp, encoding="utf-8").read()
