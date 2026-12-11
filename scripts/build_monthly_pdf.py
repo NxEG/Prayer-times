@@ -141,6 +141,17 @@ def long_ar(d):
     return f"{ar(d.day)} {MONTHS[d.month - 1]} {ar(d.year)}"
 
 
+def built_date():
+    """The day this month's PDFs were built, recorded once so the page stops moving with the clock."""
+    rec = os.path.join(ROOT, "downloads", "prayer-times-%s.built" % TAG)
+    try:
+        return open(rec, encoding="utf-8").read().strip()
+    except OSError:
+        d = TODAY.isoformat()
+        open(rec, "w", encoding="utf-8").write(d + "\n")
+        return d
+
+
 def index_page(cities):
     head = open(os.path.join(ROOT, "scripts", "_shell_head.html"), encoding="utf-8").read()
     foot = open(os.path.join(ROOT, "scripts", "_shell_foot.html"), encoding="utf-8").read()
@@ -155,9 +166,10 @@ def index_page(cities):
     head = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{title}">', head, count=1)
     head = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{desc}">', head, count=1)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
+    built = built_date()
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
            "inLanguage": "ar", "url": url, "description": desc,
-           "datePublished": "2026-12-10", "dateModified": TODAY.isoformat(),
+           "datePublished": "2026-12-10", "dateModified": built,
            "isPartOf": {"@type": "WebSite", "name": "مواقيت الصلاة في السعودية", "url": SITE + "/"}}]
     head = head.replace("</head>", "".join(
         f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld) + "</head>")
@@ -173,7 +185,7 @@ def index_page(cities):
     return head + f"""<main id="main"><article>
 <nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="{SITE}/">الرئيسية</a></li><li aria-current="page">مواقيت الصلاة الشهرية PDF</li></ol></nav>
 <h1>مواقيت الصلاة الشهرية PDF لكل مدينة</h1>
-<p class="date-line">آخر تحديث: <time datetime="{TODAY.isoformat()}">{ar(TODAY.day)} {MONTHS[TODAY.month-1]} {ar(TODAY.year)}</time></p>
+<p class="date-line">ملفات شهر {MONTHS[M-1]} {ar(Y)} — آخر تحديث: <time datetime="{built}">{ar(int(built[8:10]))} {MONTHS[int(built[5:7])-1]} {ar(int(built[0:4]))}</time></p>
 <p class="lead">جدول مواقيت الصلاة لشهر {MONTHS[M-1]} {ar(Y)} كامل، ملف PDF لكل مدينة من ٧٢ مدينة سعودية، فيه الفجر
 والشروق والظهر والعصر والمغرب والعشاء لكل يوم، جاهز للطباعة على ورقة A4. الأوقات بطريقة أم القرى، والعشاء بعد
 المغرب بتسعين دقيقة لأن الشهر مش رمضان.</p>
