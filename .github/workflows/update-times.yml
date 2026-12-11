@@ -52,7 +52,7 @@ jobs:
           # the nightly refresh owns these pages: the homepage, the city pages, the
           # region hubs and the legacy jedah stub. Blog articles, tools and the legal
           # pages keep their own dates and are never stamped here.
-          owned = re.compile(r"^https://prayertimessaudi\.com/(|jedah\.html|prayer-times-[a-z0-9-]+\.html|region-[a-z0-9-]+\.html)$")
+          owned = re.compile(r"^https://prayertimessaudi\.com/(|jedah\.html|prayer-times-(?!monthly-pdf)[a-z0-9-]+\.html|region-[a-z0-9-]+\.html)$")
           def stamp(m):
               loc = m.group(1)
               if not owned.match(loc):
