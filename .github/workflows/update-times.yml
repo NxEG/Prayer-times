@@ -38,6 +38,10 @@ jobs:
           python scripts/build_sunrise.py
           python scripts/build_ics.py
           python scripts/build_monthly_pdf.py
+      # articles.xml was hand-maintained, so an article could go live and never enter
+      # the sitemap. This derives the blog entries from the files themselves.
+      - name: Add any new blog page to articles.xml
+        run: python scripts/sync_blog_sitemap.py
       - name: Stamp sitemap lastmod for the pages this job owns
         run: |
           python - <<'PY'
