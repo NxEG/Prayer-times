@@ -568,7 +568,7 @@ def _page_modified(rel):
         return m.group(1) if m else None
     except Exception:
         return None
-for sm in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "articles.xml"):
+for sm in ("sitemap.xml", "articles.xml"):  # cities.xml has its own generator: build_cities_sitemap.py
     p = os.path.join(ROOT, sm)
     if not os.path.exists(p): continue
     s = open(p, encoding="utf-8").read()

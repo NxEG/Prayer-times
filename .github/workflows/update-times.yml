@@ -65,7 +65,7 @@ jobs:
           def stamp_rolling(m):
               return m.group(0) if m.group(1) not in rolling else \
                   "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (m.group(1), today)
-          for name in ("sitemap.xml", "cities.xml", "cities-prayertimes-sitemap.xml", "articles.xml"):
+          for name in ("sitemap.xml", "articles.xml"):
               p = pathlib.Path(name)
               if not p.exists():
                   continue
@@ -86,6 +86,10 @@ jobs:
           p.write_text(s.replace("</urlset>", marker + "</urlset>", 1), encoding="utf-8")
           print(marker.strip())
           PY
+      # cities.xml is derived from scripts/cities-meta.json so the slug list can never
+      # drift from the pages; the duplicate cities-prayertimes-sitemap.xml is gone.
+      - name: Rebuild cities.xml from cities-meta.json
+        run: python scripts/build_cities_sitemap.py
       - name: Commit
         run: |
           git config user.name "prayer-times-bot"
