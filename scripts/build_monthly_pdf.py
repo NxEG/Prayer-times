@@ -258,11 +258,15 @@ def refresh_primary_page():
 
     s = re.sub(r'<td><a href="/downloads/prayer-times-\d{4}-\d{2}-([a-z-]+)\.pdf" download>[^<]*</a></td>',
                add_ics, s)
-    today = TODAY.isoformat()
-    s = re.sub(r'"dateModified":\s*"\d{4}-\d{2}-\d{2}"', f'"dateModified": "{today}"', s)
-    s = re.sub(r'<time datetime="\d{4}-\d{2}-\d{2}">\d{4}-\d{2}-\d{2}</time>',
-               f'<time datetime="{today}">{today}</time>', s)
+    # The visible "last updated" line and dateModified may move ONLY when this run actually
+    # changed the hub's own content. A nightly run that changes nothing must leave both alone;
+    # otherwise the page claims a change that never happened.
     if s != orig:
+        today = TODAY.isoformat()
+        s = re.sub(r'"dateModified":\s*"\d{4}-\d{2}-\d{2}"', f'"dateModified": "{today}"', s)
+        # the visible stamp carries whatever text it had before, so rewrite the whole element
+        s = re.sub(r'<time datetime="\d{4}-\d{2}-\d{2}">[^<]*</time>',
+                   f'<time datetime="{today}">{today}</time>', s)
         open(fp, "w", encoding="utf-8").write(s)
         print("primary calendar hub refreshed ->", tag, today)
     # keep sitemap.xml's lastmod for the primary page equal to that page's own dateModified,
