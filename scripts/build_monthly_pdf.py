@@ -157,12 +157,16 @@ def index_page(cities):
     head = open(os.path.join(ROOT, "scripts", "_shell_head.html"), encoding="utf-8").read()
     foot = open(os.path.join(ROOT, "scripts", "_shell_foot.html"), encoding="utf-8").read()
     url = f"{SITE}/prayer-times-monthly-pdf.html"
+    PRIMARY = f"{SITE}/monthly-prayer-times-pdf.html"
     title = f"مواقيت الصلاة الشهرية PDF لكل مدينة سعودية — {MONTHS[M-1]} {Y}"
     desc = (f"جدول مواقيت الصلاة لشهر {MONTHS[M-1]} {Y} جاهز للطباعة، ملف PDF لكل مدينة من 72 مدينة "
             "بطريقة أم القرى: الفجر والشروق والظهر والعصر والمغرب والعشاء.")
     head = re.sub(r"<title>.*?</title>", f"<title>{title}</title>", head, flags=re.S)
     head = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{desc}">', head, count=1, flags=re.S)
-    head = re.sub(r'<link rel="canonical" href=".*?">', f'<link rel="canonical" href="{url}">', head, count=1)
+    # the primary monthly-calendar page is /monthly-prayer-times-pdf.html (approved 14 Dec);
+    # this generated page keeps responding but consolidates into it, so the nightly build
+    # cannot re-split the pair with a self-canonical
+    head = re.sub(r'<link rel="canonical" href=".*?">', f'<link rel="canonical" href="{PRIMARY}">', head, count=1)
     head = re.sub(r'<meta property="og:url" content=".*?">', f'<meta property="og:url" content="{url}">', head)
     head = re.sub(r'<meta property="og:title" content=".*?">', f'<meta property="og:title" content="{title}">', head, count=1)
     head = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{desc}">', head, count=1)
@@ -229,9 +233,45 @@ def main():
             with open(hp, "w", encoding="utf-8") as fh:
                 fh.write(pdf_html(s, rows))
             render(hp, pp)
+    finish(cities)
+
+
+def refresh_primary_page():
+    """Keep /monthly-prayer-times-pdf.html (the primary calendar hub) in step with the
+    month this run just built: point its PDF links at the current month's files, give each
+    row an .ics link, and move its own dateModified to the day its content changed."""
+    fp = os.path.join(ROOT, "monthly-prayer-times-pdf.html")
+    if not os.path.exists(fp):
+        return
+    s = open(fp, encoding="utf-8").read()
+    tag = f"{Y}-{M:02d}"
+    orig = s
+    s = re.sub(r"/downloads/prayer-times-\d{4}-\d{2}-([a-z-]+)\.pdf",
+               lambda m: f"/downloads/prayer-times-{tag}-{m.group(1)}.pdf", s)
+
+    def add_ics(m):
+        cell = m.group(0)
+        if ".ics" in cell:
+            return cell
+        slug = m.group(1)
+        return cell[:-len("</td>")] + f' · <a href="/downloads/prayer-times-{slug}.ics" download>‎.ics</a></td>'
+
+    s = re.sub(r'<td><a href="/downloads/prayer-times-\d{4}-\d{2}-([a-z-]+)\.pdf" download>[^<]*</a></td>',
+               add_ics, s)
+    today = TODAY.isoformat()
+    s = re.sub(r'"dateModified":\s*"\d{4}-\d{2}-\d{2}"', f'"dateModified": "{today}"', s)
+    s = re.sub(r'<time datetime="\d{4}-\d{2}-\d{2}">\d{4}-\d{2}-\d{2}</time>',
+               f'<time datetime="{today}">{today}</time>', s)
+    if s != orig:
+        open(fp, "w", encoding="utf-8").write(s)
+        print("primary calendar hub refreshed ->", tag, today)
+
+
+def finish(cities):
     html = index_page(cities)
     with open(os.path.join(ROOT, "prayer-times-monthly-pdf.html"), "w", encoding="utf-8") as fh:
         fh.write(html)
+    refresh_primary_page()
     # keep the sitemap entry in step with the page's own dateModified, never with today
     sx = os.path.join(ROOT, "articles.xml")
     built = built_date()
