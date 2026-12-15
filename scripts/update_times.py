@@ -363,6 +363,9 @@ for slug in META:
                      % (ims, n))
     if not items:
         continue
+    # the sitewide path from a city page to the monthly calendar hub; it lives here, inside the
+    # generator, so the nightly rebuild cannot drop it the way a hand-edited block would
+    items.append('<li><a href="/monthly-prayer-times-pdf.html">تقويم مواقيت الصلاة الشهري لكل المدن PDF</a></li>')
     html = ('<!--DOWNLOADS:START--><section id="downloads"><h2>تحميل مواقيت الصلاة في %s</h2>'
             '<p>نفس المواقيت اللي في الصفحة، في ملفات تقدر تحتفظ بيها أو تطبعها.</p>'
             '<ul class="links">%s</ul></section><!--DOWNLOADS:END-->') % (n, "".join(items))
