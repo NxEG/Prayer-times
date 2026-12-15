@@ -265,6 +265,18 @@ def refresh_primary_page():
     if s != orig:
         open(fp, "w", encoding="utf-8").write(s)
         print("primary calendar hub refreshed ->", tag, today)
+    # keep sitemap.xml's lastmod for the primary page equal to that page's own dateModified,
+    # read from the page itself, so the pair can never drift apart again
+    m = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"', s)
+    if m:
+        sm = os.path.join(ROOT, "sitemap.xml")
+        if os.path.exists(sm):
+            x = open(sm, encoding="utf-8").read()
+            nx = re.sub(r'(<loc>%s/monthly-prayer-times-pdf\.html</loc><lastmod>)[0-9-]*' % SITE,
+                        lambda mm: mm.group(1) + m.group(1), x)
+            if nx != x:
+                open(sm, "w", encoding="utf-8").write(nx)
+                print("sitemap lastmod for the primary calendar page ->", m.group(1))
 
 
 def finish(cities):
