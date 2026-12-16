@@ -1,0 +1,54 @@
+#!/usr/bin/env python3
+"""Fail loudly if a sitemap is malformed or a URL that must be listed has vanished.
+
+Why this exists: on 16 Dec 2026 a publishing run rewrote sitemap.xml from a stale
+template, dropping the XML declaration and the closing tag (so the file was no longer
+valid XML) and silently removing privacy-policy, terms-of-use, photo-credits and the
+monthly calendar hub. The site kept serving the broken file. This check runs in the
+nightly workflow so the same loss fails the run instead of passing unnoticed.
+"""
+import os
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+
+# every sitemap must parse, and these static pages must stay listed in sitemap.xml
+REQUIRED = [
+    "/", "/prayer-times-saudi-arabia.html", "/blog.html", "/privacy-policy.html",
+    "/terms-of-use.html", "/photo-credits.html", "/monthly-prayer-times-pdf.html",
+]
+# the retired duplicate calendar page must never be advertised
+FORBIDDEN = ["/prayer-times-monthly-pdf.html"]
+
+def main():
+    bad = []
+    for name in ("sitemap.xml", "articles.xml", "cities.xml", "ramadan-1448.xml"):
+        p = os.path.join(ROOT, name)
+        if not os.path.exists(p):
+            continue
+        try:
+            tree = ET.parse(p)
+        except ET.ParseError as e:
+            bad.append(f"{name}: not valid XML ({e})")
+            continue
+        locs = [e.text for e in tree.getroot().iter(NS + "loc")]
+        print(f"{name}: {len(locs)} urls")
+        if name == "sitemap.xml":
+            paths = {l.replace("https://prayertimessaudi.com", "") for l in locs}
+            for r in REQUIRED:
+                if r not in paths:
+                    bad.append(f"sitemap.xml is missing {r}")
+            for f in FORBIDDEN:
+                if f in paths:
+                    bad.append(f"sitemap.xml advertises the retired page {f}")
+    if bad:
+        for b in bad:
+            print("FAIL:", b)
+        sys.exit(1)
+    print("sitemaps ok")
+
+if __name__ == "__main__":
+    main()
