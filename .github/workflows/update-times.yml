@@ -1,17 +1,20 @@
 name: update-prayer-times
+# ONE scheduled run per day, and it is the only one.
+# 21:45 UTC is 00:45 Asia/Riyadh, the first minute of the Riyadh day the builders
+# write for. Until 16 Dec 2026 this workflow carried three crons plus a
+# repository_dispatch trigger; GitHub's scheduler fires queued crons hours late and
+# in bursts, so the repo collected up to seven runs a day (60,61,63,64,66,67,68 on
+# 16 Dec) and a stamp commit each time. workflow_dispatch stays for a deliberate
+# manual run; nothing else may schedule this job.
 on:
   schedule:
-    # 00:45, 03:45 and 06:45 Asia/Riyadh. GitHub's scheduler can run hours late,
-    # so three attempts per day; the script is idempotent and writes nothing
-    # when the pages are already current, so an extra run makes no commit.
     - cron: "45 21 * * *"
-    - cron: "45 0 * * *"
-    - cron: "45 3 * * *"
   workflow_dispatch:
-  repository_dispatch:
-    types: [daily-refresh]
 permissions:
   contents: write
+concurrency:
+  group: prayer-times-nightly
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -81,19 +84,16 @@ jobs:
               if new != s:
                   p.write_text(new, encoding="utf-8")
                   print("stamped", name)
-          # a run where the times were already current changes no page, and the
-          # workflow used to end with nothing to commit. One marker line in
-          # sitemap.xml keeps every run a sitemap-only commit: it is replaced on
-          # each run, never accumulated, and a comment keeps the XML valid.
-          p = pathlib.Path("sitemap.xml")
-          s = p.read_text(encoding="utf-8")
-          s = re.sub(r"<!-- lastmod stamp [^>]*? -->\n?", "", s)
-          marker = "<!-- lastmod stamp %s run %s -->\n" % (today, run_id)
-          p.write_text(s.replace("</urlset>", marker + "</urlset>", 1), encoding="utf-8")
-          print(marker.strip())
+          # No stamp marker: a run where nothing changed must leave the tree clean and
+          # commit nothing. The old marker line made every run a commit that changed no
+          # visible content, which is the noise the auditor flagged on 16 Dec 2026.
           PY
       # cities.xml is derived from scripts/cities-meta.json so the slug list can never
       # drift from the pages; the duplicate cities-prayertimes-sitemap.xml is gone.
+      # ramadan-1448.xml used to be hand-edited, so a new imsakiyya page could go live
+      # without an entry and its lastmod could drift from the page. This derives it.
+      - name: Sync ramadan-1448.xml from the imsakiyya pages
+        run: python scripts/sync_imsakiya_sitemap.py
       - name: Rebuild cities.xml from cities-meta.json
         run: python scripts/build_cities_sitemap.py
       - name: Commit
