@@ -3,9 +3,13 @@
 
 The map used to be edited by hand whenever a city page was added, so its lastmod
 could drift from the page's own dateModified and a new city could go live without
-ever entering the map. This derives the entries from the files: every
+ever entering the map. This derives the entries from the files: every city page
 ramadan-imsakiya-<slug>.html gets an entry whose lastmod is that page's own
 dateModified, new pages are appended, and existing entries are never removed.
+
+The hub ramadan-imsakiya.html is deliberately NOT listed here. One URL belongs in
+one sitemap: the hub already lives in articles.xml, where its lastmod matches the
+page, and listing it twice was the only cross-map duplicate on the site (16 Dec 2026).
 """
 import io
 import os
@@ -26,7 +30,8 @@ def page_date(path):
 def main():
     pages = {}
     for name in sorted(os.listdir(ROOT)):
-        if not (name.startswith("ramadan-imsakiya") and name.endswith(".html")):
+        # city pages only: ramadan-imsakiya-<slug>.html. The bare hub stays in articles.xml.
+        if not (name.startswith("ramadan-imsakiya-") and name.endswith(".html")):
             continue
         d = page_date(os.path.join(ROOT, name))
         if d:

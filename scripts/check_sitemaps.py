@@ -25,6 +25,7 @@ FORBIDDEN = ["/prayer-times-monthly-pdf.html"]
 
 def main():
     bad = []
+    seen = {}
     for name in ("sitemap.xml", "articles.xml", "cities.xml", "ramadan-1448.xml"):
         p = os.path.join(ROOT, name)
         if not os.path.exists(p):
@@ -36,6 +37,13 @@ def main():
             continue
         locs = [e.text for e in tree.getroot().iter(NS + "loc")]
         print(f"{name}: {len(locs)} urls")
+        # one URL belongs in one sitemap. On 16 Dec 2026 ramadan-imsakiya.html was
+        # listed in both articles.xml and ramadan-1448.xml; that must fail the run.
+        for l in set(locs):
+            if l in seen:
+                bad.append(f"{l} is listed in both {seen[l]} and {name}")
+            else:
+                seen[l] = name
         if name == "sitemap.xml":
             paths = {l.replace("https://prayertimessaudi.com", "") for l in locs}
             for r in REQUIRED:
