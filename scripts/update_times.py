@@ -176,10 +176,13 @@ for slug, c in META.items():
     days = city_days(c, TODAY.year, TODAY.month, DATES)
     td = days[TODAY.day-1]
     DATA[slug] = {"t": {k: td["timings"][k] for k in KEYS}, "days": days,
-                  "hijri": td["date"]["hijri"], "wd": td["date"]["hijri"]["weekday"]["ar"]}
+                  "hijri": td["date"]["hijri"], "wd": WD_AR[TODAY.weekday()]}
 greg = "%d %s %d" % (TODAY.day, ARM[TODAY.month-1], TODAY.year)
 iso = TODAY.isoformat()
-HJ = DATA["riyadh"]["hijri"]; WD = DATA["riyadh"]["wd"]
+HJ = DATA["riyadh"]["hijri"]
+# the Hijri library spells Wednesday and Sunday without the hamza (الاربعاء / الاحد);
+# the site's own corrected list wins so the visible stamp matches the rest of the page
+WD = WD_AR[TODAY.weekday()]
 dateline = '<p class="date-line">%s <time datetime="%s">%s</time> الموافق %s %s %s هـ</p>' % (
     WD, iso, greg, HJ["day"], HJ["month"]["ar"], HJ["year"])
 
