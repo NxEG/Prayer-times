@@ -1,0 +1,174 @@
+# -*- coding: utf-8 -*-
+"""Generic Prayer PDF-unit builder: spec dict -> PDF + cover + download page + card/xml/inlink."""
+import json, re, os, shutil, subprocess, sys
+sys.path.insert(0, '/tmp/build4')
+import pagegen
+
+REPO = '/tmp/sites/prayer'
+TODAY = '2026-12-19'
+MONTH_AR = 'ديسمبر'
+
+def build(s):
+    os.chdir(REPO)
+    slug = s['slug']
+    url = 'https://prayertimessaudi.com/blog/%s.html' % slug
+    pdfrel = '/blog/files/%s.pdf' % slug
+    cover = '/blog/images/cover-%s.jpg' % slug
+
+    # 1. PDF
+    spec = {
+      "slug": slug, "cover_title": s['cover_title'], "cover_sub": s['cover_sub'],
+      "chips": s['chips'], "cover_meta": s['cover_meta'].replace('{date}', TODAY.replace('-', ' ') + ' م'),
+      "cover_list": s['cover_list'], "warn": s['warn'],
+      "items": s['items'], "sections": s['sections'],
+      "method_p": s['method_p'], "method_ul": s['method_ul'], "src_box": s['src_box'],
+      "tight": True,
+    }
+    if s.get("css_extra"): spec["css_extra"] = s["css_extra"]
+    if s.get('big'): spec['big'] = True
+    jp = '/tmp/build4/%s-pdf.json' % slug
+    json.dump(spec, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    subprocess.run([sys.executable, '/tmp/build4/pdfgen.py', jp], check=True, stdout=subprocess.DEVNULL)
+    info = subprocess.run(['pdfinfo', '/tmp/%s.pdf' % slug], capture_output=True, text=True).stdout
+    pages = int([l for l in info.splitlines() if l.startswith('Pages')][0].split()[1])
+    os.makedirs('blog/files', exist_ok=True)
+    shutil.copy('/tmp/%s.pdf' % slug, 'blog/files/%s.pdf' % slug)
+    size = os.path.getsize('blog/files/%s.pdf' % slug)
+    kb = ((size // 1024) // 5 + 1) * 5
+
+    # 2. cover
+    cspec = {"site": "prayer", "name": "p-" + slug, "ill": "pdfdoc", "badge": "تحميل PDF",
+             "title": s['c_title'], "sub": s['c_sub'], "cap1": "", "cap2": ""}
+    json.dump(cspec, open('/tmp/covers/spec-%s.json' % slug, 'w', encoding='utf-8'), ensure_ascii=False)
+    subprocess.run([sys.executable, '/tmp/covers/mk.py', '/tmp/covers/spec-%s.json' % slug], check=True, capture_output=True)
+    subprocess.run(['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--hide-scrollbars',
+                    '--force-device-scale-factor=1', '--window-size=1200,630',
+                    '--screenshot=/tmp/covers/p-%s.png' % slug, 'file:///tmp/covers/p-%s.html' % slug], check=True, capture_output=True)
+    from PIL import Image
+    im = Image.open('/tmp/covers/p-%s.png' % slug).convert('RGB')
+    im.save('blog/images/cover-%s.jpg' % slug, quality=88, optimize=True, progressive=True)
+    im.resize((600, 315), Image.LANCZOS).save('blog/images/thumb-%s.webp' % slug, quality=86, method=6)
+
+    # 3. page
+    existing = 'blog/%s.html' % slug
+    if s.get('date_published'):
+        DATE_PUB = s['date_published']
+    elif os.path.exists(existing):
+        m = re.search(r'"datePublished":"(\d{4}-\d{2}-\d{2})"', open(existing, encoding='utf-8').read())
+        DATE_PUB = m.group(1) if m else TODAY
+    else:
+        DATE_PUB = TODAY
+    DATE_MOD = s.get('date_modified', TODAY)
+    PGW = {1:'صفحة واحدة',2:'صفحتان',3:'ثلاث صفحات',4:'أربع صفحات',5:'خمس صفحات',6:'ست صفحات'}.get(pages,'%d صفحات' % pages)
+    # sheets = physical paper. Double-sided halves the count, single-sided keeps it.
+    SHEET_DS = {1:'ورقة واحدة',2:'ورقتان',3:'ثلاث أوراق',4:'أربع أوراق'}.get((pages+1)//2, '%d أوراق' % ((pages+1)//2))
+    SHEET_SS = {1:'ورقة واحدة',2:'ورقتان',3:'ثلاث أوراق',4:'أربع أوراق'}.get(pages, '%d أوراق' % pages)
+    PRINT_CLAUSE = 'عدد الأوراق المطلوبة %s على الوجهين، أو %s على وجه واحد' % (SHEET_DS, SHEET_SS)
+    def fill(t):
+        return (t.replace('{pages_word}', PGW)
+                 .replace('{print_clause}', PRINT_CLAUSE)
+                 .replace('{sheets_ds_word}', SHEET_DS)
+                 .replace('{sheets_ss_word}', SHEET_SS)
+                 .replace('{sheets_word}', SHEET_DS)
+                 .replace('{pages}', str(pages)))
+    s = {k: (fill(v) if isinstance(v, str) else [fill(x) if isinstance(x, str) else x for x in v]) for k, v in s.items()}
+    s['faq'] = [(fill(q), fill(a)) for q, a in s['faq']]
+    s['whatsin'] = [fill(x) for x in s['whatsin']]
+    s['howto'] = [fill(x) for x in s['howto']]
+    TITLE, DESC, ALT, CRUMB = s['title'], s['desc'], s['alt'], s['crumb']
+    lis = '\n'.join('<li><p class="dt">%s</p><p class="cnt">%s</p><p class="rf">%s</p></li>' % (o['text'], o.get('when',''), o['ref']) for o in s['items'])
+    whatsin = ''.join('<p>%s</p>' % p for p in s['whatsin'])
+    howto = ''.join('<li>%s</li>' % x for x in s['howto'])
+    faq_html = ''.join('<h3>%s</h3>\n<p>%s</p>' % (q, a) for q, a in s['faq'])
+    srcs = ''.join('<li>%s</li>' % x for x in s['sources'])
+    rel = ''.join('<li><a href="%s">%s</a></li>' % (h, l) for h, l in s['related'])
+    BODY = '''
+<nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="/">الرئيسية</a></li><li><a href="/blog.html">المدونة</a></li><li aria-current="page">%(crumb)s</li></ol></nav>
+<article><h1>%(title)s</h1>
+<p class="date-line">تاريخ النشر: <time datetime="%(today)s">%(today)s</time> · التصنيف: الأذكار</p>
+<p class="lead">%(lead)s</p>
+<figure class="city-photo"><img fetchpriority="high" decoding="async" src="%(cover)s" width="1200" height="630" alt="%(alt)s"><figcaption>%(figcap)s</figcaption></figure>
+
+<div class="dl"><a class="dl-btn" href="%(pdf)s" download>%(btn)s</a>
+<p class="dl-meta">%(pages)d صفحات · A4 · نحو %(kb)d كيلوبايت · النص عربي مشكول · بلا تسجيل ولا إعلانات داخل الملف</p></div>
+
+<h2>ما في الملف</h2>
+%(whatsin)s
+
+<h2>%(lh2)s</h2>
+<p>%(lintro)s</p>
+<ol class="adhk">
+%(lis)s
+</ol>
+
+<h2>كيف تستخدم الملف</h2>
+<ul>
+%(howto)s
+</ul>
+
+<h2>تنبيه على ما ليس في الورقة</h2>
+<p>%(notin)s</p>
+
+<h2>المصدر والمنهج</h2>
+<ul>
+%(methodul)s
+</ul>
+
+<h2>أسئلة شائعة</h2>
+%(faq)s
+
+<h2>المصادر</h2>
+<ul>
+%(srcs)s
+</ul>
+<section><h2>مقالات أخرى</h2><ul class="links">%(rel)s</ul></section></article>
+''' % dict(crumb=CRUMB, title=TITLE, today=DATE_PUB, lead=s['lead'], cover=cover, alt=ALT, figcap=s['figcap'],
+           pdf=pdfrel, btn=s['btn'], pages=pages, kb=kb, whatsin=whatsin, lh2=s['lh2'], lintro=s['lintro'],
+           lis=lis, howto=howto, notin=s['notin'],
+           methodul=''.join('<li>%s</li>' % x for x in s['method_ul']), faq=faq_html, srcs=srcs, rel=rel)
+
+    LD_ARTICLE = '{"@context":"https://schema.org","@type":"Article","@id":"%s#article","headline":"%s","mainEntityOfPage":"%s","inLanguage":"ar","datePublished":"%s","dateModified":"%s","image":"https://prayertimessaudi.com%s","author":{"@type":"Organization","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/"},"publisher":{"@id":"https://prayertimessaudi.com/#org"},"description":"%s","keywords":"%s"}' % (url, TITLE, url, DATE_PUB, DATE_MOD, cover, DESC, s['keywords'])
+    LD_CRUMB = '{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"%s#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://prayertimessaudi.com/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://prayertimessaudi.com/blog.html"},{"@type":"ListItem","position":3,"name":"%s","item":"%s"}]}' % (url, CRUMB, url)
+    LD_FAQ = '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[' + ','.join(
+      '{"@type":"Question","name":"%s","acceptedAnswer":{"@type":"Answer","text":"%s"}}' % q for q in s['faq']) + ']}'
+
+    t = open('blog/times-differ-between-apps.html', encoding='utf-8').read()
+    head = t[:t.index('</head>')]
+    head = re.sub(r'<script type="application/ld\+json">.*?</script>', '', head, flags=re.S)
+    head = re.sub(r'<title>.*?</title>', '<title>%s</title>' % TITLE, head, flags=re.S)
+    head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="%s">' % DESC, head)
+    head = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="%s">' % url, head)
+    head = head.replace('https://prayertimessaudi.com/blog/times-differ-between-apps.html', url)
+    head = head.replace('/blog/images/cover-times-differ.jpg', cover)
+    for pat, val in [('og:title', TITLE), ('twitter:title', TITLE), ('og:description', DESC), ('twitter:description', DESC),
+                     ('og:image:alt', ALT), ('twitter:image:alt', ALT)]:
+        head = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % pat, lambda m: m.group(1) + val + m.group(2), head)
+    head += '<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n' % (LD_ARTICLE, LD_CRUMB, LD_FAQ)
+    head += '</head>'
+
+    prev = open('blog/adhkar-nawm-istiyqaz.html', encoding='utf-8').read()
+    m = re.search(r'<style>main>article\{max-width:760px.*?</style>', prev, re.S)
+    if m:
+        head = head.replace('<style>main>article{max-width:760px;margin-inline:auto}</style>', m.group(0))
+
+    tail = t[t.index('</main>'):]
+    BODY = fill(BODY)
+    page = head + '\n<body>' + t[t.index('<svg width="0"'):t.index('<main id="main">')] + '<main id="main">\n' + BODY + tail
+    open('blog/%s.html' % slug, 'w', encoding='utf-8').write(page)
+
+    # 4. card + sitemap + inlink
+    if slug not in open('blog.html', encoding='utf-8').read():
+        pagegen.add_card(slug, 'thumb-%s.webp' % slug, ALT, TITLE, s['card_desc'], DATE_PUB)
+        pagegen.add_xml(slug, TODAY)
+        pagegen.add_inlink(s['inlink'], s['inlink_label'], '/blog/%s.html' % slug, s['inlink_after'])
+    # a rebuild must move articles.xml's lastmod with the page's own dateModified
+    ax = 'articles.xml'
+    if os.path.exists(ax):
+        t = open(ax, encoding='utf-8').read()
+        t2 = re.sub(r'(<loc>[^<]*/blog/%s\.html</loc><lastmod>)[^<]*(</lastmod>)' % re.escape(slug),
+                    r'\g<1>' + DATE_MOD + r'\g<2>', t)
+        if t2 != t:
+            open(ax, 'w', encoding='utf-8').write(t2)
+    print(json.dumps({'slug': slug, 'pages': pages, 'bytes': size, 'kb_shown': kb,
+                      'published': DATE_PUB, 'modified': DATE_MOD, 'page_len': len(page)}, ensure_ascii=False))
+    return kb, pages, size

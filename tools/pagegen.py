@@ -1,0 +1,83 @@
+import re
+# -*- coding: utf-8 -*-
+import re, os
+REPO='/tmp/sites/prayer'
+TPL='blog/times-differ-between-apps.html'
+
+def build_page(slug, title, desc, body, cover_name, cover_alt, faq, keywords):
+    os.chdir(REPO)
+    URL='https://prayertimessaudi.com/blog/%s.html' % slug
+    t=open(TPL,encoding='utf-8').read()
+    head=t[:t.index('</head>')]
+    head=re.sub(r'<script type="application/ld\+json">.*?</script>','',head,flags=re.S)
+    head=re.sub(r'<title>.*?</title>','<title>%s</title>'%title,head,flags=re.S)
+    head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="%s">'%desc,head)
+    head=re.sub(r'<link rel="canonical" href="[^"]*">','<link rel="canonical" href="%s">'%URL,head)
+    head=head.replace('https://prayertimessaudi.com/blog/times-differ-between-apps.html',URL)
+    head=head.replace('/blog/images/cover-times-differ.jpg','/blog/images/%s'%cover_name)
+    head=re.sub(r'(<meta property="og:title" content=")[^"]*(")',r'\g<1>%s\g<2>'%title,head)
+    head=re.sub(r'(<meta name="twitter:title" content=")[^"]*(")',r'\g<1>%s\g<2>'%title,head)
+    head=re.sub(r'(<meta property="og:description" content=")[^"]*(")',r'\g<1>%s\g<2>'%desc,head)
+    head=re.sub(r'(<meta name="twitter:description" content=")[^"]*(")',r'\g<1>%s\g<2>'%desc,head)
+    head=re.sub(r'(<meta property="og:image:alt" content=")[^"]*(")',r'\g<1>%s\g<2>'%cover_alt,head)
+    head=re.sub(r'(<meta name="twitter:image:alt" content=")[^"]*(")',r'\g<1>%s\g<2>'%cover_alt,head)
+    head=head.replace('<style>main>article{max-width:760px;margin-inline:auto}</style>',
+        open('/tmp/build4/article.css',encoding='utf-8').read())
+    ld_a='{"@context":"https://schema.org","@type":"Article","@id":"%s#article","headline":"%s","mainEntityOfPage":"%s","inLanguage":"ar","datePublished":"2026-12-10","dateModified":"2026-12-10","image":"https://prayertimessaudi.com/blog/images/%s","author":{"@type":"Organization","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/"},"publisher":{"@id":"https://prayertimessaudi.com/#org"},"description":"%s","keywords":"%s"}'%(URL,title,URL,cover_name,desc,keywords)
+    ld_b='{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"%s#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://prayertimessaudi.com/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://prayertimessaudi.com/blog.html"},{"@type":"ListItem","position":3,"name":"%s","item":"%s"}]}'%(URL,re.sub(r'<[^>]+>','',title).split(':')[0],URL)
+    ld_f='{"@context":"https://schema.org","@type":"FAQPage","mainEntity":['+','.join('{"@type":"Question","name":"%s","acceptedAnswer":{"@type":"Answer","text":"%s"}}'%q for q in faq)+']}'
+    head+='<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n</head>'%(ld_a,ld_b,ld_f)
+    tail=t[t.index('</main>'):]
+    page=head+'\n<body>'+t[t.index('<svg width="0"'):t.index('<main id="main">')]+'<main id="main">\n'+body+tail
+    open('blog/%s.html'%slug,'w',encoding='utf-8').write(page)
+    return URL
+
+def add_card(slug, thumb, alt, h2, p, date='2026-12-10'):
+    """Add an index card, and move blog.html's own sitemap lastmod with it.
+
+    blog.html has no dateModified of its own, so sitemap lastmod is its only freshness
+    signal: any card added to it must stamp that line in the same commit.
+    """
+    os.chdir(REPO)
+    s=open('blog.html',encoding='utf-8').read()
+    card='<li class="post"><a href="/blog/%s.html"><img src="/blog/images/%s" width="600" height="315" fetchpriority="high" decoding="async" alt="%s"><h2>%s</h2><p>%s</p></a></li>'%(slug,thumb,alt,h2,p)
+    if '/blog/%s.html'%slug in s:
+        # card already exists: refresh its text in place instead of adding a duplicate
+        s=re.sub(r'<li class="post"><a href="/blog/%s\.html">.*?</a></li>'%re.escape(slug), card, s, count=1, flags=re.S)
+    else:
+        s=s.replace('<ul class="posts">','<ul class="posts">'+card,1)
+    s=s.replace('<img src="/blog/images/thumb-athkar.webp" width="600" height="315" fetchpriority="high"','<img src="/blog/images/thumb-athkar.webp" width="600" height="315" loading="lazy"',1)
+    open('blog.html','w',encoding='utf-8').write(s)
+    # keep blog.html's freshness signal in step with the cards
+    if os.path.exists('sitemap.xml'):
+        sm=open('sitemap.xml',encoding='utf-8').read()
+        sm2=re.sub(r'(<loc>https://prayertimessaudi\.com/blog\.html</loc><lastmod>)[^<]*(</lastmod>)',
+                   r'\g<1>'+date+r'\g<2>', sm)
+        if sm2!=sm: open('sitemap.xml','w',encoding='utf-8').write(sm2)
+
+def add_xml(slug, date='2026-12-10'):
+    os.chdir(REPO)
+    s=open('articles.xml',encoding='utf-8').read()
+    e='<url><loc>https://prayertimessaudi.com/blog/%s.html</loc><lastmod>%s</lastmod></url>\n'%(slug, date)
+    s=s.replace('</urlset>',e+'</urlset>')
+    open('articles.xml','w',encoding='utf-8').write(s)
+
+def add_inlink(path, anchor_text, href, before):
+    """Insert a related-link paragraph immediately BEFORE the block that contains `before`.
+
+    If `before` is plain text (a heading title) the link goes before the opening tag of
+    that heading, never inside it: a <p> inside <h2> is invalid HTML and rewrites the
+    heading text.
+    """
+    os.chdir(REPO)
+    s=open(path,encoding='utf-8').read()
+    if href in s: return False
+    add='<p><a href="%s"><strong>%s</strong></a></p>\n'%(href,anchor_text)
+    assert before in s, path
+    i=s.index(before)
+    if not before.lstrip().startswith('<'):
+        j=s.rfind('<', 0, i)
+        if j != -1: i=j
+    s=s[:i]+add+s[i:]
+    open(path,'w',encoding='utf-8').write(s)
+    return True
