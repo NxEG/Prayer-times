@@ -11,6 +11,9 @@ if [ "${PRAYER_SKIP_PULL:-0}" != "1" ]; then git pull -q --rebase origin main; f
 
 fail() { echo "REFUSING PUSH: $*"; exit 1; }
 
+# 0) nothing goes to a public repo before a secret scan
+bash "$(dirname "$0")/secret_scan.sh" "$REPO" || fail "secret scan failed"
+
 # 1) the generated sitemaps must be untouched, except that sitemap.xml may move the
 #    lastmod of the blog index (blog.html has no dateModified of its own).
 git diff --quiet -- cities.xml        || fail "cities.xml was modified by this run"
