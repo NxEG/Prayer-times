@@ -1,7 +1,7 @@
 import re
 # -*- coding: utf-8 -*-
 import re, os
-REPO='/tmp/sites/prayer'
+REPO=os.environ.get('PRAYER_REPO') or os.getcwd()
 TPL='blog/times-differ-between-apps.html'
 
 def build_page(slug, title, desc, body, cover_name, cover_alt, faq, keywords):
@@ -22,7 +22,7 @@ def build_page(slug, title, desc, body, cover_name, cover_alt, faq, keywords):
     head=re.sub(r'(<meta property="og:image:alt" content=")[^"]*(")',r'\g<1>%s\g<2>'%cover_alt,head)
     head=re.sub(r'(<meta name="twitter:image:alt" content=")[^"]*(")',r'\g<1>%s\g<2>'%cover_alt,head)
     head=head.replace('<style>main>article{max-width:760px;margin-inline:auto}</style>',
-        open('/tmp/build4/article.css',encoding='utf-8').read())
+        open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'article.css'),encoding='utf-8').read())
     ld_a='{"@context":"https://schema.org","@type":"Article","@id":"%s#article","headline":"%s","mainEntityOfPage":"%s","inLanguage":"ar","datePublished":"2026-12-10","dateModified":"2026-12-10","image":"https://prayertimessaudi.com/blog/images/%s","author":{"@type":"Organization","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/"},"publisher":{"@id":"https://prayertimessaudi.com/#org"},"description":"%s","keywords":"%s"}'%(URL,title,URL,cover_name,desc,keywords)
     ld_b='{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"%s#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://prayertimessaudi.com/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://prayertimessaudi.com/blog.html"},{"@type":"ListItem","position":3,"name":"%s","item":"%s"}]}'%(URL,re.sub(r'<[^>]+>','',title).split(':')[0],URL)
     ld_f='{"@context":"https://schema.org","@type":"FAQPage","mainEntity":['+','.join('{"@type":"Question","name":"%s","acceptedAnswer":{"@type":"Answer","text":"%s"}}'%q for q in faq)+']}'

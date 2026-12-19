@@ -1,10 +1,19 @@
 # -*- coding: utf-8 -*-
 """Generic Prayer PDF-unit builder: spec dict -> PDF + cover + download page + card/xml/inlink."""
 import json, re, os, shutil, subprocess, sys
-sys.path.insert(0, '/tmp/build4')
+
+TOOLS = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, TOOLS)
 import pagegen
 
-REPO = '/tmp/sites/prayer'
+# Paths come from the environment so the toolchain runs from anywhere:
+#   PRAYER_REPO    the site checkout (default: current directory)
+#   PRAYER_COVERS  the cover generator directory (default: tools/covers)
+REPO = os.environ.get('PRAYER_REPO') or os.getcwd()
+WORK = os.environ.get('PRAYER_WORK') or os.path.join(COVERS if False else (os.environ.get('PRAYER_COVERS') or os.path.join(TOOLS,'covers')), '..', 'work')
+WORK = os.path.abspath(WORK)
+os.makedirs(WORK, exist_ok=True)
+COVERS = os.environ.get('PRAYER_COVERS') or os.path.join(TOOLS, 'covers')
 TODAY = '2026-12-19'
 MONTH_AR = 'ديسمبر'
 
@@ -26,26 +35,26 @@ def build(s):
     }
     if s.get("css_extra"): spec["css_extra"] = s["css_extra"]
     if s.get('big'): spec['big'] = True
-    jp = '/tmp/build4/%s-pdf.json' % slug
+    jp = os.path.join(WORK, '%s-pdf.json' % slug)
     json.dump(spec, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    subprocess.run([sys.executable, '/tmp/build4/pdfgen.py', jp], check=True, stdout=subprocess.DEVNULL)
-    info = subprocess.run(['pdfinfo', '/tmp/%s.pdf' % slug], capture_output=True, text=True).stdout
+    subprocess.run([sys.executable, os.path.join(TOOLS, 'pdfgen.py'), jp], check=True, stdout=subprocess.DEVNULL)
+    info = subprocess.run(['pdfinfo', os.path.join(WORK, '%s.pdf' % slug)], capture_output=True, text=True).stdout
     pages = int([l for l in info.splitlines() if l.startswith('Pages')][0].split()[1])
     os.makedirs('blog/files', exist_ok=True)
-    shutil.copy('/tmp/%s.pdf' % slug, 'blog/files/%s.pdf' % slug)
+    shutil.copy(os.path.join(WORK, '%s.pdf' % slug), 'blog/files/%s.pdf' % slug)
     size = os.path.getsize('blog/files/%s.pdf' % slug)
     kb = ((size // 1024) // 5 + 1) * 5
 
     # 2. cover
     cspec = {"site": "prayer", "name": "p-" + slug, "ill": "pdfdoc", "badge": "تحميل PDF",
              "title": s['c_title'], "sub": s['c_sub'], "cap1": "", "cap2": ""}
-    json.dump(cspec, open('/tmp/covers/spec-%s.json' % slug, 'w', encoding='utf-8'), ensure_ascii=False)
-    subprocess.run([sys.executable, '/tmp/covers/mk.py', '/tmp/covers/spec-%s.json' % slug], check=True, capture_output=True)
+    json.dump(cspec, open(os.path.join(COVERS, 'spec-%s.json' % slug), 'w', encoding='utf-8'), ensure_ascii=False)
+    subprocess.run([sys.executable, os.path.join(COVERS, 'mk.py'), os.path.join(COVERS, 'spec-%s.json' % slug)], check=True, capture_output=True)
     subprocess.run(['google-chrome', '--headless=new', '--no-sandbox', '--disable-gpu', '--hide-scrollbars',
                     '--force-device-scale-factor=1', '--window-size=1200,630',
-                    '--screenshot=/tmp/covers/p-%s.png' % slug, 'file:///tmp/covers/p-%s.html' % slug], check=True, capture_output=True)
+                    '--screenshot=' + os.path.join(COVERS, 'p-%s.png' % slug), 'file://' + os.path.join(COVERS, 'p-%s.html' % slug)], check=True, capture_output=True)
     from PIL import Image
-    im = Image.open('/tmp/covers/p-%s.png' % slug).convert('RGB')
+    im = Image.open(os.path.join(COVERS, 'p-%s.png' % slug)).convert('RGB')
     im.save('blog/images/cover-%s.jpg' % slug, quality=88, optimize=True, progressive=True)
     im.resize((600, 315), Image.LANCZOS).save('blog/images/thumb-%s.webp' % slug, quality=86, method=6)
 

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-import sys; sys.path.insert(0,'/tmp/build4')
+import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from unit import build
 S = {
  "css_extra": ".tight .card{padding:2.6mm 3.6mm;margin-bottom:2.6mm} .tight .dhikr{font-size:12.6pt;line-height:1.78} .tight .note p,.tight .note li{font-size:9.5pt;line-height:1.5}",
