@@ -1,7 +1,16 @@
 name: update-prayer-times
-# ONE scheduled run per day, and it is the only one.
-# 21:45 UTC is 00:45 Asia/Riyadh, the first minute of the Riyadh day the builders
-# write for. Until 16 Dec 2026 this workflow carried three crons plus a
+# TWO ways this job starts, and they have different jobs to do.
+# PRIMARY: the external safety-net trigger at 21:30 UTC = 00:30 Asia/Riyadh (the
+# Qannas agent calls workflow_dispatch). It is what actually rolls the Riyadh day,
+# because it is the only punctual clock we have.
+# BACKUP: the cron below, nominally 21:45 UTC = 00:45 Asia/Riyadh. GitHub's
+# scheduler fires queued crons 3-4 hours late (measured 189-250 minutes late on
+# 17-19 Dec 2026), so by the time it runs the primary has already written the day
+# and this run finds nothing to commit. That is the job being idempotent, not
+# failing: run 68 (16 Dec, event=schedule, started 09:37:56Z) pushed commit
+# 78f8f62 eight seconds later because there was work to do. If the primary ever
+# stops, this run still rolls the day, just at about 04:00 Asia/Riyadh.
+# Until 16 Dec 2026 this workflow carried three crons plus a
 # repository_dispatch trigger; GitHub's scheduler fires queued crons hours late and
 # in bursts, so the repo collected up to seven runs a day (60,61,63,64,66,67,68 on
 # 16 Dec) and a stamp commit each time. workflow_dispatch stays for a deliberate
@@ -101,7 +110,11 @@ jobs:
           git config user.name "prayer-times-bot"
           git config user.email "bot@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || git commit -m "chore: daily prayer times refresh $(TZ=Asia/Riyadh date +%F) + sitemap lastmod stamp"
+          if git diff --cached --quiet; then
+            echo "nothing to do: pages already on $(TZ=Asia/Riyadh date +%F)"
+            exit 0
+          fi
+          git commit -m "chore: daily prayer times refresh $(TZ=Asia/Riyadh date +%F) + sitemap lastmod stamp"
           git push
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
