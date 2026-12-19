@@ -1,3 +1,6 @@
 __pycache__/
 work/
 *.pyc
+tools/covers/p-*.png
+tools/covers/p-*.html
+tools/covers/spec-*.json
