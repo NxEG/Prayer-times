@@ -57,6 +57,28 @@ print("articles.xml ok: %d URLs, +%d new, %d restamped" % (len(new), added, len(
 for u in restamped: print("  restamped:", u, old[u], "->", new[u])
 PY
 
+
+# 2b) every existing blog page touched by this run must carry a moved dateModified,
+#     otherwise the sitemap says the page is older than the change it just got
+python3 - <<'PY' || exit 1
+import re, subprocess, sys
+base = subprocess.run(["git","rev-parse","origin/main"],capture_output=True,text=True,check=True).stdout.strip()
+changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html"],capture_output=True,text=True,check=True).stdout.split()
+bad = []
+for p in changed:
+    if p.endswith("blog.html"): continue
+    old = subprocess.run(["git","show","%s:%s" % (base,p)],capture_output=True,text=True).stdout
+    if not old: continue
+    try: new = open(p,encoding="utf-8").read()
+    except FileNotFoundError: continue
+    o = re.search(r'"dateModified":"([^"]*)"', old); n = re.search(r'"dateModified":"([^"]*)"', new)
+    if o and n and o.group(1) == n.group(1):
+        bad.append((p, n.group(1)))
+if bad:
+    print("REFUSING PUSH: page changed but dateModified did not move:", bad[:5]); sys.exit(1)
+print("dateModified ok on %d touched page(s)" % len([p for p in changed if not p.endswith('blog.html')]))
+PY
+
 # 3) the site's own validator: XML parses and the required static pages are still listed
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
 echo "guard passed"

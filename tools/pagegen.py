@@ -1,7 +1,8 @@
 import re
 # -*- coding: utf-8 -*-
-import re, os
+import re, os, sys
 REPO=os.environ.get('PRAYER_REPO') or os.getcwd()
+TODAY='2026-12-20'
 TPL='blog/times-differ-between-apps.html'
 
 def build_page(slug, title, desc, body, cover_name, cover_alt, faq, keywords):
@@ -62,6 +63,28 @@ def add_xml(slug, date='2026-12-10'):
     s=s.replace('</urlset>',e+'</urlset>')
     open('articles.xml','w',encoding='utf-8').write(s)
 
+
+def stamp_page(path, date=None):
+    """Move a page's dateModified and its articles.xml lastmod to the publish date.
+
+    Any edit to an existing page is a visible content change, so the page and the
+    sitemap entry must carry the new date. Callers pass the date explicitly; the
+    module default comes from unit.TODAY.
+    """
+    os.chdir(REPO)
+    date = date or getattr(sys.modules.get('__main__'), 'TODAY', None) or TODAY
+    s = open(path, encoding='utf-8').read()
+    s2 = re.sub(r'"dateModified":"[^"]*"', '"dateModified":"%s"' % date, s, count=1)
+    if s2 != s:
+        open(path, 'w', encoding='utf-8').write(s2)
+    slug = os.path.basename(path)[:-5]
+    x = open('articles.xml', encoding='utf-8').read()
+    x2 = re.sub(r'(<loc>https://prayertimessaudi\.com/blog/%s\.html</loc><lastmod>)[^<]*(</lastmod>)' % re.escape(slug),
+                r'\g<1>%s\g<2>' % date, x, count=1)
+    if x2 != x:
+        open('articles.xml', 'w', encoding='utf-8').write(x2)
+    return date
+
 def add_inlink(path, anchor_text, href, before):
     """Insert a related-link paragraph immediately BEFORE the block that contains `before`.
 
@@ -80,4 +103,5 @@ def add_inlink(path, anchor_text, href, before):
         if j != -1: i=j
     s=s[:i]+add+s[i:]
     open(path,'w',encoding='utf-8').write(s)
+    stamp_page(path)
     return True

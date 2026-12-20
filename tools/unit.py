@@ -18,6 +18,7 @@ TODAY = '2026-12-19'
 MONTH_AR = 'ديسمبر'
 
 def build(s):
+    pagegen.TODAY = TODAY
     os.chdir(REPO)
     slug = s['slug']
     url = 'https://prayertimessaudi.com/blog/%s.html' % slug
