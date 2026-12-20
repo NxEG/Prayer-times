@@ -53,7 +53,26 @@ if missing:
     print("REFUSING PUSH: articles.xml lost %d URLs: %s" % (len(missing), missing[:5])); sys.exit(1)
 restamped = [u for u in old if u in new and old[u] != new[u]]
 added = len(set(new) - set(old))
-print("articles.xml ok: %d URLs, +%d new, %d restamped" % (len(new), added, len(restamped)))
+# a restamp is only legitimate when that page's own dateModified moved in this batch:
+# otherwise the sitemap claims freshness the page does not have
+import os, re
+unjust = []
+for u in restamped:
+    slug = u.rstrip("/").split("/")[-1]
+    if slug.endswith(".html"): slug = slug[:-5]
+    path = "blog/%s.html" % slug
+    if not os.path.exists(path):
+        unjust.append((u, "no page file")); continue
+    before = subprocess.run(["git","show","%s:%s" % (sys.argv[1], path)],capture_output=True,text=True).stdout
+    ob = re.search(r'"dateModified":"([^"]*)"', before)
+    nb = re.search(r'"dateModified":"([^"]*)"', open(path,encoding="utf-8").read())
+    if not ob or not nb:
+        unjust.append((u, "no dateModified")); continue
+    if ob.group(1) == nb.group(1):
+        unjust.append((u, "page dateModified did not move (%s)" % nb.group(1)))
+if unjust:
+    print("REFUSING PUSH: articles.xml restamped a page whose content date did not move:", unjust[:5]); sys.exit(1)
+print("articles.xml ok: %d URLs, +%d new, %d restamped (all matched by a moved page date)" % (len(new), added, len(restamped)))
 for u in restamped: print("  restamped:", u, old[u], "->", new[u])
 PY
 
