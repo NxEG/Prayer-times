@@ -82,7 +82,7 @@ PY
 python3 - <<'PY' || exit 1
 import re, subprocess, sys
 base = subprocess.run(["git","rev-parse","origin/main"],capture_output=True,text=True,check=True).stdout.strip()
-changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html"],capture_output=True,text=True,check=True).stdout.split()
+changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html","*.html"],capture_output=True,text=True,check=True).stdout.split()
 bad = []
 for p in changed:
     if p.endswith("blog.html"): continue
@@ -90,11 +90,15 @@ for p in changed:
     if not old: continue
     try: new = open(p,encoding="utf-8").read()
     except FileNotFoundError: continue
-    o = re.search(r'"dateModified":"([^"]*)"', old); n = re.search(r'"dateModified":"([^"]*)"', new)
-    if o and n and o.group(1) == n.group(1):
-        bad.append((p, n.group(1)))
+    import datetime
+    today = datetime.date.today().isoformat()
+    n = re.search(r'"dateModified"\s*:\s*"([^"]*)"', new)
+    if not n:
+        bad.append((p, "no dateModified")); continue
+    if n.group(1) != today:
+        bad.append((p, "dateModified is %s, publish date is %s" % (n.group(1), today)))
 if bad:
-    print("REFUSING PUSH: page changed but dateModified did not move:", bad[:5]); sys.exit(1)
+    print("REFUSING PUSH: page changed but dateModified does not carry the publish date:", bad[:5]); sys.exit(1)
 print("dateModified ok on %d touched page(s)" % len([p for p in changed if not p.endswith('blog.html')]))
 PY
 
