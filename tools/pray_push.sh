@@ -86,6 +86,10 @@ from zoneinfo import ZoneInfo
 import datetime
 base = subprocess.run(["git","rev-parse","origin/main"],capture_output=True,text=True,check=True).stdout.strip()
 changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html","*.html"],capture_output=True,text=True,check=True).stdout.split()
+# a brand-new page is untracked, so git diff never lists it: add it by hand
+untracked = subprocess.run(["git","ls-files","--others","--exclude-standard","--","blog/*.html","*.html"],
+                           capture_output=True,text=True,check=True).stdout.split()
+changed = sorted(set(changed) | set(untracked))
 bad = []
 NO_DATE = {"blog.html", "privacy-policy.html", "terms-of-use.html",
            "404.html", "jedah.html", "hijri-converter.html", "strategy-topical-map.html"}

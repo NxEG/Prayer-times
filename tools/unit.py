@@ -14,7 +14,10 @@ WORK = os.environ.get('PRAYER_WORK') or os.path.join(COVERS if False else (os.en
 WORK = os.path.abspath(WORK)
 os.makedirs(WORK, exist_ok=True)
 COVERS = os.environ.get('PRAYER_COVERS') or os.path.join(TOOLS, 'covers')
-TODAY = '2026-12-20'
+import datetime as _dt
+from zoneinfo import ZoneInfo as _ZI
+# publish date in Riyadh time, so a late-evening run never stamps yesterday
+TODAY = _dt.datetime.now(_ZI('Asia/Riyadh')).date().isoformat()
 MONTH_AR = 'ديسمبر'
 
 def build(s):
