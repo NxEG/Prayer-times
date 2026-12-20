@@ -14,7 +14,7 @@ WORK = os.environ.get('PRAYER_WORK') or os.path.join(COVERS if False else (os.en
 WORK = os.path.abspath(WORK)
 os.makedirs(WORK, exist_ok=True)
 COVERS = os.environ.get('PRAYER_COVERS') or os.path.join(TOOLS, 'covers')
-TODAY = '2026-12-19'
+TODAY = '2026-12-20'
 MONTH_AR = 'ديسمبر'
 
 def build(s):

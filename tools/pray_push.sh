@@ -64,8 +64,9 @@ for u in restamped:
     if not os.path.exists(path):
         unjust.append((u, "no page file")); continue
     before = subprocess.run(["git","show","%s:%s" % (sys.argv[1], path)],capture_output=True,text=True).stdout
-    ob = re.search(r'"dateModified":"([^"]*)"', before)
-    nb = re.search(r'"dateModified":"([^"]*)"', open(path,encoding="utf-8").read())
+    pat = r'"dateModified"\s*:\s*"([^"]*)"'
+    ob = re.search(pat, before)
+    nb = re.search(pat, open(path,encoding="utf-8").read())
     if not ob or not nb:
         unjust.append((u, "no dateModified")); continue
     if ob.group(1) == nb.group(1):
@@ -80,18 +81,21 @@ PY
 # 2b) every existing blog page touched by this run must carry a moved dateModified,
 #     otherwise the sitemap says the page is older than the change it just got
 python3 - <<'PY' || exit 1
-import re, subprocess, sys
+import os, re, subprocess, sys
+from zoneinfo import ZoneInfo
+import datetime
 base = subprocess.run(["git","rev-parse","origin/main"],capture_output=True,text=True,check=True).stdout.strip()
 changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html","*.html"],capture_output=True,text=True,check=True).stdout.split()
 bad = []
+NO_DATE = {"blog.html", "privacy-policy.html", "terms-of-use.html",
+           "404.html", "jedah.html", "hijri-converter.html", "strategy-topical-map.html"}
 for p in changed:
-    if p.endswith("blog.html"): continue
+    if os.path.basename(p) in NO_DATE: continue
     old = subprocess.run(["git","show","%s:%s" % (base,p)],capture_output=True,text=True).stdout
-    if not old: continue
+    # a new page has no previous version: it still has to carry the publish date
     try: new = open(p,encoding="utf-8").read()
     except FileNotFoundError: continue
-    import datetime
-    today = datetime.date.today().isoformat()
+    today = datetime.datetime.now(ZoneInfo("Asia/Riyadh")).date().isoformat()
     n = re.search(r'"dateModified"\s*:\s*"([^"]*)"', new)
     if not n:
         bad.append((p, "no dateModified")); continue

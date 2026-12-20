@@ -74,7 +74,7 @@ def stamp_page(path, date=None):
     os.chdir(REPO)
     date = date or getattr(sys.modules.get('__main__'), 'TODAY', None) or TODAY
     s = open(path, encoding='utf-8').read()
-    s2 = re.sub(r'"dateModified":"[^"]*"', '"dateModified":"%s"' % date, s, count=1)
+    s2 = re.sub(r'("dateModified"\s*:\s*")[^"]*(")', lambda m: m.group(1) + date + m.group(2), s, count=1)
     if s2 != s:
         open(path, 'w', encoding='utf-8').write(s2)
     slug = os.path.basename(path)[:-5]
