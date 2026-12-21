@@ -66,9 +66,10 @@ if removals:
     not_missing = [u for u in removals if u not in missing]
     if not_missing:
         print("REFUSING PUSH: PRAYER_SITEMAP_REMOVE names URLs that are not being removed:", not_missing[:5]); sys.exit(1)
-    who = (os.environ.get("PRAYER_SITEMAP_REMOVE_BY")
-           or subprocess.run(["git","config","user.email"],capture_output=True,text=True).stdout.strip()
-           or os.environ.get("USER","unknown"))
+    who = os.environ.get("PRAYER_SITEMAP_REMOVE_BY", "").strip()
+    if not who:
+        print("REFUSING PUSH: PRAYER_SITEMAP_REMOVE_BY is required (who is making this removal); "
+              "there is no default, a log line without an identity is worthless"); sys.exit(1)
     when = subprocess.run(["date","-u","+%Y-%m-%dT%H:%M:%SZ"],capture_output=True,text=True).stdout.strip()
     log = "tools/sitemap-removals.log"
     with open(log,"a",encoding="utf-8") as fh:
