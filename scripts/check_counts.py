@@ -93,9 +93,43 @@ def spec_items(slug):
                 return None
     return None
 
-def pdf_text(pdf):
-    r = subprocess.run(['pdftotext', pdf, '-'], capture_output=True, text=True)
+def pdf_text(pdf, first_page=None):
+    cmd = ['pdftotext'] + (['-f', str(first_page), '-l', str(first_page)] if first_page else []) + [pdf, '-']
+    r = subprocess.run(cmd, capture_output=True, text=True)
     return r.stdout if r.returncode == 0 else ''
+
+PAGE_WORDS = {'الأولى': 1, 'الأول': 1, 'الثانية': 2, 'الثاني': 2, 'الثالثة': 3, 'الثالث': 3,
+              'الرابعة': 4, 'الرابع': 4, 'الخامسة': 5, 'الخامس': 5, 'السادسة': 6, 'السادس': 6}
+CONTENT = ('نص', 'دعاء', 'ذكر', 'أذكار', 'بطاق', 'صيغ', 'صيغة', 'جمل', 'الحديث')
+
+
+def page_ref_defects(page_html_text, pdf_all, pdf_first, pages, page):
+    """A page number inside the prose is a claim about the file's layout.
+
+    «نص الدعاء في الصفحة الأولى» is wrong when page 1 is the cover, and «الصفحة
+    الخامسة» is wrong in a three-page file. Both the page and the PDF carry such
+    sentences, so both are scanned.
+    """
+    out = []
+    looks_cover = 'prayertimessaudi.com' in pdf_first and 'تاريخ الأخذ' in norm(pdf_first)
+    for where, text in (('page', page_html_text), ('PDF', pdf_all)):
+        t = norm(text)
+        for m in re.finditer(r'الصفحة\s+(ال[\u0621-\u064A]+)', t):
+            n = PAGE_WORDS.get(m.group(1))
+            if not n:
+                continue
+            if n > pages:
+                out.append('%s: %s says "%s" but the PDF has %d pages' % (page, where, m.group(0), pages))
+                continue
+            if n == 1 and looks_cover:
+                near = t[max(0, m.start() - 50):m.end() + 70]
+                if 'غلاف' in near:
+                    continue
+                if any(w in near for w in CONTENT):
+                    out.append('%s: %s says "%s" about the text, but page 1 of the PDF is the cover'
+                               % (page, where, m.group(0)))
+    return out
+
 
 def page_counts(text):
     """Only claims about the file's own length: «الملف أربع صفحات», «بحجم A4
@@ -241,6 +275,8 @@ def check(page):
             if items is not None and len(items) != cards:
                 bad.append('%s: spec has %d items but the page renders %d cards' % (page, len(items), cards))
             body_txt = pdf_text(pdf)
+
+            bad.extend(page_ref_defects(visible, body_txt, pdf_text(pdf, first_page=1), pages, page))
             if re.search(r'[{}]', body_txt):
                 bad.append('%s: the PDF text still contains a {token} (fill did not reach the file)' % page)
             # NOTE: the cards inside the PDF cannot be counted from its text layer:
