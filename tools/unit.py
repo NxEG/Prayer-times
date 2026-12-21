@@ -25,6 +25,7 @@ def _sections(s):
     ps = s.get('page_section')
     if ps:
         d = {"h": ps['h']}
+        if ps.get('brk'): d["brk"] = True
         if ps.get('p'): d["p"] = ps['p']
         if ps.get('ul'): d["ul"] = ps['ul']
         secs = secs + [d]
