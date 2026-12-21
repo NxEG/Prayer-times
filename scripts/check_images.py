@@ -21,7 +21,9 @@ else:
             if f.endswith('.html'):
                 PAGES.append(os.path.join(d, f) if d != '.' else f)
 
-REF = re.compile(r'''(?:src|href)\s*=\s*["']([^"'#?]+)["']''')
+# content= matters as much as src=: og:image and twitter:image are what a link
+# preview shows, and a broken one is invisible on the page itself.
+REF = re.compile(r'''(?:src|href|content)\s*=\s*["']([^"'#?]+)["']''')
 SKIP = ('http://', 'https://', '//', 'data:', 'mailto:', 'tel:', '#', 'javascript:')
 
 missing = []

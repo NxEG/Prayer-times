@@ -201,6 +201,18 @@ if pages:
 subprocess.run([sys.executable, "scripts/check_images.py"])
 PYIMG
 
+# 2d) the numbers a page states must be the numbers its own file has
+python3 - <<'PYCNT' || exit 1
+import subprocess, sys
+base = subprocess.run(["git","rev-parse","origin/main"],capture_output=True,text=True,check=True).stdout.strip()
+changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html"],capture_output=True,text=True,check=True).stdout.split()
+untracked = subprocess.run(["git","ls-files","--others","--exclude-standard","--","blog/*.html"],capture_output=True,text=True,check=True).stdout.split()
+pages = sorted(set(changed) | set(untracked))
+if pages:
+    r = subprocess.run([sys.executable, "scripts/check_counts.py"] + pages)
+    if r.returncode: sys.exit(1)
+PYCNT
+
 # 3) the site's own validator: XML parses and the required static pages are still listed
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
 echo "guard passed"

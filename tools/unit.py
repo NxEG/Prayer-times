@@ -86,8 +86,8 @@ def build(s):
     DATE_MOD = s.get('date_modified', TODAY)
     PGW = {1:'صفحة واحدة',2:'صفحتان',3:'ثلاث صفحات',4:'أربع صفحات',5:'خمس صفحات',6:'ست صفحات'}.get(pages,'%d صفحات' % pages)
     # sheets = physical paper. Double-sided halves the count, single-sided keeps it.
-    SHEET_DS = {1:'ورقة واحدة',2:'ورقتان',3:'ثلاث أوراق',4:'أربع أوراق'}.get((pages+1)//2, '%d أوراق' % ((pages+1)//2))
-    SHEET_SS = {1:'ورقة واحدة',2:'ورقتان',3:'ثلاث أوراق',4:'أربع أوراق'}.get(pages, '%d أوراق' % pages)
+    SHEET_DS = {1:'ورقة واحدة',2:'ورقتان',3:'ثلاث أوراق',4:'أربع أوراق',5:'خمس أوراق',6:'ست أوراق'}.get((pages+1)//2, '%d أوراق' % ((pages+1)//2))
+    SHEET_SS = {1:'ورقة واحدة',2:'ورقتان',3:'ثلاث أوراق',4:'أربع أوراق',5:'خمس أوراق',6:'ست أوراق'}.get(pages, '%d أوراق' % pages)
     PRINT_CLAUSE = 'عدد الأوراق المطلوبة %s على الوجهين، أو %s على وجه واحد' % (SHEET_DS, SHEET_SS)
     def fill(t):
         return (t.replace('{pages_word}', PGW)
@@ -96,7 +96,13 @@ def build(s):
                  .replace('{sheets_ss_word}', SHEET_SS)
                  .replace('{sheets_word}', SHEET_DS)
                  .replace('{pages}', str(pages)))
-    s = {k: (fill(v) if isinstance(v, str) else v if isinstance(v, dict) else [fill(x) if isinstance(x, str) else x for x in v]) for k, v in s.items()}
+    def deep(o):
+        if isinstance(o, str): return fill(o)
+        if isinstance(o, list): return [deep(x) for x in o]
+        if isinstance(o, tuple): return tuple(deep(x) for x in o)
+        if isinstance(o, dict): return {k: deep(v) for k, v in o.items()}
+        return o
+    s = deep(s)
     s['faq'] = [(fill(q), fill(a)) for q, a in s['faq']]
     s['whatsin'] = [fill(x) for x in s['whatsin']]
     s['howto'] = [fill(x) for x in s['howto']]
@@ -190,11 +196,22 @@ def build(s):
     page = head + '\n<body>' + t[t.index('<svg width="0"'):t.index('<main id="main">')] + '<main id="main">\n' + BODY + tail
     open('blog/%s.html' % slug, 'w', encoding='utf-8').write(page)
 
+
     # 4. card + sitemap + inlink
-    if slug not in open('blog.html', encoding='utf-8').read():
-        pagegen.add_card(slug, 'thumb-%s.webp' % slug, ALT, TITLE, s['card_desc'], DATE_PUB)
+    # the card is refreshed on every build: a card that still carries the old
+    # count is exactly the defect this builder is meant to prevent
+    is_new = slug not in open('articles.xml', encoding='utf-8').read()
+    pagegen.add_card(slug, 'thumb-%s.webp' % slug, ALT, TITLE, s['card_desc'], DATE_MOD)
+    if is_new:
         pagegen.add_xml(slug, TODAY)
         pagegen.add_inlink(s['inlink'], s['inlink_label'], '/blog/%s.html' % slug, s['inlink_after'])
+    # the numbers the page states must be the numbers the file has: three times in
+    # one day a unit grew and the prose did not follow. This fails the build.
+    chk = subprocess.run([sys.executable, os.path.join(os.path.dirname(TOOLS), 'scripts', 'check_counts.py'),
+                          'blog/%s.html' % slug], capture_output=True, text=True)
+    if chk.returncode:
+        sys.stderr.write(chk.stdout + chk.stderr)
+        raise SystemExit('unit.py: the page states a number its own file does not have (%s)' % slug)
     # a rebuild must move articles.xml's lastmod with the page's own dateModified
     ax = 'articles.xml'
     if os.path.exists(ax):
