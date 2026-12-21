@@ -144,17 +144,18 @@ changed = sorted(set(changed) | set(untracked))
 # tools/ holds build templates (cover HTML), not site pages: they carry no dateModified
 changed = [c for c in changed if not c.startswith("tools/")]
 bad = []
-NO_DATE = {"blog.html", "privacy-policy.html", "terms-of-use.html",
-           "404.html", "jedah.html", "hijri-converter.html", "strategy-topical-map.html"}
-# pages without a dateModified are exempt from that check, but not from freshness:
-# their only freshness signal is sitemap.xml lastmod, so it must carry the publish date
+# Only these three pages carry no dateModified, and they are named one by one on
+# purpose: a general "skip pages without a date" rule silently excused any new page
+# that forgot one. Every other page a batch touches must carry the publish date.
+EXEMPT = {"404.html", "jedah.html", "strategy-topical-map.html"}
+# the exempt pages still need a freshness signal: their sitemap.xml lastmod must move
 import xml.etree.ElementTree as ET
 _NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 _sm = ET.fromstring(open("sitemap.xml", encoding="utf-8").read())
 _sm_last = {e.findtext(_NS+"loc"): (e.findtext(_NS+"lastmod") or "") for e in _sm.findall(_NS+"url")}
 _today = datetime.datetime.now(ZoneInfo("Asia/Riyadh")).date().isoformat()
 for p in changed:
-    if os.path.basename(p) in NO_DATE:
+    if os.path.basename(p) in EXEMPT:
         loc = "https://prayertimessaudi.com/" + p
         if loc in _sm_last and _sm_last[loc] != _today:
             bad.append((p, "no dateModified and sitemap lastmod is %s, publish date is %s" % (_sm_last[loc], _today)))
@@ -166,7 +167,7 @@ for p in changed:
     today = datetime.datetime.now(ZoneInfo("Asia/Riyadh")).date().isoformat()
     n = re.search(r'"dateModified"\s*:\s*"([^"]*)"', new)
     if not n:
-        bad.append((p, "no dateModified")); continue
+        bad.append((p, "no dateModified: every page a batch touches must carry one")); continue
     if n.group(1) != today:
         bad.append((p, "dateModified is %s, publish date is %s" % (n.group(1), today)))
 if bad:

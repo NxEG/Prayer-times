@@ -48,6 +48,9 @@ def add_card(slug, thumb, alt, h2, p, date='2026-12-10'):
     else:
         s=s.replace('<ul class="posts">','<ul class="posts">'+card,1)
     s=s.replace('<img src="/blog/images/thumb-athkar.webp" width="600" height="315" fetchpriority="high"','<img src="/blog/images/thumb-athkar.webp" width="600" height="315" loading="lazy"',1)
+    # blog.html carries its own dateModified: a card change is a page change, so it moves here
+    s=re.sub(r'("@id":"https://prayertimessaudi\.com/blog\.html#blog".*?"dateModified":")[0-9]{4}-[0-9]{2}-[0-9]{2}(")',
+             lambda m: m.group(1)+date+m.group(2), s, count=1, flags=re.S)
     open('blog.html','w',encoding='utf-8').write(s)
     # keep blog.html's freshness signal in step with the cards
     if os.path.exists('sitemap.xml'):

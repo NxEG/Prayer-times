@@ -26,8 +26,12 @@ body { font-family:'Naskh',serif; color:#241a12; direction:rtl; }
 .big .card { padding:6.5mm 5mm; margin-bottom:6.5mm; }
 .big .dhikr { font-size:16.4pt; line-height:2.15; }
 .big .when { font-size:12pt; }
-.card { display:flex; gap:3.5mm; border:0.5mm solid #e2d9c9; border-radius:3mm; padding:3.9mm 4.4mm; margin-bottom:4.4mm; page-break-inside:avoid; }
+.card { display:flex; gap:3.5mm; border:0.5mm solid #e2d9c9; border-radius:3mm; padding:3.9mm 4.4mm; margin-bottom:4.4mm; page-break-inside:avoid; break-inside:avoid; }
 .brk { page-break-before:always; }
+/* a bullet must never split: a list item that does not fit moves whole to the next page */
+li { page-break-inside:avoid; break-inside:avoid; }
+ul, ol { orphans:2; widows:2; }
+
 .note.brk { margin-top:0; }
 .tight .card { padding:3.1mm 4mm; margin-bottom:3.1mm; }
 .tight .dhikr { font-size:13.3pt; line-height:1.85; }

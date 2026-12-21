@@ -47,7 +47,7 @@ def build(s):
     os.makedirs('blog/files', exist_ok=True)
     shutil.copy(os.path.join(WORK, '%s.pdf' % slug), 'blog/files/%s.pdf' % slug)
     size = os.path.getsize('blog/files/%s.pdf' % slug)
-    kb = ((size // 1024) // 5 + 1) * 5
+    kb = int(round((size / 1024) / 5)) * 5
 
     # 2. cover
     cspec = {"site": "prayer", "name": "p-" + slug, "ill": "pdfdoc", "badge": "تحميل PDF",
