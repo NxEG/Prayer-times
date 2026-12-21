@@ -20,6 +20,17 @@ from zoneinfo import ZoneInfo as _ZI
 TODAY = _dt.datetime.now(_ZI('Asia/Riyadh')).date().isoformat()
 MONTH_AR = 'ديسمبر'
 
+def _sections(s):
+    secs = list(s.get('sections', []))
+    ps = s.get('page_section')
+    if ps:
+        d = {"h": ps['h']}
+        if ps.get('p'): d["p"] = ps['p']
+        if ps.get('ul'): d["ul"] = ps['ul']
+        secs = secs + [d]
+    return secs
+
+
 def build(s):
     pagegen.TODAY = TODAY
     os.chdir(REPO)
@@ -33,7 +44,7 @@ def build(s):
       "slug": slug, "cover_title": s['cover_title'], "cover_sub": s['cover_sub'],
       "chips": s['chips'], "cover_meta": s['cover_meta'].replace('{date}', TODAY.replace('-', ' ') + ' م'),
       "cover_list": s['cover_list'], "warn": s['warn'],
-      "items": s['items'], "sections": s['sections'],
+      "items": s['items'], "sections": _sections(s),
       "method_p": s['method_p'], "method_ul": s['method_ul'], "src_box": s['src_box'],
       "tight": True,
     }
@@ -84,7 +95,7 @@ def build(s):
                  .replace('{sheets_ss_word}', SHEET_SS)
                  .replace('{sheets_word}', SHEET_DS)
                  .replace('{pages}', str(pages)))
-    s = {k: (fill(v) if isinstance(v, str) else [fill(x) if isinstance(x, str) else x for x in v]) for k, v in s.items()}
+    s = {k: (fill(v) if isinstance(v, str) else v if isinstance(v, dict) else [fill(x) if isinstance(x, str) else x for x in v]) for k, v in s.items()}
     s['faq'] = [(fill(q), fill(a)) for q, a in s['faq']]
     s['whatsin'] = [fill(x) for x in s['whatsin']]
     s['howto'] = [fill(x) for x in s['howto']]
@@ -94,6 +105,13 @@ def build(s):
     howto = ''.join('<li>%s</li>' % x for x in s['howto'])
     faq_html = ''.join('<h3>%s</h3>\n<p>%s</p>' % (q, a) for q, a in s['faq'])
     srcs = ''.join('<li>%s</li>' % x for x in s['sources'])
+    psec = ''
+    if s.get('page_section'):
+        _p = s['page_section']
+        psec = '<section class="warnsec">\n<h2>%s</h2>\n' % _p['h']
+        if _p.get('p'): psec += '<p>%s</p>\n' % _p['p']
+        if _p.get('ul'): psec += '<ul>\n%s\n</ul>\n' % ''.join('<li>%s</li>' % x for x in _p['ul'])
+        psec += '</section>\n'
     rel = ''.join('<li><a href="%s">%s</a></li>' % (h, l) for h, l in s['related'])
     BODY = '''
 <nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="/">الرئيسية</a></li><li><a href="/blog.html">المدونة</a></li><li aria-current="page">%(crumb)s</li></ol></nav>
@@ -122,6 +140,8 @@ def build(s):
 <h2>تنبيه على ما ليس في الورقة</h2>
 <p>%(notin)s</p>
 
+%(psec)s
+
 <h2>المصدر والمنهج</h2>
 <ul>
 %(methodul)s
@@ -137,7 +157,7 @@ def build(s):
 <section><h2>مقالات أخرى</h2><ul class="links">%(rel)s</ul></section></article>
 ''' % dict(crumb=CRUMB, title=TITLE, today=DATE_PUB, lead=s['lead'], cover=cover, alt=ALT, figcap=s['figcap'],
            pdf=pdfrel, btn=s['btn'], pages=pages, kb=kb, whatsin=whatsin, lh2=s['lh2'], lintro=s['lintro'],
-           lis=lis, howto=howto, notin=s['notin'],
+           lis=lis, howto=howto, notin=s['notin'], psec=psec,
            methodul=''.join('<li>%s</li>' % x for x in s['method_ul']), faq=faq_html, srcs=srcs, rel=rel)
 
     LD_ARTICLE = '{"@context":"https://schema.org","@type":"Article","@id":"%s#article","headline":"%s","mainEntityOfPage":"%s","inLanguage":"ar","datePublished":"%s","dateModified":"%s","image":"https://prayertimessaudi.com%s","author":{"@type":"Organization","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/"},"publisher":{"@id":"https://prayertimessaudi.com/#org"},"description":"%s","keywords":"%s"}' % (url, TITLE, url, DATE_PUB, DATE_MOD, cover, DESC, s['keywords'])
