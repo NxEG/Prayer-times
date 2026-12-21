@@ -108,6 +108,9 @@ def page_counts(text):
             if t[max(0, m.start() - 1):m.start()] == 'ل':
                 continue  # «الصفحتان الثانية والثالثة» names pages, it is not a total
             before = t[max(0, m.start() - 30):m.start()]
+            after = t[m.end():m.end() + 25]
+            if 'وجهين' in after or 'الوجهين' in after or before.rstrip().endswith('فيكون'):
+                continue  # «ويُطبع على وجهين فيكون صفحتين»: sheets, not pages
             if before.rstrip().endswith('على'):
                 continue  # «مرقّمة على صفحتين»: where the texts sit, not the file's length
             if 'الملف' in before or 'A4' in before or 'بحجم' in before:
@@ -207,7 +210,14 @@ def check(page):
                 bad.append('%s: says "%s" but quotes a text that is not card %d (card %d starts "%s")'
                            % (page, phrase, n, n, items[n - 1]['text'][:40]))
 
-    pdf = os.path.join(ROOT, 'blog', 'files', '%s.pdf' % slug)
+    # the download button names the real file; a page whose file is not <slug>.pdf
+    # used to be skipped by every PDF check without a word
+    m_href = re.search(r'class="dl-btn"[^>]*href="([^"]+\.pdf)"', html) or re.search(r'href="([^"]+\.pdf)"[^>]*class="dl-btn"', html)
+    pdf = None
+    if m_href:
+        pdf = os.path.join(ROOT, m_href.group(1).lstrip('/'))
+    if not pdf or not os.path.exists(pdf):
+        pdf = os.path.join(ROOT, 'blog', 'files', '%s.pdf' % slug)
     if os.path.exists(pdf):
         info = subprocess.run(['pdfinfo', pdf], capture_output=True, text=True).stdout
         m = re.search(r'^Pages:\s+(\d+)', info, re.M)
