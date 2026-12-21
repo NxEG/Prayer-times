@@ -54,6 +54,43 @@ def noun_then_number(text):
         return (m.group(0), UNITS[m.group(1)])
     return None
 
+ORDINALS = {'الأولى':1,'الأول':1,'الثانية':2,'الثاني':2,'الثالثة':3,'الثالث':3,'الرابعة':4,'الرابع':4,
+            'الخامسة':5,'الخامس':5,'السادسة':6,'السادس':6,'السابعة':7,'السابع':7,'الثامنة':8,'الثامن':8,
+            'التاسعة':9,'التاسع':9,'العاشرة':10,'العاشر':10,'الحادية عشرة':11,'الثانية عشرة':12}
+SHEETS = {'ورقة واحدة':1,'ورقتان':2,'ورقتين':2,'ثلاث أوراق':3,'أربع أوراق':4,'خمس أوراق':5,'ست أوراق':6}
+
+def ordinal_claims(text, card_nouns=('الجملة','الصيغة','البطاقة','النص','الفقرة','الذكر')):
+    """«الجملة الخامسة» on a ten-card page: the reader counts, so this is a claim."""
+    t = norm(text)
+    out = []
+    for noun in card_nouns:
+        for m in re.finditer(re.escape(norm(noun)) + r'\s+(' + '|'.join(ORDINALS) + r')(?![\u0621-\u064A])', t):
+            out.append((m.group(0), ORDINALS[m.group(1)]))
+    return out
+
+def sheet_claims(text):
+    """«ورقتان على الوجهين» is a claim about the printed sheet count."""
+    t = norm(text)
+    out = []
+    for k, n in SHEETS.items():
+        for m in re.finditer(re.escape(norm(k)), t):
+            out.append((m.group(0), n))
+    return out
+
+def spec_items(slug):
+    path = os.path.join(ROOT, 'tools', 'work', '%s-pdf.json' % slug)
+    if not os.path.exists(path):
+        return None
+    try:
+        import json
+        return json.load(open(path, encoding='utf-8')).get('items')
+    except Exception:
+        return None
+
+def pdf_text(pdf):
+    r = subprocess.run(['pdftotext', pdf, '-'], capture_output=True, text=True)
+    return r.stdout if r.returncode == 0 else ''
+
 def page_counts(text):
     """Only claims about the file's own length: «الملف أربع صفحات», «بحجم A4
     وصفحتان». A sentence about where the texts sit («مرقّمة على صفحتين») or about
@@ -95,6 +132,8 @@ def check(page):
         return [re.sub(r'<[^>]+>', ' ', m.group(1)) for m in re.finditer(pat, html, flags)]
     fields = []
     fields += [('title', x) for x in grab(r'<title>(.*?)</title>')]
+    fields += [('og:title', x) for x in grab(r'<meta property="og:title" content="([^"]*)"')]
+    fields += [('twitter:title', x) for x in grab(r'<meta name="twitter:title" content="([^"]*)"')]
     fields += [('description', x) for x in grab(r'<meta (?:name|property)="(?:description|og:description|twitter:description)" content="([^"]*)"')]
     fields += [('h1', x) for x in grab(r'<h1>(.*?)</h1>')]
     fields += [('lead', x) for x in grab(r'<p class="lead">(.*?)</p>')]
@@ -102,6 +141,17 @@ def check(page):
     fields += [('card', card_desc_of(slug))]
     questions = grab(r'<h3>(.*?)</h3>')
     fields += [('FAQ question', x) for x in questions]
+    # every paragraph, not only the headline fields: «ثم أربع جمل مرقّمة» sat in an
+    # ordinary <p> on a six-card page and the field list walked straight past it
+    def total_claim(x):
+        """A paragraph only declares the file's count when it says so about the
+        file. «لماذا أربع جمل من خمس؟» and «أقصر ثلاث جمل فيه» describe a selection,
+        not a total, and must not fail the build."""
+        if any(w in x for w in ('لماذا', 'أقصر', 'من خمس', 'من أصل', 'اختيار', 'تركنا', 'المصدر', 'الصفحة المصدر')):
+            return False
+        return any(w in x for w in ('الملف', 'الورقة تجمع', 'الورقة تحمل', 'مرقّمة', 'في بطاقات'))
+    fields += [('paragraph', x) for x in grab(r'<p[^>]*>(.*?)</p>') if total_claim(x)]
+    fields += [('list item', x) for x in grab(r'<li[^>]*>(.*?)</li>') if total_claim(x)]
 
     bad = []
     for name, text in fields:
@@ -115,6 +165,12 @@ def check(page):
         if got and got[1] != cards:
             bad.append('%s: FAQ question says "%s" (%d) but the page renders %d cards' % (page, got[0], got[1], cards))
 
+    visible_all = re.sub(r'<(script|style).*?</\1>', ' ', html, flags=re.S)
+    visible_all = re.sub(r'<[^>]+>', ' ', visible_all)
+    for phrase, n in ordinal_claims(visible_all):
+        if n > cards:
+            bad.append('%s: says "%s" (%d) but the page renders only %d cards' % (page, phrase, n, cards))
+
     pdf = os.path.join(ROOT, 'blog', 'files', '%s.pdf' % slug)
     if os.path.exists(pdf):
         info = subprocess.run(['pdfinfo', pdf], capture_output=True, text=True).stdout
@@ -126,6 +182,22 @@ def check(page):
             for phrase, n in page_counts(visible):
                 if n != pages:
                     bad.append('%s: says "%s" (%d) but the PDF has %d pages' % (page, phrase, n, pages))
+            want_ds = (pages + 1) // 2
+            nv = norm(visible)
+            for phrase, n in sheet_claims(visible):
+                for m in re.finditer(re.escape(norm(phrase)), nv):
+                    after = nv[m.end():m.end() + 40]
+                    if 'الوجهين' in after and n != want_ds:
+                        bad.append('%s: says "%s" (%d sheets on both sides) but %d pages need %d'
+                                   % (page, phrase, n, pages, want_ds))
+            # the cards that actually made it into the file, and the spec's own count
+            items = spec_items(slug)
+            if items is not None and len(items) != cards:
+                bad.append('%s: spec has %d items but the page renders %d cards' % (page, len(items), cards))
+            # NOTE: the cards inside the PDF cannot be counted from its text layer:
+            # pdftotext reorders the diacritics into separate tokens. What is checked
+            # is the spec's own item count against the rendered cards, plus the page
+            # count of the file itself.
     return sorted(set(bad))
 
 if __name__ == '__main__':

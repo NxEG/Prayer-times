@@ -32,6 +32,23 @@ def _sections(s):
     return secs
 
 
+def _fill_sections(secs, pages):
+    """Same tokens the page uses, resolved for a file of this many pages."""
+    PGW = {1:'صفحة واحدة',2:'صفحتان',3:'ثلاث صفحات',4:'أربع صفحات',5:'خمس صفحات',6:'ست صفحات'}.get(pages,'%d صفحات' % pages)
+    DS = {1:'ورقة واحدة',2:'ورقتان',3:'ثلاث أوراق',4:'أربع أوراق',5:'خمس أوراق',6:'ست أوراق'}.get((pages+1)//2,'%d أوراق' % ((pages+1)//2))
+    SS = {1:'ورقة واحدة',2:'ورقتان',3:'ثلاث أوراق',4:'أربع أوراق',5:'خمس أوراق',6:'ست أوراق'}.get(pages,'%d أوراق' % pages)
+    CLAUSE = 'عدد الأوراق المطلوبة %s على الوجهين، أو %s على وجه واحد' % (DS, SS)
+    def f(o):
+        if isinstance(o, str):
+            return (o.replace('{pages_word}', PGW).replace('{print_clause}', CLAUSE)
+                     .replace('{sheets_ds_word}', DS).replace('{sheets_ss_word}', SS)
+                     .replace('{sheets_word}', DS).replace('{pages}', str(pages)))
+        if isinstance(o, list): return [f(x) for x in o]
+        if isinstance(o, dict): return {k: f(v) for k, v in o.items()}
+        return o
+    return f(secs)
+
+
 def build(s):
     pagegen.TODAY = TODAY
     os.chdir(REPO)
@@ -56,6 +73,15 @@ def build(s):
     subprocess.run([sys.executable, os.path.join(TOOLS, 'pdfgen.py'), jp], check=True, stdout=subprocess.DEVNULL)
     info = subprocess.run(['pdfinfo', os.path.join(WORK, '%s.pdf' % slug)], capture_output=True, text=True).stdout
     pages = int([l for l in info.splitlines() if l.startswith('Pages')][0].split()[1])
+    # The PDF is rendered before the page, so {pages_word}/{print_clause} inside a
+    # PDF section could not be filled on the first pass: the file then shipped with
+    # a literal token in it. If any token is left, fill it now and render again.
+    if '{' in json.dumps(spec.get('sections', []), ensure_ascii=False):
+        spec['sections'] = _fill_sections(spec['sections'], pages)
+        json.dump(spec, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        subprocess.run([sys.executable, os.path.join(TOOLS, 'pdfgen.py'), jp], check=True, stdout=subprocess.DEVNULL)
+        info = subprocess.run(['pdfinfo', os.path.join(WORK, '%s.pdf' % slug)], capture_output=True, text=True).stdout
+        pages = int([l for l in info.splitlines() if l.startswith('Pages')][0].split()[1])
     os.makedirs('blog/files', exist_ok=True)
     shutil.copy(os.path.join(WORK, '%s.pdf' % slug), 'blog/files/%s.pdf' % slug)
     size = os.path.getsize('blog/files/%s.pdf' % slug)

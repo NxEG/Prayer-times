@@ -41,6 +41,29 @@ def indexable(path):
     return "قالب" not in (t.group(1) if t else "")
 
 
+def _sync_one(rel, out, known, added, updated, skipped, allow_add=True):
+    path = os.path.join(ROOT, rel)
+    if not indexable(path):
+        skipped.append(rel)
+        return
+    loc = f"{SITE}/{rel}"
+    date, source = page_date(path)
+    if not date:
+        print(f"no date for {rel}, left alone")
+        return
+    if loc not in known:
+        # a root page is only refreshed, never added: the static pages belong to
+        # sitemap.xml, and listing them twice would just make noise
+        if allow_add:
+            out.append((loc, date))
+            added.append((rel, date, source))
+        return
+    for i, (l, d) in enumerate(out):
+        if l == loc and d != date:
+            out[i] = (loc, date)
+            updated.append((rel, d, date, source))
+
+
 def main():
     xml = open(XML, encoding="utf-8").read()
     entries = ENTRY.findall(xml)
@@ -48,27 +71,15 @@ def main():
     out = list(entries)
     added, updated, skipped = [], [], []
 
+    # root pages (hijri-converter, zakat, qibla, tasbih...) carry dateModified too,
+    # and their lastmod used to be left alone forever while the page moved
+    for name in sorted(os.listdir(ROOT)):
+        if name.endswith(".html"):
+            _sync_one(name, out, known, added, updated, skipped, allow_add=False)
     for name in sorted(os.listdir(os.path.join(ROOT, "blog"))):
         if not name.endswith(".html"):
             continue
-        rel = "blog/" + name
-        path = os.path.join(ROOT, rel)
-        if not indexable(path):
-            skipped.append(rel)
-            continue
-        loc = f"{SITE}/{rel}"
-        date, source = page_date(path)
-        if not date:
-            print(f"no date for {rel}, left alone")
-            continue
-        if loc not in known:
-            out.append((loc, date))
-            added.append((rel, date, source))
-            continue
-        for i, (l, d) in enumerate(out):
-            if l == loc and d != date:
-                out[i] = (loc, date)
-                updated.append((rel, d, date, source))
+        _sync_one("blog/" + name, out, known, added, updated, skipped)
 
     if not added and not updated:
         print(f"articles.xml already current: {len(out)} entries, {len(skipped)} skipped")

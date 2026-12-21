@@ -24,7 +24,10 @@ else:
 # content= matters as much as src=: og:image and twitter:image are what a link
 # preview shows, and a broken one is invisible on the page itself.
 REF = re.compile(r'''(?:src|href|content)\s*=\s*["']([^"'#?]+)["']''')
-SKIP = ('http://', 'https://', '//', 'data:', 'mailto:', 'tel:', '#', 'javascript:')
+SKIP = ('//', 'data:', 'mailto:', 'tel:', '#', 'javascript:')
+# og:image and twitter:image are written as absolute URLs on the site's own host,
+# so treating every http(s) reference as external skipped exactly those.
+OWN_HOSTS = ('https://prayertimessaudi.com/', 'http://prayertimessaudi.com/')
 
 missing = []
 for rel in PAGES:
@@ -34,8 +37,13 @@ for rel in PAGES:
     except OSError:
         continue
     for ref in REF.findall(html):
-        if ref.startswith(SKIP):
-            continue
+        for h in OWN_HOSTS:
+            if ref.startswith(h):
+                ref = '/' + ref[len(h):]
+                break
+        else:
+            if ref.startswith(('http://', 'https://')) or ref.startswith(SKIP):
+                continue
         if not re.search(r'\.(jpe?g|png|webp|svg|gif|avif)$', ref, re.I):
             continue
         target = ref.lstrip('/')

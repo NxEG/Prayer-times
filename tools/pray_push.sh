@@ -213,6 +213,10 @@ if pages:
     if r.returncode: sys.exit(1)
 PYCNT
 
+# 2e) articles.xml lastmod comes from each page's own dateModified. It used to be
+#      left alone, so a page could move and the sitemap still say last week.
+python3 scripts/sync_blog_sitemap.py || exit 1
+
 # 3) the site's own validator: XML parses and the required static pages are still listed
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
 echo "guard passed"
