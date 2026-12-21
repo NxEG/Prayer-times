@@ -218,12 +218,23 @@ def retime_dates(path):
     s = re.sub(r'<p class="date-line">.*?</p>', lambda m: dateline, s)
     open(path, "w", encoding="utf-8").write(s)
 
+def _where(c):
+    """The city's own coordinates and region, so its sentences cannot be shared with another city."""
+    reg = (c.get("region") or "").strip()
+    if reg and not reg.lstrip("ال").startswith("منطقة"):
+        reg = "منطقة %s" % reg
+    lat = ("%.2f درجة شمالًا" % c["lat"]) if c.get("lat") is not None else ""
+    if lat and reg: return "%s في %s" % (lat, reg)
+    return lat or reg or c["name"]
+
 def lead(slug):
     c = META[slug]; n = c["name"]; t = DATA[slug]["t"]
     dh, dm = divmod(mins(t["Maghrib"]) - mins(t["Sunrise"]), 60)
     return ('<p class="lead">في %s يؤذَّن لصلاة الفجر اليوم %s الساعة %s، وتشرق الشمس الساعة %s، ويؤذَّن للمغرب الساعة %s، '
-            'فيكون طول النهار من الشروق إلى الغروب %d ساعة و%d دقيقة. تُحسب هذه الأوقات بتقويم أم القرى المعتمد في المملكة، '
-            'وتتغير بضع دقائق من يوم لآخر، ولذلك تُحدَّث الصفحة كل يوم.</p>' % (n, greg, f12(t["Fajr"]), f12(t["Sunrise"]), f12(t["Maghrib"]), dh, dm))
+            'فيكون طول النهار من الشروق إلى الغروب %d ساعة و%d دقيقة. أوقات %s محسوبة بتقويم أم القرى '
+            'على إحداثيات %s، وتتغير بضع دقائق من يوم لآخر، ولذلك تُحدَّث صفحة %s كل يوم.</p>'
+            % (n, greg, f12(t["Fajr"]), f12(t["Sunrise"]), f12(t["Maghrib"]), dh, dm, n,
+               _where(c), n))
 
 def toptable(slugs, h2text, caption):
     rows = "\n".join('<tr><th scope="row"><a href="/prayer-times-%s.html">%s</a></th>%s</tr>' % (
@@ -246,7 +257,10 @@ def method_ans(n, t):
     """One answer per city: its region, its latitude and today's own times, so no
     two city pages carry the same sentence."""
     c = next((m for m in META.values() if m["name"] == n), None)
-    region = ("منطقة %s" % c["region"]) if c and c.get("region") else ""
+    _reg = (c.get("region") or "").strip() if c else ""
+    if _reg and not _reg.lstrip("ال").startswith("منطقة"):
+        _reg = "منطقة %s" % _reg
+    region = _reg
     lat = ("%.2f درجة شمالًا" % c["lat"]) if c else ""
     where = "، ".join([x for x in (region, lat) if x])
     fajr = f12(t["Fajr"][:5]); sunrise = f12(t["Sunrise"][:5])
@@ -380,8 +394,8 @@ for slug in META:
     # generator, so the nightly rebuild cannot drop it the way a hand-edited block would
     items.append('<li><a href="/monthly-prayer-times-pdf.html">تقويم مواقيت الصلاة الشهري لكل المدن PDF</a></li>')
     html = ('<!--DOWNLOADS:START--><section id="downloads"><h2>تحميل مواقيت الصلاة في %s</h2>'
-            '<p>نفس المواقيت اللي في الصفحة، في ملفات تقدر تحتفظ بيها أو تطبعها.</p>'
-            '<ul class="links">%s</ul></section><!--DOWNLOADS:END-->') % (n, "".join(items))
+            '<p>ملفات %s جاهزة للتحميل: نفس مواقيت الصفحة، PDF بمقاس A4 ومقاس موبايل وملف تقويم .ics.</p>'
+            '<ul class="links">%s</ul></section><!--DOWNLOADS:END-->') % (n, n, "".join(items))
     s = open(p, encoding="utf-8").read(); orig = s
     if "<!--DOWNLOADS:START-->" in s:
         s = re.sub(r"<!--DOWNLOADS:START-->.*?<!--DOWNLOADS:END-->", lambda m: html, s, flags=re.S)
@@ -466,7 +480,7 @@ def facts_block(slug):
         fa_hi[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(fa_hi[1], 60)),
         mg_lo[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(mg_lo[1], 60)),
         mg_hi[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(mg_hi[1], 60)),
-        n, greg, n, n, c["lat"], c["lon"], "".join(nrows))
+        n, greg, n, "".join(nrows), n, c["lat"], c["lon"])
     return html
 
 facts_fixed = 0
