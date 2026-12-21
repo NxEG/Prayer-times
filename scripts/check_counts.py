@@ -22,7 +22,9 @@ TEENS = {'أحد عشر':11,'إحدى عشرة':11,'اثنا عشر':12,'اثن�
          'أربعة عشر':14,'أربع عشرة':14,'خمسة عشر':15,'خمس عشرة':15,'ستة عشر':16,'ست عشرة':16,
          'سبعة عشر':17,'سبع عشرة':17,'ثمانية عشر':18,'ثماني عشرة':18,'تسعة عشر':19,'تسع عشرة':19,
          'عشرون':20,'عشرين':20}
-NOUNS = ('صيغة','صيغ','جملة','جمل','بطاقة','بطاقات','دعاء','أدعية','نص','نصوص','فقرة','فقرات')
+# 'دعاء/أدعية' are left out on purpose: «خمس أدعية للذرية» in a six-card file is
+# a description of its content, not a claim about how many cards it has.
+NOUNS = ('صيغة','صيغ','جملة','جمل','بطاقة','بطاقات','نص','نصوص','فقرة','فقرات')
 PAGES = {'صفحة واحدة':1,'صفحتان':2,'صفحتين':2,'ثلاث صفحات':3,'أربع صفحات':4,'خمس صفحات':5,
          'ست صفحات':6,'سبع صفحات':7,'ثماني صفحات':8,'تسع صفحات':9}
 
@@ -43,7 +45,7 @@ def first_item_count(text):
 def noun_then_number(text):
     """«الصيغ الخمس» / «الأربع» style: noun first, number after."""
     t = norm(text)
-    pat = r'(?:الصيغ|الجمل|البطاقات|الأدعية|النصوص|الفقرات)\s+ال(' + '|'.join(UNITS) + r')(?![\u0621-\u064A])'
+    pat = r'(?:الصيغ|الجمل|البطاقات|النصوص|الفقرات)\s+ال(' + '|'.join(UNITS) + r')(?![\u0621-\u064A])'
     m = re.search(pat, t)
     if m:
         return (m.group(0), UNITS[m.group(1)])
@@ -53,9 +55,21 @@ def noun_then_number(text):
     return None
 
 def page_counts(text):
+    """Only claims about the file's own length: «الملف أربع صفحات», «بحجم A4
+    وصفحتان». A sentence about where the texts sit («مرقّمة على صفحتين») or about
+    the source («في الصفحتين المصدر») is not a claim about the file."""
     t = norm(text)
-    return [(m.group(0), PAGES[norm(m.group(0))]) for m in
-            (re.search(re.escape(norm(k)), t) for k in PAGES) if m]
+    out = []
+    for k in PAGES:
+        for m in re.finditer(re.escape(norm(k)), t):
+            if t[max(0, m.start() - 1):m.start()] == 'ل':
+                continue  # «الصفحتان الثانية والثالثة» names pages, it is not a total
+            before = t[max(0, m.start() - 30):m.start()]
+            if before.rstrip().endswith('على'):
+                continue  # «مرقّمة على صفحتين»: where the texts sit, not the file's length
+            if 'الملف' in before or 'A4' in before or 'بحجم' in before:
+                out.append((m.group(0), PAGES[norm(k)]))
+    return out
 
 def card_desc_of(slug):
     path = os.path.join(ROOT, 'blog.html')
