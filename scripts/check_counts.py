@@ -125,8 +125,18 @@ def check(page):
         return []
     html = open(path, encoding='utf-8').read()
     slug = os.path.basename(page)[:-5]
-    cards = len(re.findall(r'<li><p class="dt">', html))
+    items = spec_items(slug)
+    if items:
+        # the spec is the source of truth for how many cards the file has: counting
+        # an HTML class means a renamed class reads as zero and skips the whole page
+        cards = len(items)
+    else:
+        cards = len(re.findall(r'<li><p class="dt">', html))
     if not cards:
+        # a unit page whose cards cannot be counted is not "nothing to check": a
+        # renamed class used to make the whole page silently pass
+        if '<ol class="adhk"' in html or 'dl-btn' in html:
+            return ['%s: no cards could be counted (spec missing and no card markup found)' % page]
         return []
     def grab(pat, flags=re.S):
         return [re.sub(r'<[^>]+>', ' ', m.group(1)) for m in re.finditer(pat, html, flags)]
@@ -167,9 +177,24 @@ def check(page):
 
     visible_all = re.sub(r'<(script|style).*?</\1>', ' ', html, flags=re.S)
     visible_all = re.sub(r'<[^>]+>', ' ', visible_all)
+    def letters(t):
+        return re.sub(r'[^\u0621-\u064A]', '', norm(t))
     for phrase, n in ordinal_claims(visible_all):
         if n > cards:
             bad.append('%s: says "%s" (%d) but the page renders only %d cards' % (page, phrase, n, cards))
+            continue
+        # «وهو الجملة الخامسة: «اللهم أنت ربي…»»: the quote has to be card n, not
+        # just a number that happens to be small enough
+        if not items or n < 1 or n > len(items):
+            continue
+        idx = visible_all.find(phrase)
+        quoted = re.search(r'[«"]([^»"]{6,80})[»"]', visible_all[idx:idx + 220]) if idx >= 0 else None
+        if quoted:
+            want = letters(items[n - 1]['text'])[:10]
+            got = letters(quoted.group(1))[:10]
+            if want and got and want != got:
+                bad.append('%s: says "%s" but quotes a text that is not card %d (card %d starts "%s")'
+                           % (page, phrase, n, n, items[n - 1]['text'][:40]))
 
     pdf = os.path.join(ROOT, 'blog', 'files', '%s.pdf' % slug)
     if os.path.exists(pdf):
@@ -194,6 +219,9 @@ def check(page):
             items = spec_items(slug)
             if items is not None and len(items) != cards:
                 bad.append('%s: spec has %d items but the page renders %d cards' % (page, len(items), cards))
+            body_txt = pdf_text(pdf)
+            if re.search(r'[{}]', body_txt):
+                bad.append('%s: the PDF text still contains a {token} (fill did not reach the file)' % page)
             # NOTE: the cards inside the PDF cannot be counted from its text layer:
             # pdftotext reorders the diacritics into separate tokens. What is checked
             # is the spec's own item count against the rendered cards, plus the page

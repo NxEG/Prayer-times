@@ -7,6 +7,14 @@ set -euo pipefail
 REPO="${PRAYER_REPO:-/tmp/sites/prayer}"
 cd "$REPO"
 
+# The commit belongs to the guard. It used to sit outside the script, so the
+# protection depended on whoever called it writing `&&` after a pipeline — which
+# is exactly how a commit once went out before the checks had passed.
+if [ -n "$(git status --porcelain)" ]; then
+  git add -A
+  git -c user.name=prayer -c user.email=bot@local commit -q -m "${PRAYER_COMMIT_MSG:-content: publish batch}"
+fi
+
 if [ "${PRAYER_SKIP_PULL:-0}" != "1" ]; then git pull -q --rebase origin main; fi
 
 fail() { echo "REFUSING PUSH: $*"; exit 1; }
@@ -225,3 +233,7 @@ python3 scripts/sync_blog_sitemap.py || exit 1
 # 3) the site's own validator: XML parses and the required static pages are still listed
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
 echo "guard passed"
+
+# the push happens here, after every check, and nowhere else
+git push -q origin main
+echo "pushed $(git rev-parse --short HEAD) to origin/main"
