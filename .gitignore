@@ -1,0 +1,3 @@
+# Python bytecode: never tracked, never served from GitHub Pages
+__pycache__/
+*.pyc

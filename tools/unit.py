@@ -92,7 +92,8 @@ def build(s):
     os.makedirs('blog/files', exist_ok=True)
     shutil.copy(os.path.join(WORK, '%s.pdf' % slug), 'blog/files/%s.pdf' % slug)
     size = os.path.getsize('blog/files/%s.pdf' % slug)
-    kb = int(round((size / 1024) / 5)) * 5
+    # «نحو 65 كيلوبايت» for a 67 KB file is not «نحو»: round to the nearest whole KB
+    kb = int(round(size / 1024))
 
     # 2. cover
     cspec = {"site": "prayer", "name": "p-" + slug, "ill": "pdfdoc", "badge": "تحميل PDF",
