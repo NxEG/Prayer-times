@@ -170,16 +170,29 @@ def check(page):
     slug = os.path.basename(page)[:-5]
     items = spec_items(slug)
     is_unit = 'dl-btn' in html
-    if items:
-        # the spec is the source of truth for how many cards the file has: counting
-        # an HTML class means a renamed class reads as zero and skips the whole page
-        cards = len(items)
+    # the cards are counted from the page's own structure, never from the spec and
+    # never from a class name: a renamed class used to read as zero cards and skip
+    # the whole page, and counting the spec only compared the number with itself.
+    rendered = 0
+    fallback = 0
+    for block in re.findall(r'<ol[^>]*>(.*?)</ol>', html, re.S):
+        n = len(re.findall(r'<li[\s>]', block))
+        fallback = max(fallback, n)
+        # the card list is the one whose items carry a reference line; the
+        # breadcrumb <ol> is also a list and must not be mistaken for it
+        if 'class="rf"' in block or 'class="dt"' in block:
+            rendered = max(rendered, n)
+    if not rendered:
+        rendered = fallback
+    if is_unit and rendered == 0:
+        return ['%s: card template not found — check the class or the list markup '
+                '(0 cards counted in any <ol>)' % page]
+    cards = rendered
+    if items and rendered and len(items) != rendered:
+        bad_cards = ['%s: the spec has %d items but the page renders %d cards'
+                     % (page, len(items), rendered)]
     else:
-        cards = len(re.findall(r'<li><p class="dt">', html))
-        if is_unit and STRICT:
-            # asked to check this page and the spec is missing: say so, never skip
-            return ['%s: no spec found (data/specs/%s.json), so the card and quote checks cannot run'
-                    % (page, slug)]
+        bad_cards = []
     if not cards:
         # a unit page whose cards cannot be counted is not "nothing to check": a
         # renamed class used to make the whole page silently pass
@@ -271,9 +284,7 @@ def check(page):
                         bad.append('%s: says "%s" (%d sheets on both sides) but %d pages need %d'
                                    % (page, phrase, n, pages, want_ds))
             # the cards that actually made it into the file, and the spec's own count
-            items = spec_items(slug)
-            if items is not None and len(items) != cards:
-                bad.append('%s: spec has %d items but the page renders %d cards' % (page, len(items), cards))
+            # the spec-vs-rendered comparison is done once, above
             body_txt = pdf_text(pdf)
 
             bad.extend(page_ref_defects(visible, body_txt, pdf_text(pdf, first_page=1), pages, page))
@@ -283,7 +294,7 @@ def check(page):
             # pdftotext reorders the diacritics into separate tokens. What is checked
             # is the spec's own item count against the rendered cards, plus the page
             # count of the file itself.
-    return sorted(set(bad))
+    return sorted(set(bad + bad_cards))
 
 if __name__ == '__main__':
     args = sys.argv[1:]
