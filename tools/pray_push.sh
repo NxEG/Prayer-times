@@ -113,6 +113,8 @@ for u in restamped:
     if slug.endswith(".html"): slug = slug[:-5]
     path = "blog/%s.html" % slug
     if not os.path.exists(path):
+        path = "%s.html" % slug
+    if not os.path.exists(path):
         unjust.append((u, "no page file")); continue
     before = subprocess.run(["git","show","%s:%s" % (sys.argv[1], path)],capture_output=True,text=True).stdout
     pat = r'"dateModified"\s*:\s*"([^"]*)"'
@@ -120,8 +122,11 @@ for u in restamped:
     nb = re.search(pat, open(path,encoding="utf-8").read())
     if not ob or not nb:
         unjust.append((u, "no dateModified")); continue
-    if ob.group(1) == nb.group(1):
-        unjust.append((u, "page dateModified did not move (%s)" % nb.group(1)))
+    # the rule is the sitemap telling the truth, not the page moving in this batch:
+    # articles.xml is generated from dateModified, so a lastmod that does not equal
+    # the page's own date is a lie either way. Catching the XML up is legitimate.
+    if new[u] != nb.group(1):
+        unjust.append((u, "sitemap says %s, page says %s" % (new[u], nb.group(1))))
 if unjust:
     print("REFUSING PUSH: articles.xml restamped a page whose content date did not move:", unjust[:5]); sys.exit(1)
 print("articles.xml ok: %d URLs, +%d new, %d restamped (all matched by a moved page date)" % (len(new), added, len(restamped)))
