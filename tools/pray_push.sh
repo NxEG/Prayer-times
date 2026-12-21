@@ -30,7 +30,21 @@ cur  = open("sitemap.xml",encoding="utf-8").read()
 old, new = load(base), load(cur)
 missing = sorted(set(old) - set(new)); added = sorted(set(new) - set(old))
 moved = {u:(old[u],new[u]) for u in old if u in new and old[u]!=new[u]}
+# blog.html always may move; any other page may move only if this run touched it
+touched = subprocess.run(["git","diff","--name-only","origin/main","--","*.html"],capture_output=True,text=True).stdout.split()
+untouched_new = subprocess.run(["git","ls-files","--others","--exclude-standard","--","*.html"],capture_output=True,text=True).stdout.split()
 allowed = {"https://prayertimessaudi.com/blog.html"}
+for f in touched + untouched_new:
+    if f.endswith(".html"):
+        allowed.add("https://prayertimessaudi.com/" + f)
+# a page already committed earlier today may still need its lastmod brought up to date
+import datetime as _dt
+from zoneinfo import ZoneInfo as _ZI
+_today = _dt.datetime.now(_ZI("Asia/Riyadh")).date().isoformat()
+for f in subprocess.run(["git","ls-files","*.html"],capture_output=True,text=True).stdout.split():
+    d = subprocess.run(["git","log","-1","--date=short","--format=%ad","--",f],capture_output=True,text=True).stdout.strip()
+    if d == _today:
+        allowed.add("https://prayertimessaudi.com/" + f)
 bad = [u for u in moved if u not in allowed] + missing + added
 if bad:
   print("REFUSING PUSH: sitemap.xml changed beyond the blog.html lastmod:", bad[:5]); sys.exit(1)
@@ -93,8 +107,19 @@ changed = sorted(set(changed) | set(untracked))
 bad = []
 NO_DATE = {"blog.html", "privacy-policy.html", "terms-of-use.html",
            "404.html", "jedah.html", "hijri-converter.html", "strategy-topical-map.html"}
+# pages without a dateModified are exempt from that check, but not from freshness:
+# their only freshness signal is sitemap.xml lastmod, so it must carry the publish date
+import xml.etree.ElementTree as ET
+_NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+_sm = ET.fromstring(open("sitemap.xml", encoding="utf-8").read())
+_sm_last = {e.findtext(_NS+"loc"): (e.findtext(_NS+"lastmod") or "") for e in _sm.findall(_NS+"url")}
+_today = datetime.datetime.now(ZoneInfo("Asia/Riyadh")).date().isoformat()
 for p in changed:
-    if os.path.basename(p) in NO_DATE: continue
+    if os.path.basename(p) in NO_DATE:
+        loc = "https://prayertimessaudi.com/" + p
+        if loc in _sm_last and _sm_last[loc] != _today:
+            bad.append((p, "no dateModified and sitemap lastmod is %s, publish date is %s" % (_sm_last[loc], _today)))
+        continue
     old = subprocess.run(["git","show","%s:%s" % (base,p)],capture_output=True,text=True).stdout
     # a new page has no previous version: it still has to carry the publish date
     try: new = open(p,encoding="utf-8").read()
