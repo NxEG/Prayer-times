@@ -30,3 +30,20 @@ PRAYER_REPO=$PWD tools/pray_push.sh
 ```
 
 For SeoCraft covers, `SEOCRAFT_REPO` points at that checkout (default `/tmp/sites/seocraft`).
+
+## Removing a URL from sitemap.xml on purpose
+The guard refuses any change to sitemap.xml other than blog.html's lastmod, so a real
+removal (for example a URL that must move to another sitemap) needs an explicit,
+logged flag:
+
+```
+PRAYER_SITEMAP_REMOVE=https://prayertimessaudi.com/<page>.html \
+PRAYER_SITEMAP_REMOVE_REASON="what is removed and why (20+ chars)" \
+PRAYER_REPO=$PWD tools/pray_push.sh
+```
+
+The guard refuses the flag if the reason is missing or if it names a URL that is not
+actually being removed, appends one line per removal (UTC time, committer email, URL,
+reason) to `tools/sitemap-removals.log` and stages that file for the same commit.
+Additions are checked too: a URL added to sitemap.xml must point to a page that exists
+in the repo and is not `noindex`.

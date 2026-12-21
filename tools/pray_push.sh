@@ -56,9 +56,34 @@ for u in added:
         bad_add.append((u, "page is noindex"))
 if bad_add:
     print("REFUSING PUSH: sitemap.xml gained a URL that should not be indexed:", bad_add[:5]); sys.exit(1)
+# a deliberate removal must be named explicitly and justified: it is logged, never silent
+removals = [u.strip() for u in os.environ.get("PRAYER_SITEMAP_REMOVE", "").split(",") if u.strip()]
+reason = os.environ.get("PRAYER_SITEMAP_REMOVE_REASON", "").strip()
+if removals:
+    if len(reason) < 20:
+        print("REFUSING PUSH: PRAYER_SITEMAP_REMOVE needs PRAYER_SITEMAP_REMOVE_REASON "
+              "(at least 20 characters: what is being removed and why)"); sys.exit(1)
+    not_missing = [u for u in removals if u not in missing]
+    if not_missing:
+        print("REFUSING PUSH: PRAYER_SITEMAP_REMOVE names URLs that are not being removed:", not_missing[:5]); sys.exit(1)
+    who = (os.environ.get("PRAYER_SITEMAP_REMOVE_BY")
+           or subprocess.run(["git","config","user.email"],capture_output=True,text=True).stdout.strip()
+           or os.environ.get("USER","unknown"))
+    when = subprocess.run(["date","-u","+%Y-%m-%dT%H:%M:%SZ"],capture_output=True,text=True).stdout.strip()
+    log = "tools/sitemap-removals.log"
+    with open(log,"a",encoding="utf-8") as fh:
+        for u in removals:
+            fh.write("%s\t%s\t%s\t%s\n" % (when, who, u, reason))
+    subprocess.run(["git","add",log],check=False)
+    print("sitemap removal allowed and logged to %s: %s" % (log, [(u, reason) for u in removals]))
+    missing = [u for u in missing if u not in removals]
 bad = [u for u in moved if u not in allowed] + missing
 if bad:
-  print("REFUSING PUSH: sitemap.xml changed beyond the blog.html lastmod:", bad[:5]); sys.exit(1)
+  hint = ""
+  if missing:
+    hint = (" [a deliberate removal must be named in PRAYER_SITEMAP_REMOVE and justified in "
+            "PRAYER_SITEMAP_REMOVE_REASON; it is logged to tools/sitemap-removals.log]")
+  print("REFUSING PUSH: sitemap.xml changed beyond the blog.html lastmod" + hint + ":", bad[:5]); sys.exit(1)
 print("sitemap.xml ok: only blog.html lastmod moved %s" % (list(moved.values()) or "none"))
 PY
 
