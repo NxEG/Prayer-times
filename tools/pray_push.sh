@@ -169,7 +169,14 @@ for p in changed:
     if not n:
         bad.append((p, "no dateModified: every page a batch touches must carry one")); continue
     if n.group(1) != today:
-        bad.append((p, "dateModified is %s, publish date is %s" % (n.group(1), today)))
+        # dateModified follows the page's content, not its metadata: a page whose visible
+        # text is unchanged from origin may keep its real date, but any visible change
+        # without a moved date is refused.
+        def visible(h):
+            h = re.sub(r"<script.*?</script>|<style.*?</style>", "", h, flags=re.S)
+            return re.sub(r"\s+", " ", h).strip()
+        if visible(old) != visible(new):
+            bad.append((p, "dateModified is %s, publish date is %s" % (n.group(1), today)))
 if bad:
     print("REFUSING PUSH: page changed but dateModified does not carry the publish date:", bad[:5]); sys.exit(1)
 print("dateModified ok on %d touched page(s)" % len([p for p in changed if not p.endswith('blog.html')]))
