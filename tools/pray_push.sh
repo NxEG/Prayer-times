@@ -45,7 +45,17 @@ for f in subprocess.run(["git","ls-files","*.html"],capture_output=True,text=Tru
     d = subprocess.run(["git","log","-1","--date=short","--format=%ad","--",f],capture_output=True,text=True).stdout.strip()
     if d == _today:
         allowed.add("https://prayertimessaudi.com/" + f)
-bad = [u for u in moved if u not in allowed] + missing + added
+# a URL may be added when its page exists in the repo and is not marked noindex
+bad_add = []
+for u in added:
+    path = u.split("prayertimessaudi.com/",1)[-1] or "index.html"
+    if not os.path.exists(path):
+        bad_add.append((u, "no such file"))
+    elif "noindex" in open(path, encoding="utf-8").read()[:4000]:
+        bad_add.append((u, "page is noindex"))
+if bad_add:
+    print("REFUSING PUSH: sitemap.xml gained a URL that should not be indexed:", bad_add[:5]); sys.exit(1)
+bad = [u for u in moved if u not in allowed] + missing
 if bad:
   print("REFUSING PUSH: sitemap.xml changed beyond the blog.html lastmod:", bad[:5]); sys.exit(1)
 print("sitemap.xml ok: only blog.html lastmod moved %s" % (list(moved.values()) or "none"))
