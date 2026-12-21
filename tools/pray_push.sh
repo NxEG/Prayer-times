@@ -46,6 +46,7 @@ for f in subprocess.run(["git","ls-files","*.html"],capture_output=True,text=Tru
     if d == _today:
         allowed.add("https://prayertimessaudi.com/" + f)
 # a URL may be added when its page exists in the repo and is not marked noindex
+import os
 bad_add = []
 for u in added:
     path = u.split("prayertimessaudi.com/",1)[-1] or "index.html"
