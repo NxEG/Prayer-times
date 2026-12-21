@@ -182,6 +182,21 @@ if bad:
 print("dateModified ok on %d touched page(s)" % len([p for p in changed if not p.endswith('blog.html')]))
 PY
 
+# 2c) every image a page in this batch references must exist in the repo.
+#      A page can ship with a broken <img> and nothing else notices: the cover of
+#      athkar-sabah-masaa was live and 404 for weeks exactly this way.
+python3 - <<'PYIMG' || exit 1
+import subprocess, sys
+base = subprocess.run(["git","rev-parse","origin/main"],capture_output=True,text=True,check=True).stdout.strip()
+changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html","*.html"],capture_output=True,text=True,check=True).stdout.split()
+untracked = subprocess.run(["git","ls-files","--others","--exclude-standard","--","blog/*.html","*.html"],
+                           capture_output=True,text=True,check=True).stdout.split()
+pages = [p for p in sorted(set(changed) | set(untracked)) if not p.startswith("tools/")]
+if pages:
+    r = subprocess.run([sys.executable, "scripts/check_images.py"] + pages)
+    if r.returncode: sys.exit(1)
+PYIMG
+
 # 3) the site's own validator: XML parses and the required static pages are still listed
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
 echo "guard passed"
