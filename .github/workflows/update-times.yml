@@ -68,9 +68,11 @@ jobs:
           today = datetime.datetime.now(riyadh).strftime("%Y-%m-%d")
           run_id = os.environ.get("GITHUB_RUN_ID", "local")
           # the nightly refresh owns these pages: the homepage, the city pages, the
-          # region hubs and the legacy jedah stub. Blog articles, tools and the legal
+          # region hubs. jedah.html is a redirect and is not in the sitemap, so it is not
+          # stamped (a daily lastmod on a redirect told Google it changed every day).
+          # Blog articles, tools and the legal
           # pages keep their own dates and are never stamped here.
-          owned = re.compile(r"^https://prayertimessaudi\.com/(|jedah\.html|prayer-times-(?!monthly-pdf)[a-z0-9-]+\.html|region-[a-z0-9-]+\.html)$")
+          owned = re.compile(r"^https://prayertimessaudi\.com/(|prayer-times-(?!monthly-pdf)[a-z0-9-]+\.html|region-[a-z0-9-]+\.html)$")
           def stamp(m):
               loc = m.group(1)
               if not owned.match(loc):
