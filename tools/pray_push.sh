@@ -141,6 +141,8 @@ changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html","*.
 untracked = subprocess.run(["git","ls-files","--others","--exclude-standard","--","blog/*.html","*.html"],
                            capture_output=True,text=True,check=True).stdout.split()
 changed = sorted(set(changed) | set(untracked))
+# tools/ holds build templates (cover HTML), not site pages: they carry no dateModified
+changed = [c for c in changed if not c.startswith("tools/")]
 bad = []
 NO_DATE = {"blog.html", "privacy-policy.html", "terms-of-use.html",
            "404.html", "jedah.html", "hijri-converter.html", "strategy-topical-map.html"}
