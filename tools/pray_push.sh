@@ -17,7 +17,16 @@ fi
 
 if [ "${PRAYER_SKIP_PULL:-0}" != "1" ]; then git pull -q --rebase origin main; fi
 
-fail() { echo "REFUSING PUSH: $*"; exit 1; }
+# A refused batch must not leave a local commit behind: it looks like the batch was
+# recorded, and the next caller can push it by hand without the checks.
+fail() {
+  echo "REFUSING PUSH: $*"
+  if [ -n "$(git rev-list --count origin/main..HEAD 2>/dev/null || echo 0)" ] && [ "$(git rev-list --count origin/main..HEAD)" != "0" ]; then
+    git reset --soft origin/main || true
+    echo "local commit rolled back (changes kept staged, nothing pushed)"
+  fi
+  exit 1
+}
 
 # 0) nothing goes to a public repo before a secret scan
 bash "$(dirname "$0")/secret_scan.sh" "$REPO" || fail "secret scan failed"
@@ -27,7 +36,7 @@ bash "$(dirname "$0")/secret_scan.sh" "$REPO" || fail "secret scan failed"
 git diff --quiet -- cities.xml        || fail "cities.xml was modified by this run"
 git diff --quiet -- ramadan-1448.xml  || fail "ramadan-1448.xml was modified by this run"
 # sitemap.xml may only move blog.html's lastmod relative to origin/main
-python3 - <<'PY' || exit 1
+python3 - <<'PY' || fail "guard check failed"
 import subprocess, sys, xml.etree.ElementTree as ET
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 def load(t):
@@ -144,7 +153,7 @@ PY
 
 # 2b) every existing blog page touched by this run must carry a moved dateModified,
 #     otherwise the sitemap says the page is older than the change it just got
-python3 - <<'PY' || exit 1
+python3 - <<'PY' || fail "guard check failed"
 import os, re, subprocess, sys
 from zoneinfo import ZoneInfo
 import datetime
@@ -198,7 +207,7 @@ PY
 # 2c) every image a page in this batch references must exist in the repo.
 #      A page can ship with a broken <img> and nothing else notices: the cover of
 #      athkar-sabah-masaa was live and 404 for weeks exactly this way.
-python3 - <<'PYIMG' || exit 1
+python3 - <<'PYIMG' || fail "image check failed"
 import subprocess, sys
 base = subprocess.run(["git","rev-parse","origin/main"],capture_output=True,text=True,check=True).stdout.strip()
 changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html","*.html"],capture_output=True,text=True,check=True).stdout.split()
@@ -215,7 +224,7 @@ subprocess.run([sys.executable, "scripts/check_images.py"])
 PYIMG
 
 # 2d) the numbers a page states must be the numbers its own file has
-python3 - <<'PYCNT' || exit 1
+python3 - <<'PYCNT' || fail "count check failed"
 import subprocess, sys
 base = subprocess.run(["git","rev-parse","origin/main"],capture_output=True,text=True,check=True).stdout.strip()
 changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html"],capture_output=True,text=True,check=True).stdout.split()
@@ -228,7 +237,7 @@ PYCNT
 
 # 2e) articles.xml lastmod comes from each page's own dateModified. It used to be
 #      left alone, so a page could move and the sitemap still say last week.
-python3 scripts/sync_blog_sitemap.py || exit 1
+python3 scripts/sync_blog_sitemap.py || fail "sync_blog_sitemap.py failed"
 
 # 3) the site's own validator: XML parses and the required static pages are still listed
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"

@@ -70,6 +70,11 @@ def build(s):
     if s.get('big'): spec['big'] = True
     jp = os.path.join(WORK, '%s-pdf.json' % slug)
     json.dump(spec, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    # a tracked copy: tools/work is gitignored, so the guards had no spec to read on
+    # a fresh clone and silently skipped the checks that depend on it
+    os.makedirs(os.path.join(REPO, 'data', 'specs'), exist_ok=True)
+    json.dump(spec, open(os.path.join(REPO, 'data', 'specs', '%s.json' % slug), 'w', encoding='utf-8'),
+              ensure_ascii=False, indent=1)
     subprocess.run([sys.executable, os.path.join(TOOLS, 'pdfgen.py'), jp], check=True, stdout=subprocess.DEVNULL)
     info = subprocess.run(['pdfinfo', os.path.join(WORK, '%s.pdf' % slug)], capture_output=True, text=True).stdout
     pages = int([l for l in info.splitlines() if l.startswith('Pages')][0].split()[1])
@@ -79,6 +84,8 @@ def build(s):
     if '{' in json.dumps(spec.get('sections', []), ensure_ascii=False):
         spec['sections'] = _fill_sections(spec['sections'], pages)
         json.dump(spec, open(jp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        json.dump(spec, open(os.path.join(REPO, 'data', 'specs', '%s.json' % slug), 'w', encoding='utf-8'),
+                  ensure_ascii=False, indent=1)
         subprocess.run([sys.executable, os.path.join(TOOLS, 'pdfgen.py'), jp], check=True, stdout=subprocess.DEVNULL)
         info = subprocess.run(['pdfinfo', os.path.join(WORK, '%s.pdf' % slug)], capture_output=True, text=True).stdout
         pages = int([l for l in info.splitlines() if l.startswith('Pages')][0].split()[1])

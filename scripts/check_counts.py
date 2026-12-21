@@ -13,6 +13,9 @@ each: prose may legitimately count parts ("أربع آيات وست صيغ" insi
 import os, re, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# called with explicit pages (the push guard) means those pages must be checked;
+# called with none it is a site-wide sweep and a missing spec is not a failure
+STRICT = bool([a for a in sys.argv[1:] if a.endswith('.html')])
 DIAC = re.compile(r'[\u064B-\u0652\u0670\u06D6-\u06ED]')
 
 UNITS = {'واحدة':1,'واحد':1,'اثنتان':2,'اثنان':2,'اثنتين':2,'اثنين':2,'ثلاث':3,'ثلاثة':3,
@@ -78,14 +81,17 @@ def sheet_claims(text):
     return out
 
 def spec_items(slug):
-    path = os.path.join(ROOT, 'tools', 'work', '%s-pdf.json' % slug)
-    if not os.path.exists(path):
-        return None
-    try:
-        import json
-        return json.load(open(path, encoding='utf-8')).get('items')
-    except Exception:
-        return None
+    """The unit's own item list. data/specs is tracked in the repo; tools/work is
+    gitignored, so it is only a fallback for a machine that just built the unit."""
+    import json
+    for path in (os.path.join(ROOT, 'data', 'specs', '%s.json' % slug),
+                 os.path.join(ROOT, 'tools', 'work', '%s-pdf.json' % slug)):
+        if os.path.exists(path):
+            try:
+                return json.load(open(path, encoding='utf-8')).get('items')
+            except Exception:
+                return None
+    return None
 
 def pdf_text(pdf):
     r = subprocess.run(['pdftotext', pdf, '-'], capture_output=True, text=True)
@@ -126,16 +132,21 @@ def check(page):
     html = open(path, encoding='utf-8').read()
     slug = os.path.basename(page)[:-5]
     items = spec_items(slug)
+    is_unit = 'dl-btn' in html
     if items:
         # the spec is the source of truth for how many cards the file has: counting
         # an HTML class means a renamed class reads as zero and skips the whole page
         cards = len(items)
     else:
         cards = len(re.findall(r'<li><p class="dt">', html))
+        if is_unit and STRICT:
+            # asked to check this page and the spec is missing: say so, never skip
+            return ['%s: no spec found (data/specs/%s.json), so the card and quote checks cannot run'
+                    % (page, slug)]
     if not cards:
         # a unit page whose cards cannot be counted is not "nothing to check": a
         # renamed class used to make the whole page silently pass
-        if '<ol class="adhk"' in html or 'dl-btn' in html:
+        if '<ol class="adhk"' in html:
             return ['%s: no cards could be counted (spec missing and no card markup found)' % page]
         return []
     def grab(pat, flags=re.S):
