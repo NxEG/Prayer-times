@@ -242,12 +242,22 @@ def swap_top(path, slugs):
     caption = re.sub(r'\d{1,2} \S+ \d{4}', greg, m.group(2))
     return swap(path, "TOP", toptable(slugs, h2text, caption))
 
-METHOD_ANS = "تعتمد الصفحة تقويم أم القرى، وهو التقويم الرسمي في المملكة العربية السعودية. يبدأ الفجر عند زاوية 18.5 درجة تحت الأفق، ويكون العشاء بعد المغرب بتسعين دقيقة، وتصبح المدة مئة وعشرين دقيقة في شهر رمضان."
+def method_ans(n, t):
+    """One answer per city: its region, its latitude and today's own times, so no
+    two city pages carry the same sentence."""
+    c = next((m for m in META.values() if m["name"] == n), None)
+    region = ("منطقة %s" % c["region"]) if c and c.get("region") else ""
+    lat = ("%.2f درجة شمالًا" % c["lat"]) if c else ""
+    where = "، ".join([x for x in (region, lat) if x])
+    fajr = f12(t["Fajr"][:5]); sunrise = f12(t["Sunrise"][:5])
+    return ("في %s%s تُحسب الأوقات بتقويم أم القرى: زاوية الفجر 18.5 درجة تحت الأفق، "
+            "والعشاء بعد المغرب بتسعين دقيقة تصبح مئة وعشرين في رمضان. اليوم فجر %s الساعة %s "
+            "وشروقها الساعة %s." % (n, (" (%s)" % where) if where else "", n, fajr, sunrise))
 
 def faq_block(n, t):
     d1 = "<details><summary>متى أذان الفجر في %s اليوم؟</summary><p>يؤذَّن للفجر في %s اليوم %s الساعة %s، وتشرق الشمس الساعة %s.</p></details>" % (n, n, greg, f12(t["Fajr"]), f12(t["Sunrise"]))
     d2 = "<details><summary>متى أذان المغرب في %s اليوم؟</summary><p>يؤذَّن للمغرب في %s اليوم الساعة %s، ويؤذَّن للعشاء الساعة %s.</p></details>" % (n, n, f12(t["Maghrib"]), f12(t["Isha"]))
-    d3 = "<details><summary>ما طريقة حساب أوقات الصلاة في هذه الصفحة؟</summary><p>%s</p></details>" % METHOD_ANS
+    d3 = "<details><summary>كيف تُحسب مواقيت الصلاة في %s؟</summary><p>%s</p></details>" % (n, method_ans(n, t))
     return d1 + d2 + d3
 
 def refresh_head(path, desc=None):
@@ -448,7 +458,7 @@ def facts_block(slug):
             '<div class="table-wrap"><table><caption>الفروق بين كل مدينة و%s اليوم حسب تقويم أم القرى</caption>'
             '<thead><tr><th scope="col">المدينة</th><th scope="col">الفجر</th>'
             '<th scope="col">المغرب</th></tr></thead><tbody>%s</tbody></table></div>'
-            '<p class="month-note">الأرقام محسوبة من إحداثيات كل مدينة على تقويم أم القرى، والفروق بتتغيّر شوية على مدار السنة.</p>'
+            '<p class="month-note">أرقام %s محسوبة من إحداثياتها (%.4f شمالًا، %.4f شرقًا) على تقويم أم القرى، والفروق مع المدن المجاورة بتتغيّر شوية على مدار السنة.</p>'
             '</section><!--FACTS:END-->') % (
         n, ("%.1f" % bearing), compass,
         hi_d[0], ARM[TODAY.month-1], _hm(hi_d[1]), lo_d[0], ARM[TODAY.month-1], _hm(lo_d[1]),
@@ -456,7 +466,7 @@ def facts_block(slug):
         fa_hi[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(fa_hi[1], 60)),
         mg_lo[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(mg_lo[1], 60)),
         mg_hi[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(mg_hi[1], 60)),
-        n, greg, n, "".join(nrows))
+        n, greg, n, n, c["lat"], c["lon"], "".join(nrows))
     return html
 
 facts_fixed = 0
