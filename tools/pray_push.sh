@@ -192,9 +192,13 @@ changed = subprocess.run(["git","diff","--name-only",base,"--","blog/*.html","*.
 untracked = subprocess.run(["git","ls-files","--others","--exclude-standard","--","blog/*.html","*.html"],
                            capture_output=True,text=True,check=True).stdout.split()
 pages = [p for p in sorted(set(changed) | set(untracked)) if not p.startswith("tools/")]
+# the pages this batch touched: a broken image here is a new defect, so it stops the push
 if pages:
     r = subprocess.run([sys.executable, "scripts/check_images.py"] + pages)
     if r.returncode: sys.exit(1)
+# the whole site: a legacy broken reference is printed every time so it stays visible,
+# but it does not block publishing while it is being cleaned up
+subprocess.run([sys.executable, "scripts/check_images.py"])
 PYIMG
 
 # 3) the site's own validator: XML parses and the required static pages are still listed
