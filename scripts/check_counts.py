@@ -169,36 +169,34 @@ def check(page):
     html = open(path, encoding='utf-8').read()
     slug = os.path.basename(page)[:-5]
     items = spec_items(slug)
-    is_unit = 'dl-btn' in html
-    # the cards are counted from the page's own structure, never from the spec and
-    # never from a class name: a renamed class used to read as zero cards and skip
-    # the whole page, and counting the spec only compared the number with itself.
+    # a unit page is one that offers a download AND carries an items list; a
+    # download page with no list at all (a tracker) has nothing to count
+    is_unit = 'dl-btn' in html and ('<ol class="adhk"' in html or 'class="rf"' in html)
+    # The cards are counted from the page's own structure, inside <main>, never from
+    # the spec and never from a class name. Scoped to <main> so a breadcrumb <ol>
+    # cannot stand in for the card list, and a unit with no card list at all fails
+    # loudly instead of falling back to whatever list happens to be there.
+    main_html = re.search(r'<main[\s>].*?</main>', html, re.S)
+    scope = main_html.group(0) if main_html else html
     rendered = 0
     fallback = 0
-    for block in re.findall(r'<ol[^>]*>(.*?)</ol>', html, re.S):
+    for block in re.findall(r'<ol[^>]*>(.*?)</ol>', scope, re.S):
         n = len(re.findall(r'<li[\s>]', block))
         fallback = max(fallback, n)
-        # the card list is the one whose items carry a reference line; the
-        # breadcrumb <ol> is also a list and must not be mistaken for it
         if 'class="rf"' in block or 'class="dt"' in block:
             rendered = max(rendered, n)
+    if is_unit and not rendered:
+        return ['%s: card template not found — no <ol> inside <main> whose items carry '
+                'class="rf" or class="dt" (largest <ol> has %d <li>)' % (page, fallback)]
     if not rendered:
         rendered = fallback
-    if is_unit and rendered == 0:
-        return ['%s: card template not found — check the class or the list markup '
-                '(0 cards counted in any <ol>)' % page]
     cards = rendered
     if items and rendered and len(items) != rendered:
         bad_cards = ['%s: the spec has %d items but the page renders %d cards'
                      % (page, len(items), rendered)]
     else:
         bad_cards = []
-    if not cards:
-        # a unit page whose cards cannot be counted is not "nothing to check": a
-        # renamed class used to make the whole page silently pass
-        if '<ol class="adhk"' in html:
-            return ['%s: no cards could be counted (spec missing and no card markup found)' % page]
-        return []
+
     def grab(pat, flags=re.S):
         return [re.sub(r'<[^>]+>', ' ', m.group(1)) for m in re.finditer(pat, html, flags)]
     fields = []
@@ -241,6 +239,8 @@ def check(page):
     def letters(t):
         return re.sub(r'[^\u0621-\u064A]', '', norm(t))
     for phrase, n in ordinal_claims(visible_all):
+        if not cards:
+            continue  # a page with no cards is not a unit; ordinals there are prose
         if n > cards:
             bad.append('%s: says "%s" (%d) but the page renders only %d cards' % (page, phrase, n, cards))
             continue
