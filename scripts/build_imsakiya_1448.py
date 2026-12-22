@@ -480,7 +480,7 @@ def page(slug, f):
         {"@context": "https://schema.org", "@type": "Article",
          "headline": title, "inLanguage": "ar",
          "description": desc, "url": url,
-         "datePublished": pd, "dateModified": pd,
+         "datePublished": pd, "dateModified": str(_ns["TODAY"]),
          "author": {"@type": "Organization", "name": "مواقيت الصلاة في السعودية"},
          "publisher": {"@type": "Organization", "name": "مواقيت الصلاة في السعودية"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -497,6 +497,12 @@ def page(slug, f):
     ]
     head = head.replace("</head>", "".join(
         f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld_objs) + "</head>")
+    # the FAQ in the JSON-LD must also be visible on the page: Google requires it,
+    # and markup alone is a guideline violation. Built from the same object so the
+    # two can never drift.
+    _faq = [o for o in ld_objs if o.get("@type") == "FAQPage"][0]["mainEntity"]
+    faq_section = "<section>\n<h2>أسئلة شائعة</h2>\n" + "\n".join(
+        '<h3>%s</h3>\n<p>%s</p>' % (q["name"], q["acceptedAnswer"]["text"]) for q in _faq) + "\n</section>\n"
 
     a4 = f"/downloads/imsakiyat-ramadan-1448-{slug}-a4.pdf"
     mob = f"/downloads/imsakiyat-ramadan-1448-{slug}-mobile.pdf"
@@ -567,6 +573,7 @@ def page(slug, f):
 {other_links}
 </ul>
 </section>
+{faq_section}
 </article>
 </main>""" + foot
 

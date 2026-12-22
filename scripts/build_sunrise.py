@@ -122,6 +122,10 @@ def page(rows_by_city):
     ]
     head = head.replace("</head>", "".join(
         f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld) + "</head>")
+    # the FAQ in the JSON-LD must also be visible on the page (Google requires it)
+    _faq = [o for o in ld if o.get("@type") == "FAQPage"][0]["mainEntity"]
+    faq_section = "<section>\n<h2>أسئلة شائعة</h2>\n" + "\n".join(
+        '<h3>%s</h3>\n<p>%s</p>' % (q["name"], q["acceptedAnswer"]["text"]) for q in _faq) + "\n</section>\n"
 
     today_rows = "".join(
         f'<tr><td><a href="/prayer-times-{s}.html">{META[s]["name"]}</a></td>'
@@ -174,6 +178,7 @@ def page(rows_by_city):
 فإن المدن السبعين كلها موجودة في <a href="/prayer-times-saudi-arabia.html">صفحة مواقيت الصلاة</a>، وفي كل صفحة مدينة
 وقت الشروق اليومي وطول النهار.</p>
 </section>
+{faq_section}
 </article>
 </main>""" + foot
 
