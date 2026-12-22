@@ -18,6 +18,7 @@ because one template change can break hundreds):
   3. required fields per type.
   4. every FAQPage question must also be visible on the page (h3 or summary).
 """
+import html
 import json
 import os
 import re
@@ -32,7 +33,9 @@ DIAC = re.compile(r'[\u064B-\u0652\u0670\u06D6-\u06ED]')
 
 
 def _norm(t):
-    t = re.sub(r'<[^>]+>', ' ', t)
+    # unescape first: a question written "store&#x27;s" in the HTML and "store's"
+    # in the JSON is the same question, and comparing the raw text says it is not
+    t = html.unescape(re.sub(r'<[^>]+>', ' ', t))
     return re.sub(r'\s+', ' ', DIAC.sub('', t)).strip()
 
 
