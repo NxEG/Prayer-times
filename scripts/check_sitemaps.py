@@ -60,6 +60,7 @@ FORBIDDEN = ["/prayer-times-monthly-pdf.html"]
 
 def main():
     bad = []
+    warns = []
     seen = {}
     for name in ("sitemap.xml", "articles.xml", "cities.xml", "ramadan-1448.xml"):
         p = os.path.join(ROOT, name)
@@ -108,6 +109,14 @@ def main():
             dm_prev = _date_modified(prev_html)
             if dm_prev is None:
                 continue                      # page gained its dateModified this run
+            # A backwards date is sometimes a correct correction (22 Dec 2026: lastmod
+            # was being stamped from the build clock and had to be walked back to the
+            # page's real date). Blocking corrections teaches everyone to loosen the
+            # guard, so this is loud but green: the daily report surfaces every one.
+            if dm_now < dm_prev:
+                msg = f"dateModified moved backwards {dm_prev} -> {dm_now} on {loc}"
+                warns.append(msg)
+                print(f"WARN: {msg}")
             body_moved = _without_date_modified(now_html) != _without_date_modified(prev_html)
             # dateModified has day precision, so a page that changes twice in one day
             # cannot move it a second time: it is already today. Fail only when the body
@@ -129,6 +138,8 @@ def main():
         for b in bad:
             print("FAIL:", b)
         sys.exit(1)
+    if warns:
+        print(f"{len(warns)} backwards dateModified move(s) - listed above, run stays green")
     print("sitemaps ok")
 
 if __name__ == "__main__":
