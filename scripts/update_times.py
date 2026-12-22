@@ -282,7 +282,10 @@ def refresh_head(path, desc=None):
                     r'(<meta name="twitter:description" content=")[^"]*(")'):
             s = re.sub(pat, lambda m: m.group(1) + desc + m.group(2), s)
         s = re.sub(r'("description":")[^"]*(",\s*"inLanguage")', lambda m: m.group(1) + desc + m.group(2), s, count=1)
-    s = re.sub(r'"dateModified":"\d{4}-\d{2}-\d{2}"', '"dateModified":"%s"' % iso, s)
+    # tolerate a space after the colon: json.dumps writes '"dateModified": "..."' and the
+    # old pattern only matched the hand-written unspaced form, so 207 pages kept a frozen
+    # date while their content changed every day
+    s = re.sub(r'"dateModified"\s*:\s*"\d{4}-\d{2}-\d{2}"', '"dateModified": "%s"' % iso, s)
     open(path, "w", encoding="utf-8").write(s)
 
 def city_desc(n, t):
@@ -551,7 +554,7 @@ for fn in os.listdir(ROOT):
                 # one "description": per region page, and [^"]*? keeps the match inside it
                 r'("description":"[^"]*?)\d{1,2} \S+ \d{4}'):
         s2 = re.sub(pat, lambda m: m.group(1) + greg, s2)
-    s2 = re.sub(r'"dateModified":"\d{4}-\d{2}-\d{2}"', '"dateModified":"%s"' % iso, s2)
+    s2 = re.sub(r'"dateModified"\s*:\s*"\d{4}-\d{2}-\d{2}"', '"dateModified": "%s"' % iso, s2)
     open(p, "w", encoding="utf-8").write(s2)
 
 # legacy redirect stub (jedah.html): keep its date line and dateModified current too
@@ -559,7 +562,10 @@ jp = os.path.join(ROOT, "jedah.html")
 if os.path.exists(jp):
     retime_dates(jp)
     s = open(jp, encoding="utf-8").read()
-    s = re.sub(r'"dateModified":"\d{4}-\d{2}-\d{2}"', '"dateModified":"%s"' % iso, s)
+    # tolerate a space after the colon: json.dumps writes '"dateModified": "..."' and the
+    # old pattern only matched the hand-written unspaced form, so 207 pages kept a frozen
+    # date while their content changed every day
+    s = re.sub(r'"dateModified"\s*:\s*"\d{4}-\d{2}-\d{2}"', '"dateModified": "%s"' % iso, s)
     open(jp, "w", encoding="utf-8").write(s)
 
 

@@ -71,6 +71,10 @@ allowed = {"https://prayertimessaudi.com/blog.html"}
 for f in touched + untouched_new:
     if f.endswith(".html"):
         allowed.add("https://prayertimessaudi.com/" + f)
+        # the site root is index.html: without this the homepage's own lastmod
+        # could never move, and a daily-updated homepage is the whole point
+        if f == "index.html":
+            allowed.add("https://prayertimessaudi.com/")
 # a page already committed earlier today may still need its lastmod brought up to date
 import datetime as _dt
 from zoneinfo import ZoneInfo as _ZI
@@ -256,6 +260,7 @@ PYCNT
 #      left alone, so a page could move and the sitemap still say last week.
 python3 scripts/sync_blog_sitemap.py || fail "sync_blog_sitemap.py failed"
 python3 scripts/sync_imsakiya_sitemap.py || fail "sync_imsakiya_sitemap.py failed"
+python3 scripts/build_cities_sitemap.py || fail "build_cities_sitemap.py failed"
 
 # 3) the site's own validator: XML parses and the required static pages are still listed
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"

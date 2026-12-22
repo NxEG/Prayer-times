@@ -107,6 +107,7 @@ def page(rows_by_city):
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": title, "inLanguage": "ar",
          "description": desc, "url": url, "datePublished": "2026-12-10", "dateModified": TODAY.isoformat(),
+         "image": SITE + "/assets/og-sunrise-saudi.png",
          "author": {"@id": "https://prayertimessaudi.com/#org"},
          "publisher": {"@id": "https://prayertimessaudi.com/#org"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -120,6 +121,9 @@ def page(rows_by_city):
             {"@type": "Question", "name": "كيف يتغير طول النهار في ديسمبر؟",
              "acceptedAnswer": {"@type": "Answer", "text": "يقصر النهار من أول ديسمبر حتى 21 ديسمبر، ثم يبدأ في الطول مرة أخرى. ويتضمن الجدول في الصفحة طول النهار لكل يوم."}}]},
     ]
+    # the #org node must live on the page: publisher/author reference it by @id and
+    # @id references do not resolve across pages
+    ld.append({'@context': 'https://schema.org', '@type': 'Organization', '@id': 'https://prayertimessaudi.com/#org', 'name': 'مواقيت الصلاة', 'url': 'https://prayertimessaudi.com/', 'logo': 'https://prayertimessaudi.com/android-chrome-512x512.png'})
     head = head.replace("</head>", "".join(
         f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld) + "</head>")
     # the FAQ in the JSON-LD must also be visible on the page (Google requires it)

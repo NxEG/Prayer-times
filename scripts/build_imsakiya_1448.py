@@ -487,6 +487,7 @@ def page(slug, f):
             {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "إمساكية رمضان", "item": SITE + "/ramadan-imsakiya.html"},
             {"@type": "ListItem", "position": 3, "name": f["name"], "item": url}]},
+        {'@context': 'https://schema.org', '@type': 'Organization', '@id': 'https://prayertimessaudi.com/#org', 'name': 'مواقيت الصلاة', 'url': 'https://prayertimessaudi.com/', 'logo': 'https://prayertimessaudi.com/android-chrome-512x512.png'},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": f"إمتى يبدأ رمضان ١٤٤٨ في {f['name']}؟",
              "acceptedAnswer": {"@type": "Answer", "text": "بحسب تقويم أم القرى يبدأ ٨ فبراير ٢٠٢٧، والبداية الفعلية تتبع إعلان الجهات الشرعية برؤية الهلال."}},
