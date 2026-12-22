@@ -492,8 +492,11 @@ def page(slug, f):
              "acceptedAnswer": {"@type": "Answer", "text": "بحسب تقويم أم القرى يبدأ ٨ فبراير ٢٠٢٧، والبداية الفعلية تتبع إعلان الجهات الشرعية برؤية الهلال."}},
             {"@type": "Question", "name": f"إمتى الإفطار في أول يوم رمضان في {f['name']}؟",
              "acceptedAnswer": {"@type": "Answer", "text": f"مغرب أول يوم {f['iftar1']} بتوقيت السعودية، والصيام فيه حوالي {f['fast1']}."}},
-            {"@type": "Question", "name": f"هل أوقات {f['name']} تختلف عن الرياض؟",
-             "acceptedAnswer": {"@type": "Answer", "text": f"أيوه، الإفطار في {f['name']} يفرق عن الرياض بحوالي {f['delta']} دقيقة في أول يوم."}}]},
+            ({"@type": "Question", "name": "هل إمساكية الرياض تصلح لمدينة أخرى؟",
+              "acceptedAnswer": {"@type": "Answer", "text": "لا، المواقيت تختلف من مدينة لمدينة بحسب خط الطول والعرض، فاستخدم إمساكية مدينتك من صفحة إمساكية رمضان."}}
+             if f['name'] == "الرياض" else
+             {"@type": "Question", "name": f"هل أوقات {f['name']} تختلف عن الرياض؟",
+              "acceptedAnswer": {"@type": "Answer", "text": f"أيوه، الإفطار في {f['name']} يفرق عن الرياض بحوالي {f['delta']} دقيقة في أول يوم."}})]},
     ]
     head = head.replace("</head>", "".join(
         f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld_objs) + "</head>")
