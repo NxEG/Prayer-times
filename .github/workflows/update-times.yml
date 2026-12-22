@@ -52,12 +52,6 @@ jobs:
           python scripts/build_monthly_pdf.py
       # articles.xml was hand-maintained, so an article could go live and never enter
       # the sitemap. This derives the blog entries from the files themselves.
-      # A publishing run on 16 Dec rewrote sitemap.xml from a stale template: the XML
-      # declaration and closing tag were dropped and four URLs vanished while the site
-      # kept serving the broken file. This step fails the job if any sitemap stops
-      # parsing or a static page that must stay listed disappears.
-      - name: Validate the sitemaps
-        run: python scripts/check_sitemaps.py
       - name: Add any new blog page to articles.xml
         run: python scripts/sync_blog_sitemap.py
       - name: Stamp sitemap lastmod for the pages this job owns
@@ -107,6 +101,14 @@ jobs:
         run: python scripts/sync_imsakiya_sitemap.py
       - name: Rebuild cities.xml from cities-meta.json
         run: python scripts/build_cities_sitemap.py
+      # Runs last, after every step that writes a sitemap, so it compares the final
+      # lastmod values against the final pages. It used to sit before the stamp step:
+      # the sunrise page was already rolled to the new date while its lastmod was still
+      # yesterday's, so the check could never pass and the nightly job failed at 23:35
+      # on 22 Dec 2026 with "lastmod 2026-12-22 but the page says dateModified 2026-12-23".
+      # Keeping it strict and moving it here means it still catches a genuinely wrong date.
+      - name: Validate the sitemaps (after every sitemap write)
+        run: python scripts/check_sitemaps.py
       - name: Commit
         run: |
           git config user.name "prayer-times-bot"
