@@ -7,6 +7,7 @@ valid XML) and silently removing privacy-policy, terms-of-use, photo-credits and
 monthly calendar hub. The site kept serving the broken file. This check runs in the
 nightly workflow so the same loss fails the run instead of passing unnoticed.
 """
+import datetime
 import os
 import re
 import subprocess
@@ -17,11 +18,25 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 
 # every sitemap must parse, and these static pages must stay listed in sitemap.xml
-def _previous_blob(rel):
-    """The page as the last commit has it, or None for a page this run added."""
-    r = subprocess.run(["git", "-C", ROOT, "show", "HEAD:%s" % rel],
-                       capture_output=True, text=True)
-    return r.stdout if r.returncode == 0 else None
+def _reference_blob(rel):
+    """The page as the branch has it, before this run's own commit.
+
+    On the nightly the commit comes after this check, so HEAD and origin/main agree.
+    On the push path pray_push.sh commits at its top and only then runs this check, so
+    HEAD already holds the new content and origin/main is the only version that shows
+    what actually changed. Comparing against HEAD there made both questions no-ops.
+    """
+    for ref in ("origin/main", "HEAD"):
+        r = subprocess.run(["git", "-C", ROOT, "show", "%s:%s" % (ref, rel)],
+                           capture_output=True, text=True)
+        if r.returncode == 0:
+            return r.stdout
+    return None
+
+
+def _today_riyadh():
+    return datetime.datetime.now(
+        datetime.timezone(datetime.timedelta(hours=3))).strftime("%Y-%m-%d")
 
 
 def _without_date_modified(html):
@@ -87,15 +102,19 @@ def main():
             # Agreeing is not freshness.
             if not dm_now:
                 continue
-            prev_html = _previous_blob(rel)
+            prev_html = _reference_blob(rel)
             if prev_html is None:
                 continue                      # added by this run: nothing to compare
             dm_prev = _date_modified(prev_html)
             if dm_prev is None:
                 continue                      # page gained its dateModified this run
             body_moved = _without_date_modified(now_html) != _without_date_modified(prev_html)
-            if body_moved and dm_now == dm_prev:
-                bad.append(f"{name}: {loc} body changed but dateModified stayed {dm_now}")
+            # dateModified has day precision, so a page that changes twice in one day
+            # cannot move it a second time: it is already today. Fail only when the body
+            # moved and the field is not today's date, which is the honest question.
+            if body_moved and dm_now == dm_prev and dm_now != _today_riyadh():
+                bad.append(f"{name}: {loc} body changed but dateModified stayed {dm_now} "
+                           f"(today is {_today_riyadh()})")
             if not body_moved and dm_now != dm_prev:
                 bad.append(f"{name}: {loc} dateModified moved {dm_prev} -> {dm_now} but the body did not change")
         if name == "sitemap.xml":
