@@ -57,7 +57,7 @@ S = {
   '<a href="https://dorar.net/azkar/514" rel="nofollow noopener" target="_blank">الدرر السنية: ما يُقال عند رؤية الهلال</a>. تاريخ الأخذ: 22 ديسمبر 2026.',
   '<a href="https://dorar.net/dorar_api.json" rel="nofollow noopener" target="_blank">الموسوعة الحديثية للدرر السنية</a>: مصدر التخريج ودرجات الأحاديث المذكورة في الورقة.',
   '<a href="/blog/adhkar-riyah-matar.html">أذكار الريح PDF</a>: ملف مستقل.',
-  '<a href="/adhkar.html">صفحة الأذكار التفاعلية</a>: عدّاد التكرار على الشاشة.'],
+  '<a href="/adhkar.html">أذكار الصباح والمساء مكتوبة</a>: بنصها من حصن المسلم بالمصدر.'],
  "related": [
   ("/blog/adhkar-riyah-matar.html","أذكار الريح PDF"),
   ("/blog/adhkar-hamm-karb.html","أذكار الهم والكرب PDF"),

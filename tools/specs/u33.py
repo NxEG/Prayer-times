@@ -57,7 +57,7 @@ S = {
   '<a href="https://dorar.net/azkar/493" rel="nofollow noopener" target="_blank">الدرر السنية: ما يقول عند الكرب والشدائد</a>. تاريخ الأخذ: 22 ديسمبر 2026.',
   '<a href="https://dorar.net/dorar_api.json" rel="nofollow noopener" target="_blank">الموسوعة الحديثية للدرر السنية</a>: مصدر التخريج ودرجات الأحاديث المذكورة في الورقة.',
   '<a href="/blog/adhkar-musiba.html">أذكار المصيبة PDF</a>: ملف مستقل لأدعية المصيبة.',
-  '<a href="/adhkar.html">صفحة الأذكار التفاعلية</a>: عدّاد التكرار على الشاشة.'],
+  '<a href="/adhkar.html">أذكار الصباح والمساء مكتوبة</a>: بنصها من حصن المسلم بالمصدر.'],
  "related": [
   ("/blog/adhkar-musiba.html","أذكار المصيبة PDF"),
   ("/blog/adhkar-nawm-istiyqaz.html","أذكار النوم والاستيقاظ PDF"),
