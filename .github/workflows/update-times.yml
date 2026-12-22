@@ -67,18 +67,33 @@ jobs:
           # Blog articles, tools and the legal
           # pages keep their own dates and are never stamped here.
           owned = re.compile(r"^https://prayertimessaudi\.com/(|prayer-times-(?!monthly-pdf)[a-z0-9-]+\.html|region-[a-z0-9-]+\.html)$")
+          # lastmod comes from the page's own dateModified, never from the clock.
+          # On 22 Dec 2026 the run started at 00:37 Riyadh (21:37 UTC) while the times
+          # API still served the previous day, so update_times.py left those pages on
+          # 22 Dec; stamping them with the clock's 23 Dec made every entry disagree with
+          # its page and the validator (rightly) failed the run.
+          def page_date(loc):
+              rel = loc.replace("https://prayertimessaudi.com/", "") or "index.html"
+              if rel.endswith("/"):
+                  rel += "index.html"
+              p = pathlib.Path(rel)
+              if not p.exists():
+                  return None
+              m = re.search(r'"dateModified"\s*:\s*"([0-9]{4}-[0-9]{2}-[0-9]{2})"', p.read_text(encoding="utf-8"))
+              return m.group(1) if m else None
           def stamp(m):
               loc = m.group(1)
               if not owned.match(loc):
                   return m.group(0)
-              return "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (loc, today)
+              return "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (loc, page_date(loc) or today)
           # these two are rebuilt by the step above, so this job owns their lastmod too
           # the sunrise page really does change every day; the monthly PDF page is dated by
           # its own build record and its lastmod is written by build_monthly_pdf.py
           rolling = ("https://prayertimessaudi.com/sunrise-times-saudi-arabia.html",)
           def stamp_rolling(m):
-              return m.group(0) if m.group(1) not in rolling else \
-                  "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (m.group(1), today)
+              loc = m.group(1)
+              return m.group(0) if loc not in rolling else \
+                  "<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (loc, page_date(loc) or today)
           for name in ("sitemap.xml", "articles.xml"):
               p = pathlib.Path(name)
               if not p.exists():
