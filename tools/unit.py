@@ -203,10 +203,23 @@ def build(s):
            lis=lis, howto=howto, notin=s['notin'], psec=psec,
            methodul=''.join('<li>%s</li>' % x for x in s['method_ul']), faq=faq_html, srcs=srcs, rel=rel)
 
-    LD_ARTICLE = '{"@context":"https://schema.org","@type":"Article","@id":"%s#article","headline":"%s","mainEntityOfPage":"%s","inLanguage":"ar","datePublished":"%s","dateModified":"%s","image":"https://prayertimessaudi.com%s","author":{"@type":"Organization","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/"},"publisher":{"@id":"https://prayertimessaudi.com/#org"},"description":"%s","keywords":"%s"}' % (url, TITLE, url, DATE_PUB, DATE_MOD, cover, DESC, s['keywords'])
-    LD_CRUMB = '{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"%s#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://prayertimessaudi.com/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://prayertimessaudi.com/blog.html"},{"@type":"ListItem","position":3,"name":"%s","item":"%s"}]}' % (url, CRUMB, url)
-    LD_FAQ = '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[' + ','.join(
-      '{"@type":"Question","name":"%s","acceptedAnswer":{"@type":"Answer","text":"%s"}}' % q for q in s['faq']) + ']}'
+    # json.dumps, never %-formatting: a quote or a tag inside a string used to
+    # produce a broken block, and two pages shipped that way
+    def _t(x):
+        return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', x)).strip()
+    LD_ARTICLE = json.dumps({"@context":"https://schema.org","@type":"Article","@id":url+"#article",
+        "headline":_t(TITLE),"mainEntityOfPage":url,"inLanguage":"ar",
+        "datePublished":DATE_PUB,"dateModified":DATE_MOD,
+        "image":"https://prayertimessaudi.com"+cover,
+        "author":{"@type":"Organization","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/"},
+        "publisher":{"@id":"https://prayertimessaudi.com/#org"},
+        "description":_t(DESC),"keywords":s['keywords']}, ensure_ascii=False)
+    LD_CRUMB = json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","@id":url+"#breadcrumb",
+        "itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://prayertimessaudi.com/"},
+        {"@type":"ListItem","position":2,"name":"المدونة","item":"https://prayertimessaudi.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":_t(CRUMB),"item":url}]}, ensure_ascii=False)
+    LD_FAQ = json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+        {"@type":"Question","name":_t(q),"acceptedAnswer":{"@type":"Answer","text":_t(a)}} for q, a in s['faq']]}, ensure_ascii=False)
 
     t = open('blog/times-differ-between-apps.html', encoding='utf-8').read()
     head = t[:t.index('</head>')]

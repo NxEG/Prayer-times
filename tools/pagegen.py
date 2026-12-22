@@ -24,9 +24,23 @@ def build_page(slug, title, desc, body, cover_name, cover_alt, faq, keywords):
     head=re.sub(r'(<meta name="twitter:image:alt" content=")[^"]*(")',r'\g<1>%s\g<2>'%cover_alt,head)
     head=head.replace('<style>main>article{max-width:760px;margin-inline:auto}</style>',
         open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'article.css'),encoding='utf-8').read())
-    ld_a='{"@context":"https://schema.org","@type":"Article","@id":"%s#article","headline":"%s","mainEntityOfPage":"%s","inLanguage":"ar","datePublished":"2026-12-10","dateModified":"2026-12-10","image":"https://prayertimessaudi.com/blog/images/%s","author":{"@type":"Organization","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/"},"publisher":{"@id":"https://prayertimessaudi.com/#org"},"description":"%s","keywords":"%s"}'%(URL,title,URL,cover_name,desc,keywords)
-    ld_b='{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"%s#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://prayertimessaudi.com/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://prayertimessaudi.com/blog.html"},{"@type":"ListItem","position":3,"name":"%s","item":"%s"}]}'%(URL,re.sub(r'<[^>]+>','',title).split(':')[0],URL)
-    ld_f='{"@context":"https://schema.org","@type":"FAQPage","mainEntity":['+','.join('{"@type":"Question","name":"%s","acceptedAnswer":{"@type":"Answer","text":"%s"}}'%q for q in faq)+']}'
+    import json as _json
+    def _txt(t):
+        # structured data carries text, not markup: a tag with a quote in it
+        # breaks the JSON block (two pages shipped broken that way)
+        return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', t)).strip()
+    ld_a=_json.dumps({"@context":"https://schema.org","@type":"Article","@id":URL+"#article",
+        "headline":_txt(title),"mainEntityOfPage":URL,"inLanguage":"ar",
+        "datePublished":"2026-12-10","dateModified":"2026-12-10",
+        "image":"https://prayertimessaudi.com/blog/images/"+cover_name,
+        "author":{"@type":"Organization","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/"},
+        "publisher":{"@id":"https://prayertimessaudi.com/#org"},"description":_txt(desc),"keywords":keywords}, ensure_ascii=False)
+    ld_b=_json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","@id":URL+"#breadcrumb",
+        "itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://prayertimessaudi.com/"},
+        {"@type":"ListItem","position":2,"name":"المدونة","item":"https://prayertimessaudi.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":_txt(re.sub(r'<[^>]+>','',title).split(':')[0]),"item":URL}]}, ensure_ascii=False)
+    ld_f=_json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+        {"@type":"Question","name":_txt(q[0]),"acceptedAnswer":{"@type":"Answer","text":_txt(q[1])}} for q in faq]}, ensure_ascii=False)
     head+='<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n</head>'%(ld_a,ld_b,ld_f)
     tail=t[t.index('</main>'):]
     page=head+'\n<body>'+t[t.index('<svg width="0"'):t.index('<main id="main">')]+'<main id="main">\n'+body+tail
