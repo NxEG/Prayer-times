@@ -259,6 +259,7 @@ python3 scripts/sync_imsakiya_sitemap.py || fail "sync_imsakiya_sitemap.py faile
 
 # 3) the site's own validator: XML parses and the required static pages are still listed
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
+python3 scripts/check_structured_data.py || fail "check_structured_data.py failed"
 echo "guard passed"
 
 # the push happens here, after every check, and nowhere else
