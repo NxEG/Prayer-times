@@ -44,6 +44,22 @@ def main():
                 bad.append(f"{l} is listed in both {seen[l]} and {name}")
             else:
                 seen[l] = name
+
+        # lastmod must agree with the page's own dateModified: a publishing run once
+        # moved a page's date and left the sitemap behind, and nothing caught it.
+        for e in tree.getroot().findall(NS + "url"):
+            loc = e.findtext(NS + "loc") or ""
+            lm = (e.findtext(NS + "lastmod") or "").strip()
+            if not lm or not loc.startswith("https://prayertimessaudi.com"):
+                continue
+            rel = loc.replace("https://prayertimessaudi.com/", "") or "index.html"
+            page = os.path.join(ROOT, rel)
+            if not os.path.isfile(page):
+                bad.append(f"{name}: {loc} is listed but the file does not exist")
+                continue
+            m = re.search(r'"dateModified"\s*:\s*"([0-9-]{10})"', open(page, encoding="utf-8").read())
+            if m and m.group(1) != lm:
+                bad.append(f"{name}: {loc} lastmod {lm} but the page says dateModified {m.group(1)}")
         if name == "sitemap.xml":
             paths = {l.replace("https://prayertimessaudi.com", "") for l in locs}
             for r in REQUIRED:

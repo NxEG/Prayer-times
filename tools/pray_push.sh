@@ -34,7 +34,24 @@ bash "$(dirname "$0")/secret_scan.sh" "$REPO" || fail "secret scan failed"
 # 1) the generated sitemaps must be untouched, except that sitemap.xml may move the
 #    lastmod of the blog index (blog.html has no dateModified of its own).
 git diff --quiet -- cities.xml        || fail "cities.xml was modified by this run"
-git diff --quiet -- ramadan-1448.xml  || fail "ramadan-1448.xml was modified by this run"
+# ramadan-1448.xml may change only when every lastmod equals its page's dateModified
+if ! git diff --quiet -- ramadan-1448.xml; then
+  python3 - <<'PYIMS' || fail "ramadan-1448.xml changed with a lastmod that is not the page date"
+import re, os, xml.etree.ElementTree as ET
+NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+bad = []
+for e in ET.parse("ramadan-1448.xml").getroot().findall(NS + "url"):
+    loc = e.findtext(NS + "loc") or ""; lm = (e.findtext(NS + "lastmod") or "").strip()
+    page = loc.replace("https://prayertimessaudi.com/", "")
+    if not os.path.isfile(page):
+        bad.append((loc, "file missing")); continue
+    m = re.search(r'"dateModified"\s*:\s*"([0-9-]{10})"', open(page, encoding="utf-8").read())
+    if m and m.group(1) != lm:
+        bad.append((loc, "lastmod %s vs page %s" % (lm, m.group(1))))
+if bad:
+    print("REFUSING PUSH: ramadan-1448.xml lastmod drift:", bad[:3]); raise SystemExit(1)
+PYIMS
+fi
 # sitemap.xml may only move blog.html's lastmod relative to origin/main
 python3 - <<'PY' || fail "guard check failed"
 import subprocess, sys, xml.etree.ElementTree as ET
@@ -238,6 +255,7 @@ PYCNT
 # 2e) articles.xml lastmod comes from each page's own dateModified. It used to be
 #      left alone, so a page could move and the sitemap still say last week.
 python3 scripts/sync_blog_sitemap.py || fail "sync_blog_sitemap.py failed"
+python3 scripts/sync_imsakiya_sitemap.py || fail "sync_imsakiya_sitemap.py failed"
 
 # 3) the site's own validator: XML parses and the required static pages are still listed
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
