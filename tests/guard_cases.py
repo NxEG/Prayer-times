@@ -1,130 +1,133 @@
 #!/usr/bin/env python3
 """Prove check_structured_data.py can fail, not only pass.
 
-A guard that has never been shown to fail is not a guard: on 22 Dec 2026 the
+Builds its own fixture page (no dependency on any site page, so the same file
+drops into any repo), breaks exactly one thing per case, and requires the checker
+to exit non-zero. The last case is the untouched fixture and must exit 0.
+
+A guard that has never been shown to fail is not a guard: on 22 Dec 2026 a
 structured-data checker reported "clean" on 211 pages while its node walker never
 looked inside property values, so a reference nested one level down was invisible.
 
-Every case below takes a real page, breaks exactly one thing, and requires the
-checker to exit non-zero; the last case restores the page and requires exit 0.
-Run: python3 tests/guard_cases.py
+Run: python3 tests/guard_cases.py [--checker PATH]
 """
+import argparse
 import json
 import os
 import re
-import shutil
 import subprocess
 import sys
 import tempfile
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CHECKER = os.path.join(ROOT, 'scripts', 'check_structured_data.py')
-PAGE = os.path.join(ROOT, 'blog', 'ruku-adhkar.html')
-BLOCK = re.compile(r'(?s)<script type="application/ld\+json">(.*?)</script>')
+HERE = os.path.dirname(os.path.abspath(__file__))
+DEFAULT_CHECKER = os.path.join(os.path.dirname(HERE), 'scripts', 'check_structured_data.py')
+
+ORG = 'https://example.test/#org'
+FIXTURE = """<!doctype html><html lang="ar"><head><meta charset="utf-8">
+<title>صفحة اختبار</title>
+<script type="application/ld+json">%s</script>
+<script type="application/ld+json">%s</script>
+<script type="application/ld+json">%s</script>
+<script type="application/ld+json">%s</script>
+</head><body><main>
+<h1>صفحة اختبار</h1>
+<h3>هل التحميل مجاني؟</h3><p>نعم.</p>
+</main></body></html>
+"""
+
+ARTICLE = {"@context": "https://schema.org", "@type": "Article",
+           "@id": "https://example.test/p.html#article",
+           "headline": "صفحة اختبار",
+           "image": "https://example.test/cover.jpg",
+           "datePublished": "2026-12-01", "dateModified": "2026-12-22",
+           "author": {"@id": ORG}, "publisher": {"@id": ORG},
+           "mainEntityOfPage": {"@id": "https://example.test/p.html"}}
+FAQ = {"@context": "https://schema.org", "@type": "FAQPage",
+       "mainEntity": [{"@type": "Question", "name": "هل التحميل مجاني؟",
+                       "acceptedAnswer": {"@type": "Answer", "text": "نعم."}}]}
+CRUMB = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+         "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية",
+                              "item": "https://example.test/"}]}
+ORG_NODE = {"@context": "https://schema.org", "@type": "Organization", "@id": ORG,
+            "name": "Example", "url": "https://example.test/",
+            "logo": {"@type": "ImageObject", "url": "https://example.test/logo.png"}}
 
 
-def run(path):
-    p = subprocess.run([sys.executable, CHECKER, path], cwd=ROOT,
-                       capture_output=True, text=True)
+def render(article=ARTICLE, faq=FAQ, crumb=CRUMB, org=ORG_NODE):
+    return FIXTURE % tuple(json.dumps(x, ensure_ascii=False) for x in (article, faq, crumb, org))
+
+
+def run(checker, path):
+    p = subprocess.run([sys.executable, checker, path], capture_output=True, text=True)
     return p.returncode, (p.stdout + p.stderr)
 
 
-def faq_block(src):
-    for b in BLOCK.findall(src):
-        try:
-            o = json.loads(b)
-        except Exception:
-            continue
-        if o.get('@type') == 'FAQPage':
-            return b, o
-    return None, None
-
-
-def article_block(src):
-    for b in BLOCK.findall(src):
-        try:
-            o = json.loads(b)
-        except Exception:
-            continue
-        if o.get('@type') in ('Article', 'BlogPosting'):
-            return b, o
-    return None, None
-
-
-def org_block(src):
-    for b in BLOCK.findall(src):
-        try:
-            o = json.loads(b)
-        except Exception:
-            continue
-        if o.get('@type') == 'Organization' and str(o.get('@id', '')).endswith('#org'):
-            return b, o
-    return None, None
-
-
 def main():
-    src = open(PAGE, encoding='utf-8').read()
-    cases = []
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--checker', default=DEFAULT_CHECKER)
+    a = ap.parse_args()
 
-    def case(name, mutate, expect_fail=True):
-        cases.append((name, mutate, expect_fail))
+    def mutated(**kw):
+        base = dict(article=json.loads(json.dumps(ARTICLE)), faq=json.loads(json.dumps(FAQ)),
+                    crumb=json.loads(json.dumps(CRUMB)), org=json.loads(json.dumps(ORG_NODE)))
+        base.update(kw)
+        return render(**base)
 
-    def drop_org(s):
-        b, _ = org_block(s)
-        return s.replace(b, '{"@context":"https://schema.org","@type":"Organization",'
-                            '"@id":"https://prayertimessaudi.com/#org-moved"}', 1) if b else s
+    no_org = json.loads(json.dumps(ORG_NODE))
+    no_org['@id'] = ORG + '-moved'
 
-    def dangling(s):
-        return s.replace('"@id": "https://prayertimessaudi.com/#org"',
-                         '"@id": "https://prayertimessaudi.com/#missing"', 1)
+    dangling = json.loads(json.dumps(ARTICLE))
+    dangling['publisher'] = {'@id': 'https://example.test/#missing'}
 
-    def broken(s):
-        for pat in ('"@type":"FAQPage"', '"@type": "FAQPage"'):
-            if pat in s:
-                return s.replace(pat, pat.replace('FAQPage', 'FAQ"Page'), 1)
-        return s
+    nested = json.loads(json.dumps(ARTICLE))
+    nested['about'] = {'@type': 'Thing', 'isPartOf': {'@id': 'https://example.test/#nowhere'}}
 
-    def invisible_question(s):
-        b, o = faq_block(s)
-        q = o['mainEntity'][0]['name']
-        return s.replace(b, b.replace(q, q + ' زيادة', 1), 1) if b else s
+    nested_org = json.loads(json.dumps(ARTICLE))
+    nested_org['author'] = {'@type': 'Organization', 'name': 'X', 'url': 'https://example.test/'}
 
-    def no_answer(s):
-        b, o = faq_block(s)
-        o['mainEntity'][0].pop('acceptedAnswer', None)
-        return s.replace(b, json.dumps(o, ensure_ascii=False), 1) if b else s
+    no_answer = json.loads(json.dumps(FAQ))
+    no_answer['mainEntity'][0].pop('acceptedAnswer')
 
-    def nested_dangling(s):
-        b, o = article_block(s)
-        o['about'] = {'@type': 'Thing', 'isPartOf': {'@id': 'https://prayertimessaudi.com/#nowhere'}}
-        return s.replace(b, json.dumps(o, ensure_ascii=False), 1) if b else s
+    invisible = json.loads(json.dumps(FAQ))
+    invisible['mainEntity'][0]['name'] = invisible['mainEntity'][0]['name'] + ' زيادة'
 
-    def nested_org_no_logo(s):
-        b, o = article_block(s)
-        o['author'] = {'@type': 'Organization', 'name': 'X', 'url': 'https://prayertimessaudi.com/'}
-        return s.replace(b, json.dumps(o, ensure_ascii=False), 1) if b else s
+    cases = [
+        ('clean fixture passes', render(), False),
+        ('Organization #org node removed', mutated(org=no_org), True),
+        ('publisher points at a missing @id', mutated(article=dangling), True),
+        ('JSON-LD block does not parse',
+         render().replace('"@type": "FAQPage"', '"@type": "FAQ"Page"', 1)
+                .replace('"@type":"FAQPage"', '"@type":"FAQ"Page"', 1), True),
+        ('FAQPage question not visible on the page', mutated(faq=invisible), True),
+        ('FAQPage question without acceptedAnswer', mutated(faq=no_answer), True),
+        ('reference nested one level down is dangling', mutated(article=nested), True),
+        ('Organization nested in author has no logo', mutated(article=nested_org), True),
+    ]
 
-    case('clean page passes', lambda s: s, expect_fail=False)
-    case('Organization #org node removed', drop_org)
-    case('publisher points at a missing @id', dangling)
-    case('JSON-LD block does not parse', broken)
-    case('FAQPage question not visible on the page', invisible_question)
-    case('FAQPage question without acceptedAnswer', no_answer)
-    case('reference nested one level down is dangling', nested_dangling)
-    case('Organization nested in author has no logo', nested_org_no_logo)
-
-    tmp = os.path.join(tempfile.mkdtemp(prefix='guardcases-'), 'page.html')
+    tmpdir = tempfile.mkdtemp(prefix='guardcases-')
+    path = os.path.join(tmpdir, 'page.html')
     bad = 0
-    for name, mutate, expect_fail in cases:
-        open(tmp, 'w', encoding='utf-8').write(mutate(src))
-        code, out = run(tmp)
+    for name, html, expect_fail in cases:
+        open(path, 'w', encoding='utf-8').write(html)
+        code, out = run(a.checker, path)
         ok = (code != 0) if expect_fail else (code == 0)
         print('%-4s %-48s exit=%d %s' % ('PASS' if ok else 'FAIL', name, code,
                                          '' if ok else out.strip().split('\n')[-1][:100]))
-        if not ok:
-            bad += 1
-    shutil.rmtree(os.path.dirname(tmp), ignore_errors=True)
-    print('%d/%d cases behaved' % (len(cases) - bad, len(cases)))
+        bad += 0 if ok else 1
+
+    # a page inside a folder called "tools" must still be walked: asafractions keeps
+    # three real calculator pages there, and a name-based skip hid them (22 Dec 2026)
+    tdir = os.path.join(tmpdir, 'tools')
+    os.makedirs(tdir, exist_ok=True)
+    open(os.path.join(tdir, 'page.html'), 'w', encoding='utf-8').write(mutated(article=dangling))
+    p = subprocess.run([sys.executable, a.checker, '--root', tmpdir], capture_output=True, text=True)
+    ok = p.returncode != 0 and 'tools' in (p.stdout + p.stderr)
+    print('%-4s %-48s exit=%d %s' % ('PASS' if ok else 'FAIL',
+                                     'page under a folder named tools is checked',
+                                     p.returncode, '' if ok else (p.stdout + p.stderr).strip()[-100:]))
+    bad += 0 if ok else 1
+    total = len(cases) + 1
+    print('%d/%d cases behaved' % (total - bad, total))
     return 1 if bad else 0
 
 

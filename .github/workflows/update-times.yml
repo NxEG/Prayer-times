@@ -58,8 +58,6 @@ jobs:
       # parsing or a static page that must stay listed disappears.
       - name: Validate the sitemaps
         run: python scripts/check_sitemaps.py
-      - name: Structured data must be usable
-        run: python scripts/check_structured_data.py
       - name: Add any new blog page to articles.xml
         run: python scripts/sync_blog_sitemap.py
       - name: Stamp sitemap lastmod for the pages this job owns

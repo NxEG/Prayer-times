@@ -1,0 +1,30 @@
+name: structured data
+
+# A guard that has never been shown to fail is not a guard: the self-test runs
+# first, on fixtures broken on purpose, and must exit 1 on eight of the nine cases
+# (the ninth is the untouched fixture, which must exit 0).
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+env:
+  # where the published HTML lives in this repo ('.' for a static site, 'docs' for
+  # a built site published from docs/)
+  SITE_ROOT: '.'
+
+jobs:
+  structured-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: guard self-test (9 cases, 8 must fail)
+        run: python3 tests/guard_cases.py
+      - name: check every page
+        run: python3 scripts/check_structured_data.py --root "$SITE_ROOT"
