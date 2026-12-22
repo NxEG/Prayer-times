@@ -57,7 +57,7 @@ S = {
   '<a href="https://dorar.net/azkar/500" rel="nofollow noopener" target="_blank">الدرر السنية: ما يقول إذا هاجت الريح</a>. تاريخ الأخذ: 22 ديسمبر 2026.',
   '<a href="https://dorar.net/dorar_api.json" rel="nofollow noopener" target="_blank">الموسوعة الحديثية للدرر السنية</a>: مصدر التخريج ودرجات الأحاديث المذكورة في الورقة.',
   '<a href="/blog/adhkar-kusuf-hilal.html">أذكار الكسوف ورؤية الهلال PDF</a>: ملف مستقل.',
-  '<a href="/adhkar.html">أذكار الصباح والمساء مكتوبة</a>: بنصها من حصن المسلم بالمصدر.'],
+  '<a href="/tasbih.html">المسبحة الإلكترونية</a>: عدّاد تسبيح يحفظ العدد.'],
  "related": [
   ("/blog/adhkar-kusuf-hilal.html","أذكار الكسوف ورؤية الهلال PDF"),
   ("/blog/adhkar-hamm-karb.html","أذكار الهم والكرب PDF"),
