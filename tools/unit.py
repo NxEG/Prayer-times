@@ -211,7 +211,7 @@ def build(s):
         "headline":_t(TITLE),"mainEntityOfPage":url,"inLanguage":"ar",
         "datePublished":DATE_PUB,"dateModified":DATE_MOD,
         "image":"https://prayertimessaudi.com"+cover,
-        "author":{"@type":"Organization","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/"},
+        "author":{"@id":"https://prayertimessaudi.com/#org"},
         "publisher":{"@id":"https://prayertimessaudi.com/#org"},
         "description":_t(DESC),"keywords":s['keywords']}, ensure_ascii=False)
     LD_CRUMB = json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","@id":url+"#breadcrumb",

@@ -481,8 +481,8 @@ def page(slug, f):
          "headline": title, "inLanguage": "ar",
          "description": desc, "url": url,
          "datePublished": pd, "dateModified": str(_ns["TODAY"]),
-         "author": {"@type": "Organization", "name": "مواقيت الصلاة في السعودية"},
-         "publisher": {"@type": "Organization", "name": "مواقيت الصلاة في السعودية"}},
+         "author": {"@id": "https://prayertimessaudi.com/#org"},
+         "publisher": {"@id": "https://prayertimessaudi.com/#org"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "إمساكية رمضان", "item": SITE + "/ramadan-imsakiya.html"},

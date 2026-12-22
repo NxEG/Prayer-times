@@ -44,6 +44,12 @@ def _nodes(obj):
         if '@graph' in obj:
             yield from _nodes(obj['@graph'])
         yield obj
+        # descend into property values too: a reference or an Organization nested
+        # inside another node is otherwise invisible (found 22 Dec: an about/isPartOf
+        # nested one level down passed the guard while pointing at nothing)
+        for k, v in obj.items():
+            if k != '@context' and isinstance(v, (dict, list)):
+                yield from _nodes(v)
 
 
 def check_page(path):
@@ -62,7 +68,9 @@ def check_page(path):
             continue
         for o in _nodes(data):
             nodes.append(o)
-            if o.get('@id'):
+            # a bare {"@id": X} is a reference, not a definition: now that the walker
+            # descends into property values it would otherwise define itself
+            if o.get('@id') and (set(o) - {'@id', '@type', '@context'}):
                 defined.add(o['@id'])
             for k in REF_KEYS:
                 v = o.get(k)

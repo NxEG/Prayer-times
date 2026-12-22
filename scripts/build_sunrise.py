@@ -107,8 +107,8 @@ def page(rows_by_city):
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": title, "inLanguage": "ar",
          "description": desc, "url": url, "datePublished": "2026-12-10", "dateModified": TODAY.isoformat(),
-         "author": {"@type": "Organization", "name": "مواقيت الصلاة في السعودية"},
-         "publisher": {"@type": "Organization", "name": "مواقيت الصلاة في السعودية"}},
+         "author": {"@id": "https://prayertimessaudi.com/#org"},
+         "publisher": {"@id": "https://prayertimessaudi.com/#org"}},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "وقت الشروق", "item": url}]},

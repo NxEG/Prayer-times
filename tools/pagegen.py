@@ -33,7 +33,7 @@ def build_page(slug, title, desc, body, cover_name, cover_alt, faq, keywords):
         "headline":_txt(title),"mainEntityOfPage":URL,"inLanguage":"ar",
         "datePublished":"2026-12-10","dateModified":"2026-12-10",
         "image":"https://prayertimessaudi.com/blog/images/"+cover_name,
-        "author":{"@type":"Organization","name":"مواقيت الصلاة","url":"https://prayertimessaudi.com/"},
+        "author":{"@id":"https://prayertimessaudi.com/#org"},
         "publisher":{"@id":"https://prayertimessaudi.com/#org"},"description":_txt(desc),"keywords":keywords}, ensure_ascii=False)
     ld_b=_json.dumps({"@context":"https://schema.org","@type":"BreadcrumbList","@id":URL+"#breadcrumb",
         "itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://prayertimessaudi.com/"},
