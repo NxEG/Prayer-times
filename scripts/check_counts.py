@@ -296,6 +296,42 @@ def check(page):
             # count of the file itself.
     return sorted(set(bad + bad_cards))
 
+def check_faq(path):
+    """FAQPage structured data must have its questions visible on the page.
+
+    Google requires the questions to be present on the page; markup alone is a
+    guideline violation. The visible question may be an <h3> (blog/units) or a
+    <summary> inside <details> (city and imsakiya pages), so both count.
+    """
+    import json
+    src = open(os.path.join(ROOT, path), encoding='utf-8').read()
+    if '"FAQPage"' not in src:
+        return []
+    qs = []
+    for block in re.findall(r'(?s)<script type="application/ld\+json">(.*?)</script>', src):
+        try:
+            d = json.loads(block)
+        except Exception:
+            continue
+        if isinstance(d, dict) and d.get('@type') == 'FAQPage':
+            for q in d.get('mainEntity', []):
+                if q.get('name'):
+                    qs.append(q['name'])
+    if not qs:
+        return []
+    body = re.sub(r'(?is)<(nav|header|footer)[^>]*>.*?</\1>', ' ', src)
+    visible = re.findall(r'<h3[^>]*>(.*?)</h3>', body, re.S) + re.findall(r'<summary[^>]*>(.*?)</summary>', body, re.S)
+    def norm2(t):
+        t = re.sub(r'<[^>]+>', ' ', t)
+        t = norm(t)
+        return re.sub(r'\s+', ' ', t).strip()
+    vis = [norm2(v) for v in visible]
+    missing = [q for q in qs if norm2(q) not in vis]
+    if missing:
+        return ['%s: FAQPage has %d question(s) in JSON-LD, %d not visible on the page (first: %s)'
+                % (path, len(qs), len(missing), missing[0][:60])]
+    return []
+
 if __name__ == '__main__':
     args = sys.argv[1:]
     if args:
@@ -309,6 +345,7 @@ if __name__ == '__main__':
     problems = []
     for p in pages:
         problems += check(p)
+        problems += check_faq(p)
     if problems:
         for p in problems:
             print('COUNT MISMATCH:', p)
