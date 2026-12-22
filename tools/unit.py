@@ -63,7 +63,9 @@ def build(s):
       "chips": s['chips'], "cover_meta": s['cover_meta'].replace('{date}', TODAY.replace('-', ' ') + ' م'),
       "cover_list": s['cover_list'], "warn": s['warn'],
       "items": s['items'], "sections": _sections(s),
-      "method_p": s['method_p'], "method_ul": s['method_ul'], "src_box": s['src_box'],
+      "method_p": s['method_p'], "method_ul": s['method_ul'],
+      # the PDF is often what ranks, so it has to point back at its own page
+      "src_box": s['src_box'] + '<br>صفحة الملف: prayertimessaudi.com/blog/%s.html' % slug,
       "tight": True,
     }
     if s.get("css_extra"): spec["css_extra"] = s["css_extra"]
