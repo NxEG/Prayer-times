@@ -44,3 +44,39 @@ commit with no `BASE_REF` and `origin/main` moved onto it (the old reference) â†
 which is what made the hole invisible; body changed with the date moved â†’ exit 0. Prayer
 runs this check before its own commit, so `origin/main` is already the right answer there;
 `BASE_REF` is wired on all four so one rule covers every shape.
+
+## If the deploy workflow breaks
+
+SeoCraft and YES999 now publish only through `deploy pages`, where the review gate is a job
+the deploy depends on. That is the right place for the gate and it creates a new way to fail:
+a broken gate or a broken deploy leaves the site on an older version with nothing saying so.
+Two alarms cover it - an issue labelled `deploy-blocked` from the workflow, and the daily
+`deploy check` that compares the live bytes with `main`. If either fires, this is the order:
+
+1. **Read which half failed.** In the run, `gate` failing means a page needed a review; the
+   site is fine and current. `deploy` failing means the site is behind. The alert issue says
+   which, with the run link.
+2. **A deploy-step failure, first try:** run the workflow again from scratch
+   (`workflow_dispatch`). Do not re-run only the failed job: `deploy-pages` fails again
+   because the re-run uploads a second artifact named `github-pages` (seen 23 Dec 2026).
+3. **Still failing after one clean re-run:** restore publishing from the branch, which is
+   one call, and it is reversible:
+
+   ```
+   curl -X PUT -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" \
+     https://api.github.com/repos/NxEG/<repo>/pages -d '{"build_type":"legacy"}'
+   ```
+
+   Confirm with `GET /repos/NxEG/<repo>/pages` that `build_type` is `legacy` and the branch
+   and path are what they were (`main` + `/` for SeoCraft, `main` + `/docs` for YES999).
+   Push a trivial commit to trigger a build if the site does not move within a few minutes.
+4. **While publishing is on the branch, the gate is open.** Nothing can stand between a
+   commit and the live site there. So in that window: no price page or package comparison
+   is pushed at all, and the same is true for a product-price claim on YES999. Everything
+   else publishes normally. Say so in the daily report until the workflow is back.
+5. **Put it back the same day:** fix the workflow, switch `build_type` back to `workflow`,
+   run it once, and confirm `scripts/check_deploy.py` prints `OK: the live page is main`.
+   Leaving it on the branch is not a resting state; it is the hole this was built to close.
+
+The cost of step 3 is exactly the hole, which is why it is written down as a bridge with a
+time limit and a freeze, not as a fallback that is fine to stay on.
