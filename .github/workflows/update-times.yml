@@ -124,6 +124,12 @@ jobs:
       # Keeping it strict and moving it here means it still catches a genuinely wrong date.
       - name: Validate the sitemaps (after every sitemap write)
         run: python scripts/check_sitemaps.py
+        env:
+          # The commit the branch was on before this push, straight from GitHub: the
+          # right reference by definition, whether the push held one commit or ten.
+          # Empty on any other event, and then the guard falls back to origin/main, which
+          # is correct when this run's own commit has not happened yet.
+          BASE_REF: ${{ github.event.before }}
       - name: Commit
         run: |
           git config user.name "prayer-times-bot"
