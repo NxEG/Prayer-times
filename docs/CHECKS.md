@@ -11,6 +11,7 @@ Each guard below is real: it has been shown to fail on the case it is meant to c
 | `check_prices.py` | SeoCraft | is every price the JSON-LD declares visible in the text; did the declared prices change while the visible ones did not; the reverse |
 | `check_structured_data.py` | all four repos | does every page's JSON-LD parse and satisfy the schema rules, with a self-test that must fail on eight of nine fixtures |
 | `stamp_lastmod.py` | Prayer, SeoCraft | writes each sitemap `lastmod` from the page's own `dateModified` |
+| `check_review_gate.py` | SeoCraft | did a price page or a package comparison change in this run, and does `review/approved.json` hold an independent reviewer's pass for exactly that text |
 
 ## Blind spots, on purpose
 
@@ -18,7 +19,8 @@ Each guard below is real: it has been shown to fail on the case it is meant to c
 2. **Two points, not a history.** The guards compare the working tree against the commit the branch was on before the run (see below). An edit made and reverted between two runs leaves no trace, and that is accepted: the alternative is storing every intermediate state.
 3. **A page removed from both the site and the sitemap in the same commit is only a warning.** Deletion is sometimes correct. The warning exists so a person sees it, not so a job fails.
 4. **Pages with no `dateModified` are outside the freshness question.** SeoCraft has four such pages (404, paysky, paysky2, seox) with no content JSON-LD block to carry a date; an invented date would be worse than none. Any page that gains a date joins the guard.
-5. **The guard only runs where a workflow calls it.** A site with no workflow has no guard, which is exactly how the 22 Dec incident happened in SeoCraft while Prayer was already covered.
+5. **The review gate cannot prove who approved.** It proves an entry exists for exactly the text about to publish, and the entry names the reviewer and the message the verdict arrived in. Authorship is not something a file can prove, which is why the publisher writes the entry only after the verdict arrives.
+6. **The guard only runs where a workflow calls it.** A site with no workflow has no guard, which is exactly how the 22 Dec incident happened in SeoCraft while Prayer was already covered.
 
 ## The reference: what the comparison is against
 
