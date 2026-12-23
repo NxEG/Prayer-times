@@ -15,6 +15,9 @@ PRAYER_REPO=$PWD tools/pray_push.sh
 ## Language rule (binding, from 23 Dec 2026)
 Every page and every PDF on this site is written in Modern Standard Arabic. No Egyptian colloquial in prose, headings, FAQ answers, or the PDF text. The quoted adhkar and hadith stay verbatim as taken from the source, diacritics included. The same rule applies to SeoCraft.
 
+## Numerals rule (binding, from 23 Dec 2026)
+Western digits 0-9 everywhere on both sites: prices, counts, dates, headings, tables, FAQs. Never Arabic-Indic numerals (٠١٢٣٤٥٦٧٨٩), and no Arabic decimal or thousands separators (٫ ٬). The only exception is a religious text quoted verbatim that contains a numeral, and even then the numeral stays exactly as the source prints it.
+
 ## dorar.net access
 `web_fetch` and `curl` both return 403 since 23 Dec 2026. The cloud browser gets through on config-b: guidance, acquire, navigate-and-read, then release with an outcome report.
 
