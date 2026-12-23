@@ -12,6 +12,9 @@ PRAYER_REPO=$PWD tools/pray_push.sh
 - `tools/unit.py` emits the Organization `#org` node itself since 23 Dec (the guard refused a page that referenced it without defining it).
 - Verify the page against the source with an NFC + whitespace-normalised substring check, then read the PDF pages as images. `pdftotext` output is unusable for Arabic (ligature and bidi garbling), so it cannot prove the text.
 
+## Language rule (binding, from 23 Dec 2026)
+Every page and every PDF on this site is written in Modern Standard Arabic. No Egyptian colloquial in prose, headings, FAQ answers, or the PDF text. The quoted adhkar and hadith stay verbatim as taken from the source, diacritics included. The same rule applies to SeoCraft.
+
 ## dorar.net access
 `web_fetch` and `curl` both return 403 since 23 Dec 2026. The cloud browser gets through on config-b: guidance, acquire, navigate-and-read, then release with an outcome report.
 
