@@ -134,6 +134,19 @@ def main():
                            f"(today is {_today_riyadh()})")
             if not body_moved and dm_now != dm_prev:
                 bad.append(f"{name}: {loc} dateModified moved {dm_prev} -> {dm_now} but the body did not change")
+        # A URL that was listed before and is gone now is a warning, not a failure:
+        # deleting a page is sometimes right. But Ahmed's rule is that an indexed URL is
+        # never removed silently, so every disappearance has to pass a person's eye.
+        prev = _reference_blob(name)
+        if prev:
+            try:
+                prev_locs = {e.text for e in ET.fromstring(prev).iter(NS + "loc")}
+            except ET.ParseError:
+                prev_locs = set()
+            for gone in sorted(prev_locs - set(locs)):
+                msg = f"{gone} was in {name} on origin/main and is not there now"
+                warns.append(msg)
+                print(f"WARN: {msg}")
         if name == "sitemap.xml":
             paths = {l.replace("https://prayertimessaudi.com", "") for l in locs}
             for r in REQUIRED:
@@ -147,7 +160,7 @@ def main():
             print("FAIL:", b)
         sys.exit(1)
     if warns:
-        print(f"{len(warns)} backwards dateModified move(s) - listed above, run stays green")
+        print(f"{len(warns)} warning(s) - listed above, run stays green")
     print("sitemaps ok")
 
 if __name__ == "__main__":
