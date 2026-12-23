@@ -40,8 +40,16 @@ def _today_riyadh():
 
 
 def _without_date_modified(html):
-    """Everything but the dateModified value, so the comparison answers "did the body
-    move?" instead of "do the two dates differ?"."""
+    """What the visitor reads, plus the markup around it, with two things ignored.
+
+    The dateModified value itself: the question is whether the body moved, not whether
+    the two dates differ. And every <script type="application/ld+json"> block: on
+    22 Dec 2026 a structured-data commit changed the JSON-LD on twelve SeoCraft pages
+    and nothing a visitor reads, and that must not count as a content change. Dropping
+    it here is only safe because scripts/check_prices.py guards the prices those blocks
+    declare, which is the part that would otherwise be invisible in both places.
+    """
+    html = re.sub(r'<script[^>]*application/ld\+json[^>]*>.*?</script>', " ", html, flags=re.S)
     return re.sub(r'"dateModified"\s*:\s*"[0-9]{4}-[0-9]{2}-[0-9]{2}"',
                   '"dateModified":"<ignored>"', html)
 
