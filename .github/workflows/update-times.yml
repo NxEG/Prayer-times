@@ -137,3 +137,25 @@ jobs:
           git push
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # The structured-data cron never fired on any of the four repos: all four sat on
+      # the same minute (17 3 * * *) and GitHub's scheduler dropped them without a
+      # trace, so the daily guard was invisible rather than failing. This nightly runs
+      # reliably, so it dispatches the check on all four sites. The crons stay as a
+      # second chance, now on four different minutes (17/31/47/58) so one bad queue
+      # moment costs one site instead of all four.
+      - name: Dispatch the structured-data check on all four sites
+        env:
+          TOKEN: ${{ secrets.CROSS_REPO_TOKEN }}
+        run: |
+          set -euo pipefail
+          for repo in Prayer-times SeoCraft yes999-coupons asafractions; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' -X POST \
+              -H "Authorization: token $TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/NxEG/$repo/actions/workflows/structured-data.yml/dispatches" \
+              -d '{"ref":"main"}')
+            echo "$repo -> HTTP $code"
+            if [ "$code" != "204" ]; then
+              echo "dispatch failed for $repo"; exit 1
+            fi
+          done
