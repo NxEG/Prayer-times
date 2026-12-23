@@ -220,6 +220,7 @@ def build(s):
         {"@type":"ListItem","position":3,"name":_t(CRUMB),"item":url}]}, ensure_ascii=False)
     LD_FAQ = json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
         {"@type":"Question","name":_t(q),"acceptedAnswer":{"@type":"Answer","text":_t(a)}} for q, a in s['faq']]}, ensure_ascii=False)
+    LD_ORG = json.dumps({"@context": "https://schema.org", "@type": "Organization", "@id": "https://prayertimessaudi.com/#org", "name": "مواقيت الصلاة", "url": "https://prayertimessaudi.com/", "logo": "https://prayertimessaudi.com/android-chrome-512x512.png"}, ensure_ascii=False)
 
     t = open('blog/times-differ-between-apps.html', encoding='utf-8').read()
     head = t[:t.index('</head>')]
@@ -232,7 +233,7 @@ def build(s):
     for pat, val in [('og:title', TITLE), ('twitter:title', TITLE), ('og:description', DESC), ('twitter:description', DESC),
                      ('og:image:alt', ALT), ('twitter:image:alt', ALT)]:
         head = re.sub(r'(<meta (?:property|name)="%s" content=")[^"]*(")' % pat, lambda m: m.group(1) + val + m.group(2), head)
-    head += '<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n' % (LD_ARTICLE, LD_CRUMB, LD_FAQ)
+    head += '<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n<script type="application/ld+json">%s</script>\n' % (LD_ARTICLE, LD_CRUMB, LD_FAQ, LD_ORG)
     head += '</head>'
 
     prev = open('blog/adhkar-nawm-istiyqaz.html', encoding='utf-8').read()
