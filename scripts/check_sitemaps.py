@@ -116,6 +116,11 @@ def main():
 
         # lastmod must agree with the page's own dateModified: a publishing run once
         # moved a page's date and left the sitemap behind, and nothing caught it.
+        # how much of this site the freshness questions can actually see: a page with no
+        # dateModified is outside them entirely. asafractions was 42 of 534 pages - 92% of
+        # the site - while the guard reported ok (23 Dec 2026).
+        under = 0
+        entries = 0
         for e in tree.getroot().findall(NS + "url"):
             loc = e.findtext(NS + "loc") or ""
             lm = (e.findtext(NS + "lastmod") or "").strip()
@@ -128,6 +133,9 @@ def main():
                 continue
             now_html = open(page, encoding="utf-8").read()
             dm_now = _date_modified(now_html)
+            entries += 1
+            if dm_now:
+                under += 1
             if dm_now and dm_now != lm:
                 bad.append(f"{name}: {loc} lastmod {lm} but the page says dateModified {dm_now}")
             # Second question, and the one that matters: did dateModified move when the
@@ -157,8 +165,19 @@ def main():
             if body_moved and dm_now == dm_prev and dm_now != _today_riyadh():
                 bad.append(f"{name}: {loc} body changed but dateModified stayed {dm_now} "
                            f"(today is {_today_riyadh()})")
+            # A page that already carries today's date cannot move it again: the date is still
+            # true, so this is not a failure, but a second change in the same day would
+            # otherwise leave no trace at all. Loud, and it goes into the daily report.
+            elif body_moved and dm_now == dm_prev and dm_now == _today_riyadh():
+                msg = (f"body changed again on {loc} while dateModified is already {dm_now}: "
+                       f"the date cannot move, so this change shows here and nowhere else")
+                warns.append(msg)
+                print(f"WARN: {msg}")
             if not body_moved and dm_now != dm_prev:
                 bad.append(f"{name}: {loc} dateModified moved {dm_prev} -> {dm_now} but the body did not change")
+        if entries:
+            print("%s: %d/%d page(s) under the question (%.0f%% coverage)"
+                  % (name, under, entries, 100.0 * under / entries))
         # A URL that was listed before and is gone now is a warning, not a failure:
         # deleting a page is sometimes right. But Ahmed's rule is that an indexed URL is
         # never removed silently, so every disappearance has to pass a person's eye.
