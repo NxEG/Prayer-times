@@ -19,6 +19,7 @@ import argparse
 import ast
 import glob
 import os
+import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -76,6 +77,31 @@ def main():
         href = "/blog/%s.html" % r["from"]
         if ('href="%s"' % href) not in text:
             missing.append((r, "link missing (%s)" % href))
+            continue
+        # Placement. Two legitimate shapes exist: the injected paragraph that sits
+        # immediately before the named heading (what unit.py writes today), and an inline
+        # link in the body prose (how the older units were written). The first must be
+        # adjacent to its heading; the second has no declared position, so only its
+        # presence is checked. A paragraph that exists but drifted to another heading is a
+        # failure, because that is exactly the silent breakage this guard is for.
+        after = r.get("after")
+        if not after:
+            continue
+        para = '<p><a href="%s"><strong>%s</strong></a></p>' % (href, r.get("label") or r["from"])
+        pos = text.find(para)
+        if pos == -1:
+            continue          # inline link: presence already checked above
+        end = pos + len(para)
+        nxt = text.find("<", end)
+        if nxt == -1:
+            missing.append((r, "injected paragraph has nothing after it"))
+            continue
+        close = text.find(">", nxt)
+        heading = re.sub(r"<[^>]+>", " ", text[close + 1:close + 400]).strip()
+        want = re.sub(r"<[^>]+>", "", after).strip()
+        if want not in heading:
+            missing.append((r, "injected link sits before %r, not before a block holding %r"
+                            % (heading[:40], want[:40])))
     print("injected links in the manifest: %d" % len(rows))
     for r, why in missing:
         print("FAIL %s (%s) -> %s : %s" % (r["spec"], r["from"], r["target"], why))
