@@ -56,8 +56,17 @@ def short_date(d):
     return f"{ar(d.day)} {MONTHS[d.month - 1]}"
 
 
+_ROWS = {}
+
+
 def build_rows(slug):
-    """29 rows of times for one city, formatted the way the site formats them."""
+    """29 rows of times for one city, formatted the way the site formats them.
+
+    Cached: the all-cities table asks for all 73 cities and the per-city facts ask
+    for Riyadh again on every page, and recomputing the same 29 days is wasted work.
+    """
+    if slug in _ROWS:
+        return _ROWS[slug]
     c = META[slug]
     rows = []
     for i in range(DAYS):
@@ -76,6 +85,7 @@ def build_rows(slug):
             "isha": f12(_hm(t["maghrib"], 120)),
             "_f": h24(fajr), "_m": h24(maghrib),
         })
+    _ROWS[slug] = rows
     return rows
 
 
@@ -292,6 +302,15 @@ def facts(slug):
     fast1 = r0["_m"] - r0["_f"]
     fast29 = r29["_m"] - r29["_f"]
     riyadh = build_rows("riyadh")
+    # day length is sunrise -> maghrib, not fajr -> maghrib: the fasting day and the
+    # daylight are different numbers and a page that mixes them is wrong by an hour
+    day1 = mins(r0["maghrib"]) - mins(r0["sunrise"])
+    day29 = mins(r29["maghrib"]) - mins(r29["sunrise"])
+    # the reference city cannot be compared with itself; it is measured against Dammam
+    vs_label = ("الفرق عن الدمام في أول يوم" if slug == "riyadh"
+                else "الفرق عن الرياض في أول يوم")
+    vs_val = (mins(riyadh[0]["maghrib"]) - mins(build_rows("dammam")[0]["maghrib"]) if slug == "riyadh"
+              else mins(r0["maghrib"]) - mins(riyadh[0]["maghrib"]))
     return {
         "name": c["name"], "region": c.get("region", ""),
         "fajr1": r0["fajr"], "iftar1": r0["maghrib"],
@@ -302,6 +321,8 @@ def facts(slug):
         "vs_riyadh": ar(mins(riyadh[0]["maghrib"]) - mins(r0["maghrib"])),
         "vs_dammam": ar(mins(r0["maghrib"]) - mins(build_rows("dammam")[0]["maghrib"])),
         "suhoor": ar(mins(r0["sunrise"]) - mins(r0["fajr"])),
+        "day1": hm(day1), "day29": hm(day29), "daygrow": ar(day29 - day1),
+        "vs_label": vs_label, "vs_val": ar(abs(vs_val)),
         "rows": rows,
     }
 
@@ -499,6 +520,12 @@ def page(slug, f):
              {"@type": "Question", "name": f"هل أوقات {f['name']} تختلف عن الرياض؟",
               "acceptedAnswer": {"@type": "Answer", "text": f"أيوه، الإفطار في {f['name']} يفرق عن الرياض بحوالي {f['delta']} دقيقة في أول يوم."}})]},
     ]
+    # the Article's image comes from the city's own photo, when the city has one: the
+    # structured-data pass added it to these pages by hand and a regeneration dropped it.
+    # Bish has no photo of its own and carried the Ramadan cover; keep that fallback.
+    _img = os.path.join(ROOT, "assets", "img", f"city-{slug}.webp")
+    ld_objs[0]["image"] = (f"{SITE}/assets/img/city-{slug}.webp" if os.path.exists(_img)
+                           else f"{SITE}/blog/images/cover-ramadan.jpg")
     head = head.replace("</head>", "".join(
         f'<script type="application/ld+json">{json.dumps(o, ensure_ascii=False)}</script>' for o in ld_objs) + "</head>")
     # the FAQ in the JSON-LD must also be visible on the page: Google requires it,
@@ -552,8 +579,11 @@ def page(slug, f):
 <tr><td>آخر يوم (٢٩ رمضان)</td><td>{long_date(START + datetime.timedelta(days=DAYS - 1))} — إفطار {f['iftar29']}، عشاء {f['isha29']}</td></tr>
 <tr><td>مدة الصيام في أول يوم</td><td>{f['fast1']}</td></tr>
 <tr><td>مدة الصيام في آخر يوم</td><td>{f['fast29']}</td></tr>
+<tr><td>طول النهار في أول يوم (من الشروق للمغرب)</td><td>{f['day1']}</td></tr>
+<tr><td>طول النهار في آخر يوم</td><td>{f['day29']}</td></tr>
+<tr><td>زيادة النهار خلال الشهر</td><td>{f['daygrow']} دقيقة</td></tr>
 <tr><td>تحرك الإفطار خلال الشهر</td><td>{f['spread']} دقيقة</td></tr>
-<tr><td>الفرق عن الرياض في أول يوم</td><td>{f['delta']} دقيقة</td></tr>
+<tr><td>{f['vs_label']}</td><td>{f['vs_val']} دقيقة</td></tr>
 </tbody></table></div>
 </section>
 
@@ -649,16 +679,104 @@ NOTES.update({
 })
 
 
+# ---------------------------------------------------------------------------
+# The hub: one table for every city, the first day of Ramadan, and each city's own
+# PDF. Written between markers, so a re-run replaces the block instead of adding one,
+# and the dates move only when the block itself changes.
+# ---------------------------------------------------------------------------
+REGION_ORDER = ["المنطقة الشرقية", "منطقة الباحة", "منطقة الجوف", "منطقة الحدود الشمالية",
+                "منطقة الرياض", "منطقة القصيم", "منطقة المدينة المنورة", "منطقة تبوك",
+                "منطقة جازان", "منطقة حائل", "منطقة عسير", "منطقة مكة المكرمة", "منطقة نجران"]
+HUB_PATH = os.path.join(ROOT, "ramadan-imsakiya.html")
+HUB_START = "<!--ALL-CITIES:START-->"
+HUB_END = "<!--ALL-CITIES:END-->"
+HUB_ANCHOR = "<h2>إمساكية رمضان 1448 في مدن السعودية</h2>"
+
+
+def all_cities_block():
+    order = {r: i for i, r in enumerate(REGION_ORDER)}
+    slugs = sorted(META, key=lambda s: (order.get(META[s].get("region"), 99), META[s]["name"]))
+    rows = []
+    for slug in slugs:
+        c = META[slug]
+        r = build_rows(slug)[0]
+        if slug in CITIES:
+            name = '<a href="/ramadan-imsakiya-%s.html">%s</a>' % (slug, c["name"])
+        else:
+            name = '<a href="/prayer-times-%s.html#ramadan-1448">%s</a>' % (slug, c["name"])
+        links = []
+        for suffix, label in (("a4", "A4"), ("mobile", "موبايل")):
+            rel = "downloads/imsakiyat-ramadan-1448-%s-%s.pdf" % (slug, suffix)
+            if os.path.exists(os.path.join(ROOT, rel)):
+                links.append('<a href="/%s" download>%s</a>' % (rel, label))
+        rows.append('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
+            name, c.get("region") or "", r["fajr"], r["maghrib"], " · ".join(links) or "—"))
+    return (HUB_START + '<section id="all-cities">'
+            '<h2>جدول إمساكية رمضان 1448 في كل المدن</h2>'
+            '<p>الجدول ده فيه %d مدينة، والأوقات فيه لأول يوم في رمضان ١٤٤٨، '
+            '<strong>%s</strong>، بتوقيت السعودية (UTC+3) حسب تقويم أم القرى. '
+            'الإمساك هنا هو وقت الفجر نفسه، والمغرب هو الإفطار. '
+            'كل مدينة ليها ملف PDF للطباعة ونسخة للموبايل.</p>'
+            '<div class="table-wrap"><table>'
+            '<caption>الإمساك والإفطار في أول يوم رمضان 1448 في مدن السعودية</caption>'
+            '<thead><tr><th scope="col">المدينة</th><th scope="col">المنطقة</th>'
+            '<th scope="col">الإمساك (الفجر)</th><th scope="col">المغرب (الإفطار)</th>'
+            '<th scope="col">ملف PDF</th></tr></thead><tbody>\n%s\n</tbody></table></div>'
+            '</section>' % (len(slugs), long_date(START), "\n".join(rows)) + HUB_END)
+
+
+def update_hub():
+    if not os.path.exists(HUB_PATH):
+        print("hub page missing:", HUB_PATH)
+        return
+    s = open(HUB_PATH, encoding="utf-8").read()
+    block = all_cities_block()
+    if HUB_START in s and HUB_END in s:
+        old = re.search(re.escape(HUB_START) + r".*?" + re.escape(HUB_END), s, flags=re.S).group(0)
+        s2 = s.replace(old, block)
+    else:
+        i = s.find(HUB_ANCHOR)
+        if i < 0:
+            print("hub anchor not found: all-cities table not written")
+            return
+        j = s.find("</p>", i)
+        j = (j + 4) if j > 0 else (i + len(HUB_ANCHOR))
+        s2 = s[:j] + "\n" + block + s[j:]
+    if s2 == s:
+        print("hub all-cities table already current:", block.count("<tr><td>"), "cities")
+        return
+    # the block changed, so this page's visible content changed: its own date moves, and
+    # with it the lastmod of the one sitemap entry that carries the hub (articles.xml)
+    iso = str(_ns["TODAY"])
+    s2 = re.sub(r'<time datetime="\d{4}-\d{2}-\d{2}">\d{4}-\d{2}-\d{2}',
+                '<time datetime="%s">%s' % (iso, iso), s2, count=1)
+    s2 = re.sub(r'"dateModified"\s*:\s*"\d{4}-\d{2}-\d{2}"', '"dateModified": "%s"' % iso, s2)
+    open(HUB_PATH, "w", encoding="utf-8").write(s2)
+    print("hub all-cities table written:", block.count("<tr><td>"), "cities, dated", iso)
+    art = os.path.join(ROOT, "articles.xml")
+    if os.path.exists(art):
+        a = open(art, encoding="utf-8").read()
+        pat = re.compile(r"(<url><loc>https://prayertimessaudi\.com/ramadan-imsakiya\.html</loc><lastmod>)"
+                         r"[0-9-]*(</lastmod></url>)")
+        if pat.search(a):
+            a2 = pat.sub(lambda m: m.group(1) + iso + m.group(2), a)
+            if a2 != a:
+                open(art, "w", encoding="utf-8").write(a2)
+                print("articles.xml: hub lastmod ->", iso)
+
+
 def main():
     slugs = sys.argv[1:] or CITIES
     os.makedirs(os.path.join(ROOT, "downloads"), exist_ok=True)
     tmp = "/tmp/print"
     os.makedirs(tmp, exist_ok=True)
+    pdf_only = os.environ.get("PDF_ONLY") == "1"
     for slug in slugs:
         f = facts(slug)
-        html = page(slug, f)
-        with open(os.path.join(ROOT, f"ramadan-imsakiya-{slug}.html"), "w", encoding="utf-8") as fh:
-            fh.write(html)
+        if not pdf_only:
+            html = page(slug, f)
+            with open(os.path.join(ROOT, f"ramadan-imsakiya-{slug}.html"), "w", encoding="utf-8") as fh:
+                fh.write(html)
         for variant, suffix in (() if os.environ.get("SKIP_PDF") else (("a4", "a4"), ("mobile", "mobile"))):
             hp = os.path.join(tmp, f"{slug}-{suffix}.html")
             with open(hp, "w", encoding="utf-8") as fh:
@@ -666,7 +784,10 @@ def main():
             pp = os.path.join(ROOT, "downloads", f"imsakiyat-ramadan-1448-{slug}-{suffix}.pdf")
             render_pdf(hp, pp)
             print(f"{slug:16s} {suffix:6s} {os.path.getsize(pp)//1024:5d} KB")
-        print(f"{slug:16s} page written")
+        if not pdf_only:
+            print(f"{slug:16s} page written")
+    if not pdf_only:
+        update_hub()
 
 
 if __name__ == "__main__":
