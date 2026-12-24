@@ -25,6 +25,10 @@ SITE = "https://prayertimessaudi.com"
 
 RIYADH = datetime.timezone(datetime.timedelta(hours=3))
 
+# days since a fixed epoch: increases with every build, identical for two builds in one day
+SEQ = (datetime.datetime.now(datetime.timezone.utc).date()
+       - datetime.date(2026, 1, 1)).days
+
 
 def _today():
     """Today in Asia/Riyadh, never the runner's UTC date.
@@ -86,6 +90,12 @@ def build(slug):
             end = ics_time(d, _hm(t["maghrib"] if key == "isha" else t[key], 90 + 15 if key == "isha" else 15))
             lines += ["BEGIN:VEVENT",
                       f"UID:{d:%Y%m%d}-{key}-{slug}@prayertimessaudi.com",
+                      # A rewritten file must move the events a subscriber already has, and
+                      # a calendar client only replaces an event when SEQUENCE goes up. Without
+                      # it a corrected time sat next to the old one or was ignored. One value
+                      # per build day: the same day's rebuild is idempotent, and every later
+                      # rebuild is higher.
+                      f"SEQUENCE:{SEQ}",
                       f"DTSTAMP:{STAMP}",
                       f"DTSTART;TZID=Asia/Riyadh:{start}",
                       f"DTEND;TZID=Asia/Riyadh:{end}",
