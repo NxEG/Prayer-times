@@ -369,6 +369,7 @@ for slug in META:
 print("about-city prose refreshed:", about_fixed)
 
 # download block: only links to files that actually exist, refreshed on every run
+SITE = "https://prayertimessaudi.com"
 _DL = os.path.join(ROOT, "downloads")
 _TAG = "%04d-%02d" % (TODAY.year, TODAY.month)
 _MONTH_AR = ARM[TODAY.month - 1]
@@ -384,9 +385,7 @@ for slug in META:
         items.append('<li><a href="/downloads/%s" download>تحميل جدول %s لشهر %s PDF جاهز للطباعة</a></li>'
                      % (pdf, n, _MONTH_AR))
     ics = "prayer-times-%s.ics" % slug
-    if os.path.exists(os.path.join(_DL, ics)):
-        items.append('<li><a href="/downloads/%s" download>تحميل مواقيت %s ملف تقويم (.ics) لموبايلك</a></li>'
-                     % (ics, n))
+    # the .ics download is added below, once, as the "just this once" option
     ims = "imsakiyat-ramadan-1448-%s-a4.pdf" % slug
     if os.path.exists(os.path.join(_DL, ims)):
         items.append('<li><a href="/downloads/%s" download>تحميل إمساكية رمضان 1448 في %s PDF</a></li>'
@@ -396,9 +395,25 @@ for slug in META:
     # the sitewide path from a city page to the monthly calendar hub; it lives here, inside the
     # generator, so the nightly rebuild cannot drop it the way a hand-edited block would
     items.append('<li><a href="/monthly-prayer-times-pdf.html">تحميل تقويم الشهر PDF</a></li>')
-    html = ('<!--DOWNLOADS:START--><section id="downloads"><h2>تحميل مواقيت الصلاة في %s</h2>'
-            '<p>ملفات %s جاهزة للتحميل: نفس مواقيت الصفحة، PDF بمقاس A4 ومقاس موبايل وملف تقويم .ics.</p>'
-            '<ul class="links">%s</ul></section><!--DOWNLOADS:END-->') % (n, n, "".join(items))
+    # Subscribe first, download second. A downloaded file is correct on the day it is saved
+    # and wrong a month later; a subscription updates itself, which is the only version of
+    # this page that keeps working after Google answers the query in its own box. The block
+    # lives between the DOWNLOADS markers, so a second run replaces it instead of adding it.
+    https_ics = "%s/downloads/prayer-times-%s.ics" % (SITE, slug)
+    webcal_ics = "webcal://%s/downloads/prayer-times-%s.ics" % (SITE.replace("https://", ""), slug)
+    items.insert(0, '<li><a href="/downloads/%s" download>تحميل مواقيت %s ملف تقويم (.ics) مرة واحدة</a></li>'
+                 % (ics, n))
+    html = ('<!--DOWNLOADS:START--><section id="downloads">'
+            '<h2>مواقيت الصلاة في %s على تقويمك</h2>'
+            '<p>اشترك مرة واحدة، والمواقيت تتحدّث في تقويمك لوحدها — مش محتاج تنزيل جديد كل شهر.</p>'
+            '<p class="subscribe"><a class="btn btn-subscribe" href="%s">اشترك في تقويم %s</a></p>'
+            '<h3>إزاي تشترك؟</h3><ul class="how">'
+            '<li><strong>آيفون:</strong> افتح زر «اشترك» من سفاري، ولما يتفتح التقويم اختار «اشتراك».</li>'
+            '<li><strong>أندرويد / تقويم جوجل:</strong> من «إضافة تقويم» اختار «من عنوان URL» '
+            'والصق: <code dir="ltr">%s</code></li>'
+            '<li><strong>مرة واحدة بس؟</strong> نزّل ملف .ics من اللينكات تحت وافتحه في تقويمك.</li>'
+            '</ul><ul class="links">%s</ul></section><!--DOWNLOADS:END-->') % (
+                n, webcal_ics, n, https_ics, "".join(items))
     s = open(p, encoding="utf-8").read(); orig = s
     if "<!--DOWNLOADS:START-->" in s:
         s = re.sub(r"<!--DOWNLOADS:START-->.*?<!--DOWNLOADS:END-->", lambda m: html, s, flags=re.S)

@@ -90,3 +90,6 @@ img{max-width:100%;height:auto}
 :where(.related-articles) .post img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:12px}
 :where(.related-articles) .post h2{font-size:1.05rem;margin:.6rem 0 .3rem}
 :where(.related-articles) .post p{margin:0 0 .5rem}
+/* the one primary action on a city page: subscribe, not download */
+.btn-subscribe{background:var(--green);color:#fff}
+.btn-subscribe:hover{opacity:.9}
