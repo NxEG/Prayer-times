@@ -91,6 +91,13 @@ def main():
     invisible = json.loads(json.dumps(FAQ))
     invisible['mainEntity'][0]['name'] = invisible['mainEntity'][0]['name'] + ' زيادة'
 
+    # on 24 Dec 2026 a regeneration of the imsakiyya pages dropped the Article's image on
+    # 28 pages; the checker caught it, so the case it caught belongs here
+    no_image = json.loads(json.dumps(ARTICLE))
+    no_image.pop('image')
+    empty_image = json.loads(json.dumps(ARTICLE))
+    empty_image['image'] = ''
+
     cases = [
         ('clean fixture passes', render(), False),
         ('Organization #org node removed', mutated(org=no_org), True),
@@ -102,6 +109,8 @@ def main():
         ('FAQPage question without acceptedAnswer', mutated(faq=no_answer), True),
         ('reference nested one level down is dangling', mutated(article=nested), True),
         ('Organization nested in author has no logo', mutated(article=nested_org), True),
+        ('Article image removed', mutated(article=no_image), True),
+        ('Article image empty', mutated(article=empty_image), True),
     ]
 
     tmpdir = tempfile.mkdtemp(prefix='guardcases-')

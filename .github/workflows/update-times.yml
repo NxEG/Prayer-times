@@ -130,6 +130,12 @@ jobs:
           # Empty on any other event, and then the guard falls back to origin/main, which
           # is correct when this run's own commit has not happened yet.
           BASE_REF: ${{ github.event.before }}
+      # A differences table that prints the reference city's own row as 0/0/0, or a
+      # "الفرق عن X: 0 دقيقة" row, is a page comparing something with itself. Thirteen
+      # region pages and the Riyadh imsakiyya page carried one (24 Dec 2026) and nothing
+      # looked for it.
+      - name: No page compares something with itself
+        run: python scripts/check_zero_diffs.py
       - name: Commit
         run: |
           git config user.name "prayer-times-bot"
