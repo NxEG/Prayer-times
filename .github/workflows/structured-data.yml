@@ -7,8 +7,10 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: '17 3 * * *'
+  # no schedule: this cron never fired on any of the four repos, and a cron that never
+  # fires is worse than none - it reads as coverage that is not there. The check still
+  # runs on every push to main, inside tools/pray_push.sh, and update-times.yml
+  # dispatches it on all four sites.
   workflow_dispatch:
 
 env:

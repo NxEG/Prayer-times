@@ -131,7 +131,20 @@ second page on the same topic is near-duplicate content.
   الشراب» from dorar.net/azkar/adhkar/371, each with its takhrij as the source states it. Verified
   against the source text: items 7 and 8 match word for word contiguously; 6, 9 and 10 match every
   word in order, with only the source's own bracketed commentary excluded from the card.
-- **commit**: `378025a`
+- **commit**: `378025a`, corrected in `CORRECT_HASH`
+
+**Corrections after review (same day).** Two facts in the added cards were wrong and one
+claim was too strong:
+
+| what | was | now |
+|---|---|---|
+| card 10, al-Hakim's number | (2029) | **(2003)** — the number printed on the source page. The 2029 came from a different dorar page and was carried over by mistake. |
+| card 9, book name | «العلم المهيب» | **«العلم الهيب في شرح الكلم الطيب»**. The source page prints «المهيب»; the name is corrected here rather than copied, so this card is no longer a literal transcription of the source's wording. |
+| card 9, takhrij | presented as the source's | The source page says only «تقدَّم تخريجه» for this hadith, so the detail is now labelled **«التخريج المكمَّل من مصادر أخرى»** and `method_ul`/`method_p` say so on the page. |
+
+The rule this produced: when a page says it copied a source, every number and every book
+name has to match that source. Completing from other sources is allowed, but it has to be
+named as completion - claiming a copy that did not happen is the defect, not the difference.
 
 ## Note: the date guard on a shallow clone
 
