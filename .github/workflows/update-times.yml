@@ -149,12 +149,13 @@ jobs:
           git push
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      # The structured-data cron never fired on any of the four repos: all four sat on
-      # the same minute (17 3 * * *) and GitHub's scheduler dropped them without a
-      # trace, so the daily guard was invisible rather than failing. This nightly runs
-      # reliably, so it dispatches the check on all four sites. The crons stay as a
-      # second chance, now on four different minutes (17/31/47/58) so one bad queue
-      # moment costs one site instead of all four.
+      # The structured-data cron fires, but hours late: on 24 Dec 2026 the crons set at
+      # 03:17-03:58 UTC produced runs at 10:36Z, 10:48Z and 11:09Z. So it cannot be the
+      # guard's only clock - and on yes999-coupons none of its 46 runs between 22 and
+      # 25 Dec carried the schedule event at all. This nightly runs on time and
+      # dispatches the check on all four sites. The crons stay as a second chance, on
+      # four different minutes (17/31/47/58) so one bad queue moment costs one site
+      # instead of all four.
       - name: Dispatch the structured-data check on all four sites
         env:
           TOKEN: ${{ secrets.CROSS_REPO_TOKEN }}

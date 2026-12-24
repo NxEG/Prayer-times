@@ -7,10 +7,15 @@ on:
   push:
     branches: [main]
   pull_request:
-  # no schedule: this cron never fired on any of the four repos, and a cron that never
-  # fires is worse than none - it reads as coverage that is not there. The check still
-  # runs on every push to main, inside tools/pray_push.sh, and update-times.yml
-  # dispatches it on all four sites.
+  # The scheduler does fire this, hours late. Measured on 24 Dec 2026, crons set at
+  # 03:17-03:58 UTC ran at 10:36Z (Prayer #40), 10:48Z (SeoCraft #52) and 11:09Z
+  # (asafractions #13), all successful. So it is not coverage - it duplicates the
+  # nightly's dispatch when it lands - but it is the only run on a day the nightly
+  # fails, which is why it stays, on a minute of its own, staggered from the other
+  # three repos. A schedule that has never produced a run would be worse than none;
+  # this one produces runs.
+  schedule:
+    - cron: '17 3 * * *'
   workflow_dispatch:
 
 env:
