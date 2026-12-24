@@ -125,7 +125,7 @@ S = {
  "card_desc": "نص الدعاء كاملًا بالتشكيل، وصفة الاستخارة كما في حديث جابر، في ملف للطباعة.",
  "inlink": "blog/safar-haja-pdf.html",
  "inlink_label": "دعاء الاستخارة PDF",
- "inlink_after": "كيف تستخدم الورقة"
+ "inlink_after": "المصدر والمنهج"
 }
 S['faq'] = [tuple(x) for x in S['faq']]
 S['related'] = [tuple(x) for x in S['related']]

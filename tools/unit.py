@@ -246,6 +246,13 @@ def build(s):
     page = head + '\n<body>' + t[t.index('<svg width="0"'):t.index('<main id="main">')] + '<main id="main">\n' + BODY + tail
     open('blog/%s.html' % slug, 'w', encoding='utf-8').write(page)
 
+    # Re-inject the links other units declare into THIS page: writing the page from its
+    # spec wipes them, and on 24 Dec 2026 that silently deleted a real internal link.
+    _re = os.path.join(os.path.dirname(TOOLS), 'scripts', 'inject_inlinks.py')
+    if os.path.exists(_re):
+        subprocess.run([sys.executable, _re, '--page', 'blog/%s.html' % slug],
+                       check=False, stdout=subprocess.DEVNULL)
+
 
     # 4. card + sitemap + inlink
     # the card is refreshed on every build: a card that still carries the old
