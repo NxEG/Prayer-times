@@ -144,6 +144,42 @@ def check_pdf(path, slug, dp, first):
     return bad
 
 
+def check_page(path, slug, dp, first):
+    """The page half of the same question.
+
+    `dateModified` before `datePublished` is impossible, and a build can produce it
+    (a spec carrying a stale `date_modified`). A page that changed its visible text
+    today must also say so: a page that moved and does not admit it is the same
+    inconsistency as a cover that disagrees with its page, pointing the other way.
+    """
+    bad = []
+    html = open(path, encoding='utf-8').read()
+    pub = re.search(r'"datePublished"\s*:\s*"([^"]+)"', html)
+    mod = re.search(r'"dateModified"\s*:\s*"([^"]+)"', html)
+    if not pub:
+        bad.append('page has no datePublished')
+    elif dp and pub.group(1)[:10] != dp:
+        bad.append('page datePublished %s, spec %s' % (pub.group(1)[:10], dp))
+    if not mod:
+        bad.append('page has no dateModified')
+    if pub and mod and mod.group(1)[:10] < pub.group(1)[:10]:
+        bad.append('dateModified %s is before datePublished %s'
+                   % (mod.group(1)[:10], pub.group(1)[:10]))
+    if dp and mod and mod.group(1)[:10] < dp:
+        bad.append('dateModified %s is before date_published %s' % (mod.group(1)[:10], dp))
+    if '{date}' in html:
+        bad.append('page still shows a {date} token')
+    # the visible date line is what a reader sees; it must agree with the structured one
+    line = re.search(r'تاريخ النشر[^0-9]{0,12}([0-9]{4}-[0-9]{2}-[0-9]{2})', html)
+    if not line:
+        vis = dates_near(clean(re.sub(r'<[^>]+>', ' ', html)))
+        if dp and vis and vis[0] != dp:
+            bad.append('visible date says %s, datePublished says %s' % (vis[0], dp))
+    elif dp and line.group(1) != dp:
+        bad.append('visible date says %s, datePublished says %s' % (line.group(1), dp))
+    return bad
+
+
 def collect(live=False, tmp=None):
     """[(slug, dp, first, path, fetch_note)] for every unit."""
     rows = []
@@ -178,6 +214,11 @@ def report(rows):
             bad = check_pdf(path, slug, dp, first)
         except Exception as e:  # a file we cannot read is not a pass
             bad = ['could not read: %s' % e]
+        page = os.path.join(ROOT, 'blog', '%s.html' % slug)
+        if os.path.isfile(page):
+            bad += check_page(page, slug, dp, first)
+        else:
+            bad.append('page blog/%s.html is missing' % slug)
         if bad:
             bad_total += 1
             print('FAIL %-28s %s' % (slug, '; '.join(bad)))
@@ -239,10 +280,21 @@ def self_test():
     print('%-42s -> %s' % ('unmodified file', 'passes' if not clean_bad else 'FAILS: %s' % clean_bad))
     if clean_bad:
         missed.append('unmodified file must pass')
+    # page side: a dateModified that precedes the publish date is impossible, and a
+    # build can produce it from a spec carrying a stale date_modified
+    page = os.path.join(tmp, 'backwards.html')
+    open(page, 'w', encoding='utf-8').write(
+        '<script type="application/ld+json">{"datePublished":"2026-12-17",'
+        '"dateModified":"2026-12-01"}</script><p>تاريخ النشر: 2026-12-17</p>')
+    bad = check_page(page, 'adhkar-safar', dp, dp)
+    caught = [b for b in bad if 'before datePublished' in b]
+    print('%-42s -> %s' % ('dateModified before datePublished', ('CAUGHT: ' + caught[0]) if caught else 'NOT CAUGHT (%s)' % (bad or 'passed')))
+    if not caught:
+        missed.append('dateModified before datePublished')
     if missed:
         print('\nself-test FAILED: %s' % missed)
         return 1
-    print('\nself-test PASSED: all three failure modes caught, clean file still passes')
+    print('\nself-test PASSED: every failure mode caught, clean file still passes')
     return 0
 
 
