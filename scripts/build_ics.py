@@ -128,7 +128,17 @@ def main():
     for slug in META:
         path = os.path.join(dl, f"prayer-times-{slug}.ics")
         left = days_left(path, START)
-        if left is not None and left >= KEEP_DAYS:
+        # a file with enough days left is current, unless it was built by code that did not
+        # write SEQUENCE: on 24 Dec 2026 every live calendar sat 17 days into a 52-day window,
+        # so the "enough days left" rule skipped all 73 and the SEQUENCE fix would have waited
+        # until 6 Jan. A file that cannot update a subscriber is not current.
+        has_seq = False
+        try:
+            with open(path, encoding="utf-8", newline="") as fh:
+                has_seq = "\r\nSEQUENCE:" in fh.read()
+        except OSError:
+            pass
+        if left is not None and left >= KEEP_DAYS and has_seq:
             skipped += 1
             continue
         with open(path, "w", encoding="utf-8", newline="") as fh:
