@@ -80,3 +80,11 @@ Two alarms cover it - an issue labelled `deploy-blocked` from the workflow, and 
 
 The cost of step 3 is exactly the hole, which is why it is written down as a bridge with a
 time limit and a freeze, not as a fallback that is fine to stay on.
+
+## A new blog page is not published until it is in articles.xml
+
+A page that is live but missing from every sitemap is a page nobody finds. The guards read the sitemap and check that the URLs inside it resolve; they do not read the site and check that every live page is inside a sitemap, so a missing entry passes every check quietly.
+
+On 24 December 2026 `blog/adhkar-nawm.html` went live, was linked from `blog.html`, and was not in `articles.xml`: the unit build wrote the entry into the working tree, the publish commit did not carry it, and nothing failed. It was found by hand.
+
+The rule: after every publish, read the live `articles.xml` and confirm the new page's exact URL is there with the publish date, then confirm `git status` is clean. `python3 scripts/sync_blog_sitemap.py` is idempotent and prints the entry count, so run it and compare the count before and after. Do not treat a `content: publish batch` commit as proof that the sitemap moved with it.
