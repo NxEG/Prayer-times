@@ -31,6 +31,25 @@ the git first-add, not today:
 did not exist under those paths at all; the dates above come from `--diff-filter=A` without
 `--follow`, which is the commit that actually created the path.
 
+## 2026-12-24 · three more publish dates corrected (u33/u34/u35)
+
+The auditor found three more units whose `datePublished` had moved to the day they were
+rewritten. Their URLs existed before those specs did: u33/u34/u35 were born on 22 December and
+the publish date travelled with the batch. Their `dateModified` (24 and 22) was already correct
+and was left alone.
+
+| page | before | after | why | commit |
+|---|---|---|---|---|
+| `blog/adhkar-hamm-karb.html` | 2026-12-22 | **2026-12-15** | `datePublished` moved to the rewrite date when u33 was written on 22 Dec; the URL was first published by `3b254e8` on 15 Dec | `596ceb7` |
+| `blog/adhkar-riyah-matar.html` | 2026-12-22 | **2026-12-14** | same, for u34; the URL was first published by `db6753e` on 14 Dec | `596ceb7` |
+| `blog/adhkar-kusuf-hilal.html` | 2026-12-22 | **2026-12-17** | same, for u35; the URL was first published by `770fdb5` on 17 Dec | `596ceb7` |
+
+With these three, every visible date change made today is recorded before and after: the four
+units above and these three. The rule the pattern produced, written down because it repeated
+three times in one day: **a value that belongs to one unit, but was set once for a batch, is
+wrong in every unit of that batch that existed before it.** A field describing a unit has to be
+verified against that unit's own record, not against the batch it was born in.
+
 ## 28-unit date table (verified 2026-12-24, `git log --diff-filter=A`, no --follow)
 
 | unit | slug | `date_published` | first commit of the URL | commit | |
@@ -65,3 +84,11 @@ did not exist under those paths at all; the dates above come from `--diff-filter
 | u39.py | `adhkar-nawm` | 2026-12-24 | 2026-12-24 | `bfcd3ff` | OK |
 
 28 units, 0 mismatches. `date_published` = the day the URL was first published.
+
+## Note: the date guard on a shallow clone
+
+Run on a `--depth 3` clone, `scripts/check_pdf_dates.py` reports 26 of 28 units as FAIL. That is
+not a site problem: with three commits of history, "the first commit that added this URL" is the
+oldest commit in the clone, so nearly every publish date looks wrong. The guard is right to fail
+- a guard that fails when its evidence is missing is worth more than one that passes on history
+it never verified - but the result is only readable with full history (`git fetch --unshallow`).

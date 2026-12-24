@@ -16,6 +16,11 @@ For every unit it requires, in the served PDF:
   5. every «تاريخ النشر» line inside the file agrees with the cover: a cover that
      contradicts its own page is a FAIL, not a style note.
 
+On a shallow clone (`--depth N`) nearly every unit fails: "the first commit that added
+this URL" is then just the oldest commit the clone has, so the publish date looks wrong
+everywhere. That failure is correct - the guard will not pass on history it cannot see -
+but the result means nothing until the clone has full history (`git fetch --unshallow`).
+
 Usage:
   python3 scripts/check_pdf_dates.py            # the files in the repo
   python3 scripts/check_pdf_dates.py --live     # the files the site serves
