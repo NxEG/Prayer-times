@@ -85,6 +85,37 @@ verified against that unit's own record, not against the batch it was born in.
 
 28 units, 0 mismatches. `date_published` = the day the URL was first published.
 
+## 2026-12-24 · eight PDF covers corrected by the rebuild
+
+The rebuild took each cover's date from the page's own `date_published`. Eleven covers had been
+carrying a batch value instead, so their date moved; three of those eleven are the u33/u34/u35
+units already recorded above, and these eight are the rest. Every "before" below was read out of
+the PDF committed at `b48a21f` (`pdftotext -f 1 -l 1`), not taken from a report.
+
+| PDF | cover before | cover after | why | commit |
+|---|---|---|---|---|
+| `blog/files/athkar-sabah-masaa.pdf` | 2026-12-22 | **2026-12-10** | the cover held a batch value, not the page's publish date; the rebuild filled it from `date_published` | `596ceb7` |
+| `blog/files/istikhara-dua.pdf` | 2026-12-21 | **2026-12-13** | same | `596ceb7` |
+| `blog/files/salah-adhkar.pdf` | 2026-12-21 | **2026-12-13** | same | `596ceb7` |
+| `blog/files/adhkar-bayt-dukhul-khuruj.pdf` | 2026-12-22 | **2026-12-15** | same | `596ceb7` |
+| `blog/files/adhkar-istighfar.pdf` | 2026-12-21 | **2026-12-19** | same | `596ceb7` |
+| `blog/files/sujud-adhkar.pdf` | 2026-12-21 | **2026-12-20** | same | `596ceb7` |
+| `blog/files/salah-ala-nabi-sigha.pdf` | 2026-12-22 | **2026-12-21** | same | `596ceb7` |
+| `blog/files/talbiyah-sigha.pdf` | 2026-12-22 | **2026-12-21** | same | `596ceb7` |
+
+`athkar-sabah-masaa` is the worst of them: its cover said 22 December while its page had been
+published on 10 December, a twelve-day gap in the one signal a reader uses for freshness.
+
+**The `22` pattern, in one place.** `2026-12-22` was a batch value: set once for a run and
+written into every unit that run touched, including units that already existed. It reached
+u33/u34/u35, the eight covers above, and `adhkar-itas`.
+
+Counting everything corrected today, by measurement rather than by memory: **11 PDF covers
+moved** (the eight above plus u33/u34/u35) and **15 units had a date value change** (those 11
+plus the four in the first table). Separately, the label itself moved from «تاريخ الأخذ» to
+«تاريخ النشر» on the 24 units that still carried the old one; that is a wording change, not a
+date change, and it is described in the second section.
+
 ## Note: the date guard on a shallow clone
 
 Run on a `--depth 3` clone, `scripts/check_pdf_dates.py` reports 26 of 28 units as FAIL. That is
