@@ -2,7 +2,7 @@
 import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from unit import build
 S = {
- "date_published": "2026-12-22",
+ "date_published": "2026-12-15",
  "slug": "adhkar-hamm-karb",
  "title": "أذكار الهم والكرب PDF: أربع جمل عند الكرب والشدائد",
  "desc": "ملف أذكار الهم والكرب PDF: دعوة ذي النون، وذكر الكرب الذي كان يقوله النبي صلى الله عليه وسلم، وكلمات أسماء بنت عميس، بنصها المشكول وتخريجها.",

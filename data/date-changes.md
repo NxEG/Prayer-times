@@ -30,3 +30,38 @@ the git first-add, not today:
 `git log --diff-filter=A --follow` follows renames and reported 14/15 December for files that
 did not exist under those paths at all; the dates above come from `--diff-filter=A` without
 `--follow`, which is the commit that actually created the path.
+
+## 28-unit date table (verified 2026-12-24, `git log --diff-filter=A`, no --follow)
+
+| unit | slug | `date_published` | first commit of the URL | commit | |
+|---|---|---|---|---|---|
+| u10.py | `adhkar-safar` | 2026-12-17 | 2026-12-17 | `770fdb5` | OK |
+| u12.py | `adhkar-ruya-ahlam` | 2026-12-17 | 2026-12-17 | `770fdb5` | OK |
+| u13.py | `adhkar-zawaj` | 2026-12-18 | 2026-12-18 | `7b3fc23` | OK |
+| u14.py | `adhkar-mawlud` | 2026-12-18 | 2026-12-18 | `7b3fc23` | OK |
+| u15.py | `adhkar-majlis` | 2026-12-18 | 2026-12-18 | `7b3fc23` | OK |
+| u16.py | `adhkar-eid` | 2026-12-19 | 2026-12-19 | `0367b8e` | OK |
+| u17.py | `adhkar-istighfar` | 2026-12-19 | 2026-12-19 | `0367b8e` | OK |
+| u18.py | `qunut-dua` | 2026-12-19 | 2026-12-19 | `0367b8e` | OK |
+| u19.py | `istiftah-dua` | 2026-12-20 | 2026-12-20 | `ba9e141` | OK |
+| u20.py | `adhkar-siyam` | 2026-12-20 | 2026-12-20 | `ba9e141` | OK |
+| u21.py | `sujud-adhkar` | 2026-12-20 | 2026-12-20 | `ba9e141` | OK |
+| u22.py | `ruku-adhkar` | 2026-12-21 | 2026-12-21 | `279dcb3` | OK |
+| u23.py | `tashahhud-sigha` | 2026-12-21 | 2026-12-21 | `279dcb3` | OK |
+| u24.py | `jumua-surahs` | 2026-12-21 | 2026-12-21 | `279dcb3` | OK |
+| u25.py | `salah-ala-nabi-sigha` | 2026-12-21 | 2026-12-21 | `5e9827d` | OK |
+| u26.py | `talbiyah-sigha` | 2026-12-21 | 2026-12-21 | `11c5a7d` | OK |
+| u27.py | `ruqya-sharia` | 2026-12-21 | 2026-12-21 | `2acfca8` | OK |
+| u28.py | `athkar-sabah-masaa` | 2026-12-10 | 2026-12-10 | `435b481` | OK |
+| u29.py | `istikhara-dua` | 2026-12-13 | 2026-12-13 | `7e1ec59` | OK |
+| u30.py | `salah-adhkar` | 2026-12-13 | 2026-12-13 | `7212858` | OK |
+| u32.py | `adhkar-bayt-dukhul-khuruj` | 2026-12-15 | 2026-12-15 | `3b254e8` | OK |
+| u33.py | `adhkar-hamm-karb` | 2026-12-15 | 2026-12-15 | `3b254e8` | OK |
+| u34.py | `adhkar-riyah-matar` | 2026-12-14 | 2026-12-14 | `db6753e` | OK |
+| u35.py | `adhkar-kusuf-hilal` | 2026-12-17 | 2026-12-17 | `770fdb5` | OK |
+| u36.py | `adhkar-taam-sharab` | 2026-12-14 | 2026-12-14 | `db6753e` | OK |
+| u37.py | `dua-zawaj` | 2026-12-24 | 2026-12-24 | `8b09e23` | OK |
+| u38.py | `adhkar-itas` | 2026-12-16 | 2026-12-16 | `be99b37` | OK |
+| u39.py | `adhkar-nawm` | 2026-12-24 | 2026-12-24 | `bfcd3ff` | OK |
+
+28 units, 0 mismatches. `date_published` = the day the URL was first published.

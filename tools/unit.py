@@ -70,12 +70,21 @@ def build(s):
     cover = '/blog/images/cover-%s.jpg' % slug
 
     # 1. PDF
+    # «تاريخ النشر» can appear in more than one field of a spec (cover_meta, the
+    # source line in method_ul, ...). Filling it in only one field shipped PDFs
+    # whose source line printed the literal token: fill every field the same way.
+    _AD = _ar_date(s.get('date_published') or TODAY)
+    def _fd(o):
+        if isinstance(o, str): return o.replace('{date}', _AD)
+        if isinstance(o, list): return [_fd(x) for x in o]
+        if isinstance(o, dict): return {k: _fd(v) for k, v in o.items()}
+        return o
     spec = {
       "slug": slug, "cover_title": s['cover_title'], "cover_sub": s['cover_sub'],
-      "chips": s['chips'], "cover_meta": s['cover_meta'].replace('{date}', _ar_date(s.get('date_published') or TODAY)),
+      "chips": s['chips'], "cover_meta": s['cover_meta'].replace('{date}', _AD),
       "cover_list": s['cover_list'], "warn": s['warn'],
       "items": s['items'], "sections": _sections(s),
-      "method_p": s['method_p'], "method_ul": s['method_ul'],
+      "method_p": s['method_p'], "method_ul": _fd(s['method_ul']),
       # the PDF is often what ranks, so it has to point back at its own page
       "src_box": s['src_box'] + '<br>صفحة الملف: prayertimessaudi.com/blog/%s.html' % slug,
       "tight": True,
@@ -138,7 +147,8 @@ def build(s):
     SHEET_SS = {1:'ورقة واحدة',2:'ورقتان',3:'ثلاث أوراق',4:'أربع أوراق',5:'خمس أوراق',6:'ست أوراق'}.get(pages, '%d أوراق' % pages)
     PRINT_CLAUSE = 'عدد الأوراق المطلوبة %s على الوجهين، أو %s على وجه واحد' % (SHEET_DS, SHEET_SS)
     def fill(t):
-        return (t.replace('{pages_word}', PGW)
+        return (t.replace('{date}', _ar_date(DATE_PUB))
+                 .replace('{pages_word}', PGW)
                  .replace('{print_clause}', PRINT_CLAUSE)
                  .replace('{sheets_ds_word}', SHEET_DS)
                  .replace('{sheets_ss_word}', SHEET_SS)

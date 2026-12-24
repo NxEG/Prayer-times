@@ -17,7 +17,10 @@ if [ -n "$(git status --porcelain)" ]; then
   # the history for a change to a check could not find it.
   msg="${PRAYER_COMMIT_MSG:-}"
   if [ -z "$msg" ]; then
-    guards=$(git diff --cached --name-only | grep -E '^(scripts/|tools/.*\.py$|tools/pray_push\.sh$|\.github/)' | tr '\n' ' ')
+    # `|| true`: with no guard file in the batch grep exits 1, and under `set -e`
+    # that killed the whole script silently — a content-only batch could not be pushed
+    guards=$(git diff --cached --name-only | grep -E '^(scripts/|tools/.*\.py$|tools/pray_push\.sh$|\.github/)' || true)
+    guards=$(printf '%s' "$guards" | tr '\n' ' ')
     if [ -n "$guards" ]; then
       msg="guard/build: ${guards}"
     else
@@ -279,6 +282,9 @@ python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
 python3 scripts/check_structured_data.py || fail "check_structured_data.py failed"
 python3 scripts/check_inlinks.py || fail "check_inlinks.py failed: an injected internal link is missing"
 python3 scripts/check_specs.py || fail "check_specs.py failed: two specs share a slug, or a spec has no publish date"
+# 3b) the dates must be read off the file a reader downloads, not off the spec that
+#     built it: 24 live PDFs printed «تاريخ الأخذ» while every input said otherwise
+python3 scripts/check_pdf_dates.py || fail "check_pdf_dates.py failed: a PDF's dates do not match its page"
 echo "guard passed"
 
 # the push happens here, after every check, and nowhere else

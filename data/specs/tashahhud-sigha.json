@@ -6,7 +6,7 @@
   "للطباعة على ورق A4",
   "وللقراءة على الجوال"
  ],
- "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ الأخذ: 2026 12 21 م",
+ "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ النشر: 21 ديسمبر 2026",
  "cover_list": [
   "تشهد ابن مسعود",
   "تشهد ابن عباس",
@@ -75,7 +75,7 @@
   "التخريج مذكور كما ورد في المصدر: اسم الكتاب ورقم الحديث.",
   "ما لم يرد في الصفحة المصدر لم نُدرجه، ولو كان مشهورًا بين الناس."
  ],
- "src_box": "للنسخة الإلكترونية من المواقيت في مدينتك: prayertimessaudi.com<br>هذه الورقة قابلة للطباعة والتوزيع بلا تعديل.",
+ "src_box": "للنسخة الإلكترونية من المواقيت في مدينتك: prayertimessaudi.com<br>هذه الورقة قابلة للطباعة والتوزيع بلا تعديل.<br>صفحة الملف: prayertimessaudi.com/blog/tashahhud-sigha.html",
  "tight": true,
  "css_extra": ".tight .card{padding:2.3mm 3.4mm;margin-bottom:2.3mm} .tight .dhikr{font-size:11.9pt;line-height:1.68} .tight .note p,.tight .note li{font-size:9.0pt;line-height:1.44}"
 }

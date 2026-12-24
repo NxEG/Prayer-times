@@ -3,7 +3,7 @@ import os, sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from unit import build
 S = {
  "date_published": "2026-12-10",
- "date_modified": "2026-12-22",
+ "date_modified": "2026-12-24",
  "slug": "athkar-sabah-masaa",
  "title": "أذكار الصباح والمساء PDF: تحميل الملف جاهزًا للطباعة",
  "desc": "ملف أذكار الصباح والمساء PDF من 16 ذكرًا بنصها المشكول وتخريجها: {pages_word} بحجم A4، تحميل مباشر بلا تسجيل، والنصوص كاملة مكتوبة في الصفحة.",

@@ -135,7 +135,11 @@ SITE_ROOT = "."
 NOT_ADVERTISED = {
     "prayer-times-monthly-pdf.html": "retired duplicate of the monthly calendar hub; the sitemap must not advertise it",
 }
-NOT_ADVERTISED_DIRS = ("tools/covers/",)  # print covers for the PDFs, not pages
+# tools/covers/ holds the print covers and tools/work/ the PDF builder's HTML
+# intermediates (gitignored, never served): both are .html files that are not pages.
+# Left in, the coverage check failed a batch on 28 build intermediates instead of
+# on a page.
+NOT_ADVERTISED_DIRS = ("tools/covers/", "tools/work/")
 
 def main():
     base = _base_ref()
