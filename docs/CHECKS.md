@@ -122,3 +122,28 @@ works, in order:
 The request button is not exposed as `role=button` on every property, which is why a script
 that only looks for a button misses it. When that happens, the honest move is to record the
 URL as unsubmitted and carry it to the next day rather than click around inside a daily quota.
+
+## The imsakiyya pages and the hub table are generated, not edited
+
+`scripts/build_imsakiya_1448.py` owns three things on this site, and a hand edit to any of
+them is overwritten by the next run:
+
+- `ramadan-imsakiya-<slug>.html`, the 28 city pages, including the numbers table (fasting
+  length, day length on the first and last day, how much the day grows, the difference from
+  Riyadh). A city's own photo goes into the Article as `image`; Bish has none and falls back
+  to the Ramadan cover.
+- `downloads/imsakiyat-ramadan-1448-<slug>-a4.pdf` and `-mobile.pdf`, one pair per city.
+- The all-cities table inside `ramadan-imsakiya.html`, between `<!--ALL-CITIES:START-->` and
+  `<!--ALL-CITIES:END-->`: one row per city with the first day's imsak and maghrib and both
+  PDFs. It is rewritten only when it differs, and when it does differ the hub's own
+  `dateModified` and `<time>` move with it, and so does its one `lastmod` in `articles.xml`,
+  because the sitemap guard compares the two.
+
+Run `SKIP_PDF=1 python3 scripts/build_imsakiya_1448.py` to rebuild the pages and the table
+without re-rendering 146 PDFs through headless Chrome.
+
+What this cost once: the first regeneration silently dropped `image` from every Article
+node, because that property had been added to the pages by hand in the structured-data pass
+and the generator did not know about it. `check_structured_data.py` caught it on one page
+(`ramadan-imsakiya-bish.html: Article is missing image`). Any property added to these pages
+by a later pass has to be added to the generator in the same commit, or the next run removes it.
