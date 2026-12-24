@@ -116,6 +116,23 @@ plus the four in the first table). Separately, the label itself moved from «ت�
 «تاريخ النشر» on the 24 units that still carried the old one; that is a wording change, not a
 date change, and it is described in the second section.
 
+## 2026-12-24 · `adhkar-taam-sharab` gained the after-eating chapter
+
+The URL and the title promise «أذكار الطعام والشراب», but after the rewrite (u36) the page carried
+the naming chapter only: a reader searching «دعاء بعد الأكل» landed on a page without it, and no
+other page covered it. The chapter was added to the same page rather than a new one, because a
+second page on the same topic is near-duplicate content.
+
+- **`datePublished`**: 2026-12-14, unchanged. The URL was not republished.
+- **`dateModified`**: 2026-12-24, unchanged in value because the page already carried today's
+  date; the content did move (5 texts → 10), and the PDF cover date stays 2026-12-14 because it
+  shows the publish date, not the edit date.
+- **what was added**: items 6-10, the five texts of «رابعًا: ما يُقال بعد الفراغ من الطعام أو
+  الشراب» from dorar.net/azkar/adhkar/371, each with its takhrij as the source states it. Verified
+  against the source text: items 7 and 8 match word for word contiguously; 6, 9 and 10 match every
+  word in order, with only the source's own bracketed commentary excluded from the card.
+- **commit**: `COMMIT_HASH_PLACEHOLDER`
+
 ## Note: the date guard on a shallow clone
 
 Run on a `--depth 3` clone, `scripts/check_pdf_dates.py` reports 26 of 28 units as FAIL. That is
