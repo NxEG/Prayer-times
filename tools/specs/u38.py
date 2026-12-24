@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from unit import build
-S = {'date_published': '2026-12-24',
+S = {'date_published': '2026-12-16',
  'slug': 'adhkar-itas',
  'title': 'أذكار العطاس PDF: ما يُقال عند العطاس وما لا يصح فيه',
  'desc': 'ملف PDF فيه ما ورد عند العطاس من الأذكار بنصه المشكول وتخريجه، مع بيان زيادة «الحمد لله على كل حال» وحكم أهل العلم عليها كما نقله المصدر، جاهز للطباعة على A4.',

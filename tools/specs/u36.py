@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from unit import build
-S = {'date_published': '2026-12-23',
+S = {'date_published': '2026-12-14',
  'slug': 'adhkar-taam-sharab',
  'title': 'أذكار الطعام والشراب PDF: التسمية قبل الأكل والشرب بتخريجها',
  'desc': 'ملف PDF فيه خمسة نصوص وردت في التسمية قبل الأكل والشرب، بنصها المشكول وتخريجها من البخاري ومسلم وأحمد، جاهز للطباعة على A4 وللقراءة على الجوال.',
