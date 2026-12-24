@@ -88,3 +88,20 @@ A page that is live but missing from every sitemap is a page nobody finds. The g
 On 24 December 2026 `blog/adhkar-nawm.html` went live, was linked from `blog.html`, and was not in `articles.xml`: the unit build wrote the entry into the working tree, the publish commit did not carry it, and nothing failed. It was found by hand.
 
 The rule: after every publish, read the live `articles.xml` and confirm the new page's exact URL is there with the publish date, then confirm `git status` is clean. `python3 scripts/sync_blog_sitemap.py` is idempotent and prints the entry count, so run it and compare the count before and after. Do not treat a `content: publish batch` commit as proof that the sitemap moved with it.
+
+## Pages that are not in any sitemap, and why
+
+The guard now builds the real page list from the site's HTML and fails when a page exists in
+no sitemap, so every exception has to be named here rather than remembered:
+
+| page | why it is not advertised |
+|---|---|
+| `prayer-times-monthly-pdf.html` | the retired duplicate of the monthly calendar hub; the sitemap must never list it |
+| `tools/covers/p-*.html` (19 files) | print covers rendered into the PDFs, not pages a visitor navigates to |
+
+Not pages at all, so they are skipped before the comparison: pages carrying `noindex`,
+redirect stubs (`<meta http-equiv="refresh">`), `404*`, files starting with `_` (partials), and
+Google verification files (`google<hex>.html`).
+
+Coverage on 24 Dec 2026: Prayer 100% (21/21 · 86/86 · 73/73 · 28/28) · asafractions 100%
+(534/534) · YES999 100% (183/183) · SeoCraft 100% (95/95) · qannas 84% (128/152).
