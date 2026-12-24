@@ -12,7 +12,19 @@ cd "$REPO"
 # is exactly how a commit once went out before the checks had passed.
 if [ -n "$(git status --porcelain)" ]; then
   git add -A
-  git -c user.name=prayer -c user.email=bot@local commit -q -m "${PRAYER_COMMIT_MSG:-content: publish batch}"
+  # The message must say what kind of change this is. A commit that moves a guard or a
+  # builder used to land as "content: publish batch", so the next person looking through
+  # the history for a change to a check could not find it.
+  msg="${PRAYER_COMMIT_MSG:-}"
+  if [ -z "$msg" ]; then
+    guards=$(git diff --cached --name-only | grep -E '^(scripts/|tools/.*\.py$|tools/pray_push\.sh$|\.github/)' | tr '\n' ' ')
+    if [ -n "$guards" ]; then
+      msg="guard/build: ${guards}"
+    else
+      msg="content: publish batch"
+    fi
+  fi
+  git -c user.name=prayer -c user.email=bot@local commit -q -m "$msg"
 fi
 
 if [ "${PRAYER_SKIP_PULL:-0}" != "1" ]; then git pull -q --rebase origin main; fi
