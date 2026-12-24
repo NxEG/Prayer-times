@@ -27,7 +27,11 @@ def inject(page_rel, rows):
         if r["target"].lstrip("/") != page_rel.lstrip("/"):
             continue
         href = "/blog/%s.html" % r["from"]
-        if ('href="%s"' % href) in s:
+        # Skip only when THIS injected paragraph is already there. A page can carry the
+        # same href inside a related-articles card, and that is not the injected link: on
+        # 24 Dec 2026 five of thirty-one rows looked injected because of exactly that.
+        para = '<p><a href="%s"><strong>%s</strong></a></p>' % (href, r.get("label") or r["from"])
+        if para in s:
             continue
         after = r.get("after")
         if not after:
@@ -40,8 +44,7 @@ def inject(page_rel, rows):
             j = s.rfind("<", 0, idx)
             if j != -1:
                 idx = j
-        add = '<p><a href="%s"><strong>%s</strong></a></p>\n' % (href, r.get("label") or r["from"])
-        s = s[:idx] + add + s[idx:]
+        s = s[:idx] + para + '\n' + s[idx:]
         added += 1
     if added:
         open(path, "w", encoding="utf-8").write(s)

@@ -13,7 +13,7 @@ S = {
  "cover_title": "أذكار السفر",
  "cover_sub": "من دعاء الركوب إلى دعاء الرجوع،<br>سبع جمل بتخريجها",
  "chips": ["للطباعة على ورق A4", "وللقراءة على الجوال"],
- "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ الأخذ: 17 ديسمبر 2026",
+ "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ النشر: {date}",
  "cover_list": ["دعاء الركوب ووداع المسافر", "التكبير على المرتفعات ونزول المنزل", "دعاء الرجوع من السفر"],
  "warn": "لا تحوي هذه الورقة حكمًا شرعيًا ولا شرحًا فقهيًا غير منسوب؛ من أراد التفصيل فليرجع إلى المصادر أو إلى أهل العلم.",
  "lead": "ملف أذكار السفر جاهز للتحميل: سبع جمل ثابتة بنصها المشكول، من دعاء الركوب إلى دعاء الرجوع، ومعها وداع المسافر ودعاء نزول المنزل. التحميل مباشر بلا تسجيل، والنصوص كلها مكتوبة في هذه الصفحة، ومن أراد دعاء السفر وحده فله ملف مستقل في المدونة.",
@@ -57,7 +57,7 @@ S = {
   ("ما الفرق بين هذا الملف وملف دعاء السفر؟", "هذا يجمع أذكار الرحلة كلها: الركوب والوداع والمرتفعات والنزول والرجوع. وملف دعاء السفر يفصّل الدعاء نفسه مع دعاء قضاء الحاجة."),
   ("لماذا سبع جمل؟", "لأنها الجمل الواردة في الصفحات المصدر في هذا الباب، ولم نضف من خارجها.")],
  "sources": [
-  '<a href="https://dorar.net/azkar/adhkar/422" rel="nofollow noopener" target="_blank">الدرر السنية: دعاء الركوب</a>، و<a href="https://dorar.net/azkar/adhkar/429" rel="nofollow noopener" target="_blank">وداع المسافر</a>، و<a href="https://dorar.net/azkar/adhkar/435" rel="nofollow noopener" target="_blank">أثناء السفر</a>، و<a href="https://dorar.net/azkar/adhkar/437" rel="nofollow noopener" target="_blank">رؤية القرى</a>، و<a href="https://dorar.net/azkar/adhkar/439" rel="nofollow noopener" target="_blank">نزول المنزل</a>، و<a href="https://dorar.net/azkar/adhkar/443" rel="nofollow noopener" target="_blank">الرجوع من السفر</a>. تاريخ الأخذ: 17 ديسمبر 2026.',
+  '<a href="https://dorar.net/azkar/adhkar/422" rel="nofollow noopener" target="_blank">الدرر السنية: دعاء الركوب</a>، و<a href="https://dorar.net/azkar/adhkar/429" rel="nofollow noopener" target="_blank">وداع المسافر</a>، و<a href="https://dorar.net/azkar/adhkar/435" rel="nofollow noopener" target="_blank">أثناء السفر</a>، و<a href="https://dorar.net/azkar/adhkar/437" rel="nofollow noopener" target="_blank">رؤية القرى</a>، و<a href="https://dorar.net/azkar/adhkar/439" rel="nofollow noopener" target="_blank">نزول المنزل</a>، و<a href="https://dorar.net/azkar/adhkar/443" rel="nofollow noopener" target="_blank">الرجوع من السفر</a>. تاريخ النشر: {date}',
   '<a href="https://dorar.net/dorar_api.json" rel="nofollow noopener" target="_blank">الموسوعة الحديثية للدرر السنية</a>: مصدر التخريج ودرجات الأحاديث المذكورة في الورقة.',
   '<a href="/blog/safar-haja-pdf.html">دعاء السفر وقضاء الحاجة PDF</a>: ملف مستقل لدعاء السفر.',
   '<a href="/adhkar.html">صفحة الأذكار التفاعلية</a>: عدّاد التكرار على الشاشة.'],

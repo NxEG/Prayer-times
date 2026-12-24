@@ -49,6 +49,18 @@ def _fill_sections(secs, pages):
     return f(secs)
 
 
+def _ar_date(iso):
+    """2026-12-24 -> "24 ديسمبر 2026". The cover says تاريخ النشر, so the value must be the
+    page's own publish date, not the day the file happened to be rebuilt."""
+    import datetime
+    months = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر']
+    try:
+        d = datetime.date.fromisoformat(iso)
+    except Exception:
+        return iso
+    return '%d %s %d' % (d.day, months[d.month-1], d.year)
+
+
 def build(s):
     pagegen.TODAY = TODAY
     os.chdir(REPO)
@@ -60,7 +72,7 @@ def build(s):
     # 1. PDF
     spec = {
       "slug": slug, "cover_title": s['cover_title'], "cover_sub": s['cover_sub'],
-      "chips": s['chips'], "cover_meta": s['cover_meta'].replace('{date}', TODAY.replace('-', ' ') + ' م'),
+      "chips": s['chips'], "cover_meta": s['cover_meta'].replace('{date}', _ar_date(s.get('date_published') or TODAY)),
       "cover_list": s['cover_list'], "warn": s['warn'],
       "items": s['items'], "sections": _sections(s),
       "method_p": s['method_p'], "method_ul": s['method_ul'],

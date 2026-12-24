@@ -14,7 +14,7 @@ S = {
  "cover_title": "أذكار الطعام والشراب",
  "cover_sub": "من التسمية قبل الأكل إلى الحمد بعده،<br>عشر جمل بتخريجها",
  "chips": ["للطباعة على ورق A4", "وللقراءة على الجوال"],
- "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ الأخذ: 14 ديسمبر 2026",
+ "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ النشر: {date}",
  "cover_list": ["التسمية، ومن نسيها، والحمد بعد الفراغ", "دعاء من أطعمك ودعاء المضيف", "صفحة المنهج والمصادر"],
  "warn": "لا تحوي هذه الورقة حكمًا شرعيًا ولا شرحًا فقهيًا غير منسوب؛ من أراد التفصيل فليرجع إلى المصادر أو إلى أهل العلم.",
  "lead": "ملف أذكار الطعام والشراب جاهز للتحميل: عشر جمل ثابتة بنصها المشكول، من التسمية قبل الأكل إلى الحمد بعد الفراغ ودعاء المضيف، وتحت كل جملة موضعها وتخريجها. التحميل مباشر بلا تسجيل، والنصوص كلها مكتوبة في هذه الصفحة لمن أراد أن يقرأ قبل أن يحمّل.",
@@ -65,7 +65,7 @@ S = {
   ("هل النصوص موثقة؟", "كل جملة تحتها تخريجها: اسم الكتاب ورقم الحديث، والنص منقول حرفيًا من موسوعة الدرر السنية بلا تصرف."),
   ("لماذا عشر جمل فقط؟", "لأنها الجمل الواردة في الصفحة المصدر نفسها في هذا الباب، ولم نضف من خارجها حتى يبقى كل نص مسندًا إلى موضعه.")],
  "sources": [
-  '<a href="https://dorar.net/azkar/adhkar/365" rel="nofollow noopener" target="_blank">الدرر السنية: الدعاء عند طلب الطعام أو الشراب</a>، و<a href="https://dorar.net/azkar/adhkar/367" rel="nofollow noopener" target="_blank">التسمية قبل الأكل</a>، و<a href="https://dorar.net/azkar/adhkar/369" rel="nofollow noopener" target="_blank">من نسي التسمية</a>، و<a href="https://dorar.net/azkar/adhkar/371" rel="nofollow noopener" target="_blank">ما يقال بعد الفراغ</a>، و<a href="https://dorar.net/azkar/adhkar/373" rel="nofollow noopener" target="_blank">الدعاء لمن أطعم</a>. تاريخ الأخذ: 14 ديسمبر 2026.',
+  '<a href="https://dorar.net/azkar/adhkar/365" rel="nofollow noopener" target="_blank">الدرر السنية: الدعاء عند طلب الطعام أو الشراب</a>، و<a href="https://dorar.net/azkar/adhkar/367" rel="nofollow noopener" target="_blank">التسمية قبل الأكل</a>، و<a href="https://dorar.net/azkar/adhkar/369" rel="nofollow noopener" target="_blank">من نسي التسمية</a>، و<a href="https://dorar.net/azkar/adhkar/371" rel="nofollow noopener" target="_blank">ما يقال بعد الفراغ</a>، و<a href="https://dorar.net/azkar/adhkar/373" rel="nofollow noopener" target="_blank">الدعاء لمن أطعم</a>. تاريخ النشر: {date}',
   '<a href="https://dorar.net/dorar_api.json" rel="nofollow noopener" target="_blank">الموسوعة الحديثية للدرر السنية</a>: مصدر التخريج ودرجات الأحاديث المذكورة في الورقة.',
   '<a href="/blog/athkar-sabah-masaa.html">أذكار الصباح والمساء PDF</a>: ملف مستقل لأذكار طرفي النهار.',
   '<a href="/adhkar.html">صفحة الأذكار التفاعلية</a>: عدّاد التكرار على الشاشة.'],

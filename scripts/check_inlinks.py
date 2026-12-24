@@ -27,7 +27,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 def manifest():
     rows = []
-    for f in sorted(glob.glob(os.path.join(ROOT, "tools", "specs", "u*.py"))):
+    active = sorted(glob.glob(os.path.join(ROOT, "tools", "specs", "u*.py")))
+    # Archived specs still declare links they injected into live pages, so they stay
+    # tracked; but when an active spec declares the same injection, the archived row is a
+    # duplicate of it and is dropped (one row per real injection).
+    archived = sorted(glob.glob(os.path.join(ROOT, "tools", "specs", "_archive", "u*.py")))
+    seen = set()
+    for f in active + archived:
         try:
             tree = ast.parse(open(f, encoding="utf-8").read())
         except SyntaxError as e:
@@ -42,6 +48,10 @@ def manifest():
                     spec = None
         if not spec or "inlink" not in spec:
             continue
+        key = (spec["inlink"], spec.get("slug"))
+        if key in seen:
+            continue
+        seen.add(key)
         rows.append({
             "spec": os.path.basename(f),
             "from": spec.get("slug"),

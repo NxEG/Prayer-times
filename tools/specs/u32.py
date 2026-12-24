@@ -16,7 +16,7 @@ S = {
   "للطباعة على ورق A4",
   "وللقراءة على الجوال"
  ],
- "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ الأخذ: 15 ديسمبر 2026",
+ "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ النشر: {date}",
  "cover_list": [
   "بِسْمِ اللهِ",
   "السَّلَامُ عَلَيْكُمْ",
@@ -117,7 +117,7 @@ S = {
   ]
  ],
  "sources": [
-  "<a href=\"https://dorar.net/azkar/adhkar/403\" rel=\"nofollow noopener\" target=\"_blank\">الدرر السنية: ما يقال في البيت وعند دخوله والخروج منه</a>، و<a href=\"https://dorar.net/azkar/adhkar/350\" rel=\"nofollow noopener\" target=\"_blank\">دعاء الخروج</a>. تاريخ الأخذ: 15 ديسمبر 2026.",
+  "<a href=\"https://dorar.net/azkar/adhkar/403\" rel=\"nofollow noopener\" target=\"_blank\">الدرر السنية: ما يقال في البيت وعند دخوله والخروج منه</a>، و<a href=\"https://dorar.net/azkar/adhkar/350\" rel=\"nofollow noopener\" target=\"_blank\">دعاء الخروج</a>. تاريخ النشر: {date}",
   "<a href=\"https://dorar.net/dorar_api.json\" rel=\"nofollow noopener\" target=\"_blank\">الموسوعة الحديثية للدرر السنية</a>: مصدر التخريج ودرجات الأحاديث المذكورة في الورقة.",
   "<a href=\"/blog/adhkar-nawm-istiyqaz.html\">أذكار النوم والاستيقاظ PDF</a>: ملف مستقل لأذكار النوم.",
   "<a href=\"/adhkar.html\">صفحة الأذكار التفاعلية</a>: عدّاد التكرار على الشاشة."

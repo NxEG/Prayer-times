@@ -16,7 +16,7 @@ S = {
   "للطباعة على ورق A4",
   "وللقراءة على الجوال"
  ],
- "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ الأخذ: 16 ديسمبر 2026",
+ "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ النشر: {date}",
  "cover_list": [
   "الحَمْدُ للهِ. أو: الحَمْدُ للهِ رَبِّ ا",
   "يَرْحَمُكَ اللهُ",
@@ -117,7 +117,7 @@ S = {
   ]
  ],
  "sources": [
-  "<a href=\"https://dorar.net/azkar/adhkar/395\" rel=\"nofollow noopener\" target=\"_blank\">الدرر السنية: ما يقوله العاطس</a>، و<a href=\"https://dorar.net/azkar/adhkar/397\" rel=\"nofollow noopener\" target=\"_blank\">ما يقال للعاطس إذا حمد الله</a>، و<a href=\"https://dorar.net/azkar/adhkar/399\" rel=\"nofollow noopener\" target=\"_blank\">رد العاطس على من شمّته</a>، و<a href=\"https://dorar.net/azkar/adhkar/401\" rel=\"nofollow noopener\" target=\"_blank\">تشميت غير المسلم</a>. تاريخ الأخذ: 16 ديسمبر 2026.",
+  "<a href=\"https://dorar.net/azkar/adhkar/395\" rel=\"nofollow noopener\" target=\"_blank\">الدرر السنية: ما يقوله العاطس</a>، و<a href=\"https://dorar.net/azkar/adhkar/397\" rel=\"nofollow noopener\" target=\"_blank\">ما يقال للعاطس إذا حمد الله</a>، و<a href=\"https://dorar.net/azkar/adhkar/399\" rel=\"nofollow noopener\" target=\"_blank\">رد العاطس على من شمّته</a>، و<a href=\"https://dorar.net/azkar/adhkar/401\" rel=\"nofollow noopener\" target=\"_blank\">تشميت غير المسلم</a>. تاريخ النشر: {date}",
   "<a href=\"https://dorar.net/dorar_api.json\" rel=\"nofollow noopener\" target=\"_blank\">الموسوعة الحديثية للدرر السنية</a>: مصدر التخريج ودرجات الأحاديث المذكورة في الورقة.",
   "<a href=\"/blog/adhkar-taam-sharab.html\">أذكار الطعام والشراب PDF</a>: ملف مستقل لأذكار الطعام.",
   "<a href=\"/adhkar.html\">صفحة الأذكار التفاعلية</a>: عدّاد التكرار على الشاشة."

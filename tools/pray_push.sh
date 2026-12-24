@@ -278,6 +278,7 @@ python3 scripts/build_cities_sitemap.py || fail "build_cities_sitemap.py failed"
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
 python3 scripts/check_structured_data.py || fail "check_structured_data.py failed"
 python3 scripts/check_inlinks.py || fail "check_inlinks.py failed: an injected internal link is missing"
+python3 scripts/check_specs.py || fail "check_specs.py failed: two specs share a slug, or a spec has no publish date"
 echo "guard passed"
 
 # the push happens here, after every check, and nowhere else

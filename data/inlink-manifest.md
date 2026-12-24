@@ -1,6 +1,6 @@
 # Injected internal links — who injects what, into which page
 
-Generated from `tools/specs/u*.py` (`inlink`, `inlink_label`, `inlink_after`). A page rebuilt from its spec loses these, so `tools/unit.py` re-injects them after every build and `scripts/check_inlinks.py` fails the publish if one is missing.
+Generated from `tools/specs/u*.py` and `tools/specs/_archive/u*.py` (`inlink`, `inlink_label`, `inlink_after`). One row per real injection: an archived spec that declares the same injection as an active one is dropped. A page rebuilt from its spec loses these, so `tools/unit.py` re-injects them after every build and `scripts/check_inlinks.py` fails the publish if one is missing or has drifted away from its heading.
 
 | unit (source page) | injected into | anchor text | placed before |
 |---|---|---|---|
@@ -12,16 +12,15 @@ Generated from `tools/specs/u*.py` (`inlink`, `inlink_label`, `inlink_after`). A
 | `ruqya-sharia` | `blog/adhkar-marid.html` | الرقية الشرعية: النصوص الثابتة PDF | كيف تستخدم الملف |
 | `adhkar-hamm-karb` | `blog/adhkar-musiba.html` | أذكار الهم والكرب PDF | كيف تستخدم الورقة |
 | `adhkar-ruya-ahlam` | `blog/adhkar-nawm-istiyqaz.html` | أذكار الرؤى والأحلام PDF | كيف تستخدم الملف |
-| `qunut-dua` | `blog/adhkar-nawm-istiyqaz.html` | دعاء القنوت في الوتر PDF | كيف تستخدم الملف |
 | `athkar-sabah-masaa` | `blog/adhkar-nawm-istiyqaz.html` | أذكار الصباح والمساء PDF | كيف تستخدم الملف |
-| `adhkar-kusuf-hilal` | `blog/adhkar-riyah-matar.html` | أذكار الكسوف ورؤية الهلال PDF | كيف تستخدم الملف |
+| `qunut-dua` | `blog/adhkar-nawm-istiyqaz.html` | دعاء القنوت في الوتر PDF | كيف تستخدم الملف |
 | `adhkar-kusuf-hilal` | `blog/adhkar-riyah-matar.html` | أذكار الكسوف ورؤية الهلال PDF | كيف تستخدم الورقة |
 | `adhkar-taam-sharab` | `blog/adhkar-riyah-matar.html` | أذكار الطعام والشراب PDF | كيف تستخدم الورقة |
 | `dua-zawaj` | `blog/adhkar-taam-sharab.html` | دعاء الزواج PDF | كيف تستخدم الورقة |
 | `adhkar-mawlud` | `blog/adhkar-zawaj.html` | أذكار المولود والذرية PDF | كيف تستخدم الورقة |
-| `salah-adhkar` | `blog/athkar-sabah-masaa.html` | أذكار بعد الصلاة PDF | كيف تستخدم الملف |
-| `adhkar-itas` | `blog/athkar-sabah-masaa.html` | أذكار العطاس PDF | كيف تستخدم الملف |
 | `adhkar-bayt-dukhul-khuruj` | `blog/athkar-sabah-masaa.html` | أذكار البيت PDF | كيف تستخدم الملف |
+| `adhkar-itas` | `blog/athkar-sabah-masaa.html` | أذكار العطاس PDF | كيف تستخدم الملف |
+| `salah-adhkar` | `blog/athkar-sabah-masaa.html` | أذكار بعد الصلاة PDF | كيف تستخدم الملف |
 | `adhkar-itas` | `blog/dua-zawaj.html` | أذكار العطاس PDF | كيف تستخدم الورقة |
 | `adhkar-eid` | `blog/hajj-umrah-duas.html` | أذكار العيد والتكبير PDF | كيف تستخدم الملف |
 | `talbiyah-sigha` | `blog/hajj-umrah-duas.html` | التلبية: صيغها الثابتة وتخريجها PDF | كيف تستخدم الملف |
@@ -36,4 +35,4 @@ Generated from `tools/specs/u*.py` (`inlink`, `inlink_label`, `inlink_after`). A
 | `jumua-surahs` | `blog/tashahhud-sigha.html` | ما يُقرأ في صلاة الجمعة PDF | كيف تستخدم الورقة |
 | `salah-ala-nabi-sigha` | `blog/tashahhud-sigha.html` | الصلاة على النبي صلى الله عليه وسلم: الصيغ الخمس PDF | كيف تستخدم الورقة |
 
-Total: 31 injected links across 20 pages.
+Total: 30 injected links across 20 pages.
