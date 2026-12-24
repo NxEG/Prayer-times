@@ -105,3 +105,20 @@ Google verification files (`google<hex>.html`).
 
 Coverage on 24 Dec 2026: Prayer 100% (21/21 · 86/86 · 73/73 · 28/28) · asafractions 100%
 (534/534) · YES999 100% (183/183) · SeoCraft 100% (95/95) · qannas 84% (128/152).
+
+## Submitting a URL for indexing, when the interface changes under you
+
+The Search Console URL Inspection flow is not a stable API and it moved on 24 Dec 2026. What
+works, in order:
+
+1. Open the property, type the URL into the inspect box.
+2. **Click the URL in the autocomplete list under the box.** Clicking the search button
+   submits but leaves the result panel empty - no verdict, no button - which looks like the
+   page being broken. This one step cost a day of quota on 23 Dec 2026.
+3. Some properties (qannas) run a live test first, ~90 seconds. Wait for the verdict line and
+   the "طلب الفهرسة" button; polling for it is right, guessing a fixed sleep is not.
+4. Request indexing, then read the confirmation ("تم طلب الفهرسة" or "قوائم انتظار الزحف").
+
+The request button is not exposed as `role=button` on every property, which is why a script
+that only looks for a button misses it. When that happens, the honest move is to record the
+URL as unsubmitted and carry it to the next day rather than click around inside a daily quota.
