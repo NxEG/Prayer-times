@@ -131,7 +131,7 @@ second page on the same topic is near-duplicate content.
   الشراب» from dorar.net/azkar/adhkar/371, each with its takhrij as the source states it. Verified
   against the source text: items 7 and 8 match word for word contiguously; 6, 9 and 10 match every
   word in order, with only the source's own bracketed commentary excluded from the card.
-- **commit**: `378025a`, corrected in `CORRECT_HASH`
+- **commit**: `378025a`, corrected in `d5e69f3`
 
 **Corrections after review (same day).** Two facts in the added cards were wrong and one
 claim was too strong:
