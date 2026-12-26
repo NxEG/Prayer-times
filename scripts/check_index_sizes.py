@@ -11,6 +11,11 @@ the size had been typed.
 So: os.path.getsize() on the file the row links to decides, never the page's own claim.
 A missing file, a wrong count, a wrong total, or a linked page whose own badge
 disagrees with the same file by more than 2% all fail.
+
+Read the row, never the first number after a link. Each row prints link, then title,
+then size, so a scan that takes the first "\d+ ك.ب" after an href reports the size of the
+row BELOW it. A quick grep on this page produced twelve false mismatches that way on
+26 Dec 2026, minutes after the real ones were fixed; the row regex below is the fix.
 """
 import os
 import re
