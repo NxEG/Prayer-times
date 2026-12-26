@@ -182,7 +182,12 @@
   } else {
     run();
   }
-  window.__ptTodaySelect = function (d) {
-    try { return select(d); } catch (e) { return false; }
-  };
+  // The test hook is closed to visitors: it is reachable only with ?debug on the URL,
+  // so nobody can screenshot this site showing another day's times. Reviewers keep
+  // their way in; the default page exposes nothing.
+  if (new URLSearchParams(location.search).has('debug')) {
+    window.__ptTodaySelect = function (d) {
+      try { return select(d); } catch (e) { return false; }
+    };
+  }
 })();
