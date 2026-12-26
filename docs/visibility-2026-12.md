@@ -57,3 +57,31 @@ The five-page title change of 12 Dec 2026 cannot explain a step on 17 Dec across
 page set, and the blog and downloads inside the same site held. The collapse is dated to the
 December core update window, which is a correlation and not a proven cause: the two regimes above
 started before the update (November) and the step landed inside it.
+
+## What was checked around 17 December
+
+**Commits on 14-18 Dec** (all of them, from `git log`): no change to `robots.txt` at all, and no
+canonical or `hreflang` change on a city page. Three things touched the city pages:
+
+- **14 Dec 12:01 and 15 Dec 11:20**: one link added inside the downloads block, to
+  `/monthly-prayer-times-pdf.html`, on 73-74 city pages.
+- **16 Dec 03:25**: the weekday spelling fix (`الأربعاء`, `الأحد`) restamped 74 city pages.
+- **16 Dec 09:07 to 09:17**: `sitemap.xml` was live in a broken shape - 16 locs, no XML
+  declaration, no closing tag - written by a publishing run from a stale template, and restored
+  ten minutes later (`8b11853`). Ten minutes of an invalid sitemap cannot move a whole site.
+
+**Nothing on 17 December itself.** The nearest events are the 16 Dec 03:25 restamp and the 10-minute
+sitemap fault, both about a day before the step.
+
+**Search Console, indexing report (data last modified 21 Dec 2026):** 289 indexed, 67 not, five
+reasons: crawled - currently not indexed **58**, alternate page with a proper canonical 4, page with
+a redirect 3, not found 404 1, and one more. **No `noindex` exclusion and no redirect wave.** The
+city pages are still in the index; Google crawled them and declined to serve them for the queries
+that used to bring the impressions.
+
+## Reading
+
+Not a technical break: the pages stayed indexed and the same site's blog and downloads held. The
+shape - one day, one page class, crawled and not indexed afterwards - is what a re-evaluation of
+template-heavy pages looks like, and it landed inside the December core update window. That is
+correlation. The site did nothing on 17 Dec that would explain a step that size.
