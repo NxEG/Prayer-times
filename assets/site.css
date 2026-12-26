@@ -98,3 +98,5 @@ img{max-width:100%;height:auto}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 #next-prayer:empty{display:none}
 #next-prayer{font-variant-numeric:tabular-nums}
+/* the script can create the box itself when a page has no #next-prayer; style it the same */
+.adhan-countdown{font-variant-numeric:tabular-nums;margin:.5rem 0;color:var(--ink,#1c2b27);font-weight:600}
