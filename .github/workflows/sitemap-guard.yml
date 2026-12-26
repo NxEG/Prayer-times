@@ -33,3 +33,5 @@ jobs:
         env:
           BEFORE_SHA: ${{ github.event.before }}
         run: python3 scripts/check_sitemaps.py
+      - name: Every size the index prints equals the file's own bytes
+        run: python3 scripts/check_index_sizes.py
