@@ -169,6 +169,14 @@ Written 26 Dec 2026. `sitemap-external.xml` was written by hand and matched the 
 sitemap by luck: the eight pages published that morning happened to land before the file was
 built. The next publish would have left it stale with nothing to notice.
 
-It is generated now (`scripts/external_sitemap.py --write`) and checked daily by
-`.github/workflows/external-sitemap.yml` (`--check`), which fails and names every URL that is
-missing or extra. A count that differs is not a finding; the URL that differs is.
+Closed 26 Dec 2026, the same day. The file listed YES999's URLs on our own domain so one
+sitemap could cover every site we run. Search Console refuses that outright: registering it
+under another host returns **«عنوان خريطة الموقع غير صالح»**, because a sitemap must sit on the
+property's own host. `sitemap-external.xml` and its workflow are removed; nothing points at
+them any more.
+
+`scripts/external_sitemap.py` stays as the tool for this shape of file (`--write` builds it
+from the live source, `--check` fails and names every URL missing or extra). It is not
+scheduled: a tool that runs daily on a file nobody can register is work for nothing, and the
+day it breaks it raises a false alarm. A count that differs is not a finding; the URL that
+differs is.
