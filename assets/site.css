@@ -93,3 +93,8 @@ img{max-width:100%;height:auto}
 /* the one primary action on a city page: subscribe, not download */
 .btn-subscribe{background:var(--green);color:#fff}
 .btn-subscribe:hover{opacity:.9}
+
+/* countdown to the next prayer: filled by /assets/adhan-countdown.js */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+#next-prayer:empty{display:none}
+#next-prayer{font-variant-numeric:tabular-nums}
