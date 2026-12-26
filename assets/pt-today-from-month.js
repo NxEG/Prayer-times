@@ -15,6 +15,17 @@
                 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
   var DAYS = ['الأحد', 'الاثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة', 'السبت'];
 
+  function prayerDate() {
+    var nodes = document.querySelectorAll('time[datetime]');
+    for (var i = 0; i < nodes.length; i++) {
+      var p = nodes[i].parentNode;
+      while (p && p.tagName !== 'P') p = p.parentNode;
+      if (p && String(p.className).indexOf('date-line') >= 0 &&
+          p.textContent.indexOf('الموافق') >= 0) return nodes[i];
+    }
+    return null;
+  }
+
   function pad(n) { return (n < 10 ? '0' : '') + n; }
 
   function riyadhToday() {
@@ -30,11 +41,25 @@
     return { h: h, mi: parseInt(m[2], 10) };
   }
 
+  // Same shape the build writes (update_times.py): Latin digits, the site's own
+  // diacritised month names, "هـ" at the end. Two spellings of one date on one page
+  // read as two different dates.
+  var HIJRI_AR = ['مُحَرَّم', 'صَفَر', 'رَبيع الأوّل', 'رَبيع الثاني', 'جُمادى الأولى', 'جُمادى الآخرة',
+                  'رَجَب', 'شَعْبان', 'رَمَضان', 'شَوّال', 'ذوالقعدة', 'ذوالحجة'];
+
   function hijri(dateStr) {
     try {
       var d = new Date(dateStr + 'T12:00:00Z');
-      return new Intl.DateTimeFormat('ar-SA-u-ca-islamic-umalqura',
-        { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(d);
+      var parts = new Intl.DateTimeFormat('en-u-ca-islamic-umalqura',
+        { day: 'numeric', month: 'numeric', year: 'numeric', timeZone: 'UTC' }).formatToParts(d);
+      var day = '', month = 0, year = '';
+      for (var i = 0; i < parts.length; i++) {
+        if (parts[i].type === 'day') day = parts[i].value;
+        if (parts[i].type === 'month') month = parseInt(parts[i].value, 10);
+        if (parts[i].type === 'year') year = parts[i].value.replace(/[^0-9]/g, '');
+      }
+      if (!day || !month || !year) return '';
+      return day + ' ' + HIJRI_AR[month - 1] + ' ' + year + ' هـ';
     } catch (e) { return ''; }
   }
 
@@ -45,7 +70,7 @@
   }
 
   function select(target) {
-    var pageTime = document.querySelector('p.date-line time[datetime]');
+    var pageTime = prayerDate();
     if (!pageTime) return false;
     var pageDate = (pageTime.getAttribute('datetime') || '').slice(0, 10);
     if (!target || target.length !== 10 || target <= pageDate) return false; // never backwards
@@ -61,6 +86,11 @@
       if (headText.indexOf(MONTHS[i]) >= 0) { monthNo = i + 1; break; }
     }
     if (!monthNo) return false;
+    // the row is picked by day number, so the table's own month and year must be the
+    // target's. Without this a page built in a previous month hands back the 1st of
+    // that month as if it were today - wrong times, no warning, on every first day of
+    // a month until the page is rebuilt.
+    if (pad(monthNo) !== target.slice(5, 7) || yearMatch[1] !== target.slice(0, 4)) return false;
 
     var row = null;
     var rows = month.querySelectorAll('tbody tr');

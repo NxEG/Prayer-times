@@ -11,7 +11,22 @@
  * is worse than a page that admits it is late.
  */
 (function () {
-  var el = document.querySelector('time[datetime]');
+  // The prayer date line is the one <time> whose paragraph also carries "الموافق".
+  // Other pages reuse the date-line class for a "last updated" stamp (about.html,
+  // ramadan-imsakiya-riyadh.html); judging those put a prayer-times warning on pages
+  // that carry no prayer times at all.
+  function prayerDate() {
+    var nodes = document.querySelectorAll('time[datetime]');
+    for (var i = 0; i < nodes.length; i++) {
+      var p = nodes[i].parentNode;
+      while (p && p.tagName !== 'P') p = p.parentNode;
+      if (p && String(p.className).indexOf('date-line') >= 0 &&
+          p.textContent.indexOf('الموافق') >= 0) return nodes[i];
+    }
+    return null;
+  }
+
+  var el = prayerDate();
   if (!el) return;
   var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(el.getAttribute('datetime') || '');
   if (!m) return;
