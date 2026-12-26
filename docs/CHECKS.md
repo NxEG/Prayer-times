@@ -160,3 +160,15 @@ The case: a five-page title test on 12 Dec 2026 had its baseline captured in
 `/tmp/title_baseline.json`. On the day the verdict was due the file was gone, and the
 comparison had to be rebuilt from Search Console in three windows instead. A rebuilt
 comparison says direction, not a precise delta, and the report has to say so.
+
+## A copy of a live thing needs a generator or a match check
+
+**أى نسخة من حاجة حيّة لازم يكون ليها مولد أو فحص تطابق. النسخة اللى بتتكتب بالإيد بتبلى فى صمت، والبلاء بيبان بعد أسبوع مش فى نفس اليوم.**
+
+Written 26 Dec 2026. `sitemap-external.xml` was written by hand and matched the live YES999
+sitemap by luck: the eight pages published that morning happened to land before the file was
+built. The next publish would have left it stale with nothing to notice.
+
+It is generated now (`scripts/external_sitemap.py --write`) and checked daily by
+`.github/workflows/external-sitemap.yml` (`--check`), which fails and names every URL that is
+missing or extra. A count that differs is not a finding; the URL that differs is.
