@@ -147,3 +147,16 @@ node, because that property had been added to the pages by hand in the structure
 and the generator did not know about it. `check_structured_data.py` caught it on one page
 (`ramadan-imsakiya-bish.html: Article is missing image`). Any property added to these pages
 by a later pass has to be added to the generator in the same commit, or the next run removes it.
+
+## Baselines live in the repo, not in /tmp
+
+**أى خط أساس بيتبنى عليه قرار لازم يتخزّن فى الريبو، مش فى `/tmp`. `/tmp` بيتمسح، والرقم اللى بيتمسح بياخد القرار معاه.**
+
+Written 26 Dec 2026, the third time the same family of fault cost a decision: state that lived
+only in memory, a guard that skipped itself, and a number in `/tmp`. All three are temporary
+things a permanent judgement was built on.
+
+The case: a five-page title test on 12 Dec 2026 had its baseline captured in
+`/tmp/title_baseline.json`. On the day the verdict was due the file was gone, and the
+comparison had to be rebuilt from Search Console in three windows instead. A rebuilt
+comparison says direction, not a precise delta, and the report has to say so.
