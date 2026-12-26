@@ -1,0 +1,35 @@
+name: sitemap guard
+
+# The equality check already existed inside scripts/check_sitemaps.py, but it only ran on the
+# nightly at 21:45 UTC. On 26 Dec 2026 a blog page's dateModified moved to 26 Dec while its
+# articles.xml lastmod stayed 22 Dec, and nothing failed: the page was pushed at 13:09Z, the
+# sitemap was rebuilt at 13:10Z, and the guard did not run at all. A guard that runs on the
+# push that breaks it is the only kind that catches this.
+#
+# What it refuses, per URL in sitemap.xml, articles.xml, cities.xml and ramadan-1448.xml:
+#   - lastmod that does not equal the page's own dateModified (not "close to": equal);
+#   - a body that moved while dateModified stayed on an older date;
+#   - a dateModified that moved while the body did not;
+#   - a URL listed in two sitemaps, or listed but with no file on disk.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sitemap-guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0        # the guard compares against the pushed base commit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: lastmod must equal the page's dateModified
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+        run: python3 scripts/check_sitemaps.py
