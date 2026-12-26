@@ -202,3 +202,14 @@ Two things that are easy to get backwards:
 
 So the order is: `noindex` in the page, page still 200, page still listed in its own sitemap,
 registration removed from the root index and `robots.txt`, name added to `noindex-sites.txt`.
+
+## A number from a tool carries what the tool can and cannot see
+
+**كل رقم بيطلع من أداة لازم يبقى معاه «الأداة دى بتشوف إيه ومش بتشوف إيه».**
+
+Written 26 Dec 2026, from the lastmod audit. The checker looked for JSON-LD `dateModified`,
+`article:modified_time` and `<time datetime>`. Two pages on `kanz-express` state their date in
+a visible line instead, so the checker counted them as unsupported when they are supported.
+Reported as "9,259 unbacked by my measurement", named the two pages, and said why — the number
+is only usable with that sentence attached. A count with no statement of its blind spot reads
+as a fact about the site when it is a fact about the tool.
