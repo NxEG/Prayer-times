@@ -180,3 +180,25 @@ from the live source, `--check` fails and names every URL missing or extra). It 
 scheduled: a tool that runs daily on a file nobody can register is work for nothing, and the
 day it breaks it raises a false alarm. A count that differs is not a finding; the URL that
 differs is.
+
+## Deindexing: leave the sitemap entry, remove the registration
+
+**إخفاء صفحة من نتائج البحث: `noindex` هو اللى بيشيلها، والسايتماب اللى بيوصّلها هو الطريق اللى جوجل بيشوفه بيه.**
+
+Written 26 Dec 2026, on `yt-channel-plan-k7q4x`. The page carried
+`<meta name=robots content="noindex,nofollow">` from the day it was written, and it was still
+listed in the root sitemap index. The fix was to remove its registration from the root index
+and from `robots.txt`, and to list it in `noindex-sites.txt` — **not** to empty its own
+sitemap.
+
+Two things that are easy to get backwards:
+
+- **`Disallow` in `robots.txt` prevents deindexing.** A blocked page is never fetched, so the
+  `noindex` is never read, and the copy already in the index stays. Serve `noindex` and let
+  the crawler in.
+- **An unregistered sitemap that still lists the page helps.** Google visits the page, reads
+  the `noindex`, and drops it. Removing the `loc` as well can mean the page is never visited
+  again and the old copy stays in the results.
+
+So the order is: `noindex` in the page, page still 200, page still listed in its own sitemap,
+registration removed from the root index and `robots.txt`, name added to `noindex-sites.txt`.
