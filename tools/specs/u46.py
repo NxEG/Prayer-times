@@ -93,6 +93,7 @@ S = {
   ('/blog/adhkar-nawm.html', 'أذكار النوم والاستيقاظ PDF'),
   ('/adhkar.html', 'الأذكار')],
  'css_extra': '.card{margin-bottom:2.6mm;padding:3mm 4mm} .note{margin-top:1.6mm} li{line-height:1.65} .note .src{font-size:8.4pt;padding:1.8mm;margin-top:1.2mm} .note h2{margin-bottom:0.8mm} .tight .dhikr{font-size:12.8pt;line-height:1.8}',
+ 'inpage_links': [('/blog/adua-mayyit.html', 'أدعية للميت PDF')],
  'keywords': 'أذكار المصيبة pdf, إنا لله وإنا إليه راجعون, اللهم أجرني في مصيبتي, دعاء للميت, أذكار موت القريب',
  'card_desc': 'أربع جمل ثابتة عند المصيبة وموت القريب، بنصها المشكول وتخريجها.',
  'inlink': 'blog/adhkar-marid.html',

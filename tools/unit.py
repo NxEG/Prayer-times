@@ -168,6 +168,12 @@ def build(s):
     lis = '\n'.join('<li><p class="dt">%s</p><p class="cnt">%s</p><p class="rf">%s</p></li>' % (o['text'], o.get('when',''), o['ref']) for o in s['items'])
     whatsin = ''.join('<p>%s</p>' % p for p in s['whatsin'])
     howto = ''.join('<li>%s</li>' % x for x in s['howto'])
+    # A general slot for a one-line link inside the article body. It existed as hand-added
+    # markup on adhkar-musiba until 27 Dec 2026, so a rebuild dropped it and the page could no
+    # longer be reproduced from its source. One field serves any unit; a field per line would
+    # grow a hand-edit and its own private key every time.
+    inpage = ''.join('<p><a href="%s"><strong>%s</strong></a></p>' % (h, t)
+                     for h, t in s.get('inpage_links', []))
     faq_html = ''.join('<h3>%s</h3>\n<p>%s</p>' % (q, a) for q, a in s['faq'])
     srcs = ''.join('<li>%s</li>' % x for x in s['sources'])
     psec = ''
@@ -196,6 +202,7 @@ def build(s):
 <ol class="adhk">
 %(lis)s
 </ol>
+%(inpage)s
 
 <h2>كيف تستخدم الملف</h2>
 <ul>
@@ -222,7 +229,7 @@ def build(s):
 <section><h2>مقالات أخرى</h2><ul class="links">%(rel)s</ul></section></article>
 ''' % dict(crumb=CRUMB, title=TITLE, today=DATE_PUB, lead=s['lead'], cover=cover, alt=ALT, figcap=s['figcap'],
            pdf=pdfrel, btn=s['btn'], pages=pages, kb=kb, whatsin=whatsin, lh2=s['lh2'], lintro=s['lintro'],
-           lis=lis, howto=howto, notin=s['notin'], psec=psec,
+           lis=lis, howto=howto, notin=s['notin'], psec=psec, inpage=inpage,
            methodul=''.join('<li>%s</li>' % x for x in s['method_ul']), faq=faq_html, srcs=srcs, rel=rel)
 
     # json.dumps, never %-formatting: a quote or a tag inside a string used to
