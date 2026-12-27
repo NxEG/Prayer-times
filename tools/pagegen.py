@@ -66,11 +66,17 @@ def add_card(slug, thumb, alt, h2, p, date='2026-12-10'):
     s=re.sub(r'("@id":"https://prayertimessaudi\.com/blog\.html#blog".*?"dateModified":")[0-9]{4}-[0-9]{2}-[0-9]{2}(")',
              lambda m: m.group(1)+date+m.group(2), s, count=1, flags=re.S)
     open('blog.html','w',encoding='utf-8').write(s)
-    # keep blog.html's freshness signal in step with the cards
+    # keep blog.html's freshness signal in step with the cards - forward only. On 27 Dec 2026
+    # rebuilding an older page (athkar-sabah-masaa, 26 December) moved blog.html's lastmod
+    # from 27 to 26: every build passes its own DATE_MOD here, so a rebuild of an old page
+    # dragged the index backwards. The index is as fresh as its freshest card, never older
+    # than it was.
     if os.path.exists('sitemap.xml'):
         sm=open('sitemap.xml',encoding='utf-8').read()
-        sm2=re.sub(r'(<loc>https://prayertimessaudi\.com/blog\.html</loc><lastmod>)[^<]*(</lastmod>)',
-                   r'\g<1>'+date+r'\g<2>', sm)
+        def _forward(m):
+            return m.group(1) + max(m.group(2), date) + m.group(3)
+        sm2=re.sub(r'(<loc>https://prayertimessaudi\.com/blog\.html</loc><lastmod>)([^<]*)(</lastmod>)',
+                   _forward, sm)
         if sm2!=sm: open('sitemap.xml','w',encoding='utf-8').write(sm2)
 
 def add_xml(slug, date='2026-12-10'):
