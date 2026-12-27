@@ -17,6 +17,12 @@ on:
       - 'tools/unit.py'
       - 'tools/pagegen.py'
       - 'tools/pdfgen.py'
+      - 'tools/covers/**'
+      # The published output is where a hand edit shows up, and the promo line that started
+      # this guard was written into blog/adhkar-musiba.html. Without this path a push that
+      # only touches a published page never ran the guard, and the nightly run was the first
+      # to notice - the wrong order for the commit that broke it.
+      - 'blog/**'
       - 'scripts/check_build_reproduces.py'
       - '.github/workflows/build-reproduces.yml'
   schedule:
@@ -35,5 +41,9 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils fonts-noto-core
+          # The build imports PIL and the runner does not ship it. On 27 Dec 2026 the first
+          # run of this guard failed all 35 units on `No module named 'PIL'` - an
+          # environment gap that read as 35 broken pages.
+          python3 -m pip install --quiet pillow
       - name: a build from the spec reproduces the published page and sheet
         run: python3 scripts/check_build_reproduces.py

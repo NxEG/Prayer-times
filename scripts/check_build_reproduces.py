@@ -29,6 +29,30 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP = {".git", "__pycache__", "work"}
 
+# The build needs these and a runner does not ship them. On 27 Dec 2026 the first CI run of
+# this guard reported "35 of 35 unit(s) cannot be rebuilt from their spec" when every one of
+# them said `ModuleNotFoundError: No module named 'PIL'`: the machine could not build, and
+# the message read as 35 broken pages. A guard that cries wolf every night gets ignored, so
+# a missing tool is its own answer here, with its own exit code (3), and never counts as a
+# page that failed to reproduce.
+NEEDED_MODULES = [("PIL", "python3 -m pip install pillow")]
+NEEDED_TOOLS = [("pdftotext", "apt-get install poppler-utils"),
+                ("pdfinfo", "apt-get install poppler-utils")]
+ENV_ERROR = re.compile(r"ModuleNotFoundError|ImportError|command not found|No such file or directory")
+
+
+def environment_gaps():
+    gaps = []
+    for module, fix in NEEDED_MODULES:
+        try:
+            __import__(module)
+        except ImportError:
+            gaps.append("%s missing (fix: %s)" % (module, fix))
+    for tool, fix in NEEDED_TOOLS:
+        if shutil.which(tool) is None:
+            gaps.append("%s missing (fix: %s)" % (tool, fix))
+    return gaps
+
 
 def specs():
     out = []
@@ -74,11 +98,16 @@ def check(slugs):
     os.makedirs(work)
     env = dict(os.environ, PRAYER_REPO=repo, PRAYER_WORK=work)
     bad, ok = [], 0
+    env_bad = []
     for slug, spec in slugs:
         r = subprocess.run([sys.executable, spec], cwd=repo, env=env,
                            capture_output=True, text=True)
         if r.returncode != 0:
-            bad.append((slug, "the spec does not build: " + (r.stdout + r.stderr).strip().splitlines()[-1][:160]))
+            tail = (r.stdout + r.stderr).strip().splitlines()[-1][:160]
+            if ENV_ERROR.search(tail):
+                env_bad.append((slug, tail))
+            else:
+                bad.append((slug, "the spec does not build: " + tail))
             continue
         published = os.path.join(ROOT, "blog", slug + ".html")
         built = os.path.join(repo, "blog", slug + ".html")
@@ -103,10 +132,16 @@ def check(slugs):
                 continue
         ok += 1
     shutil.rmtree(tmp, ignore_errors=True)
-    return ok, bad
+    return ok, bad, env_bad
 
 
 def main():
+    gaps = environment_gaps()
+    if gaps:
+        for g in gaps:
+            print("ENVIRONMENT: %s" % g)
+        print("the build cannot run on this machine, so nothing was compared")
+        return 3
     want = sys.argv[1:]
     all_specs = specs()
     if want:
@@ -115,9 +150,15 @@ def main():
         if missing:
             print("no spec for: %s" % ", ".join(sorted(missing)))
             return 2
-    ok, bad = check(all_specs)
+    ok, bad, env_bad = check(all_specs)
+    for slug, why in env_bad:
+        print("ENVIRONMENT %s: %s" % (slug, why))
     for slug, why in bad:
         print("FAIL %s: %s" % (slug, why))
+    if env_bad:
+        print("%d of %d unit(s) could not be built on this machine: a tool the build needs is "
+              "missing, not a page that failed to reproduce" % (len(env_bad), ok + len(bad) + len(env_bad)))
+        return 3
     if bad:
         print("%d of %d unit(s) cannot be rebuilt from their spec" % (len(bad), ok + len(bad)))
         return 1
