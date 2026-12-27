@@ -1,3 +1,11 @@
 # Python bytecode: never tracked, never served from GitHub Pages
 __pycache__/
 *.pyc
+
+# Build outputs: the cover page and its render are made from tools/covers/gen.py on every
+# build. They embed the absolute path of the checkout (file:///.../assets/noto-ar-bold.woff),
+# so two checkouts can never produce the same bytes - committing them means every build
+# leaves them "changed" and the noise hides the change someone is looking for.
+tools/covers/p-*.html
+tools/covers/p-*.png
+tools/work/
