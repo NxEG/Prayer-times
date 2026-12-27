@@ -1,0 +1,39 @@
+name: build reproduces
+
+# Every page and every PDF here is generated from tools/specs/*.py. On 27 Dec 2026 a promo
+# line was hand-written into blog/adhkar-musiba.html, a rebuild dropped it, and nothing
+# noticed, because no check asked whether a published page can be produced from its source.
+# This one asks, and it asks about the PDF too: the sheet was the thing that was wrong that
+# day, so a guard reading only the HTML would have passed it.
+#
+# It builds every unit again in a throwaway copy, which takes about five seconds a unit
+# (35 units: about three minutes), so it runs on a schedule and on any push that touches the
+# generator, not on every push.
+
+on:
+  push:
+    paths:
+      - 'tools/specs/**'
+      - 'tools/unit.py'
+      - 'tools/pagegen.py'
+      - 'tools/pdfgen.py'
+      - 'scripts/check_build_reproduces.py'
+      - '.github/workflows/build-reproduces.yml'
+  schedule:
+    - cron: '17 23 * * *'   # nightly, after the times job, so the day's edits are covered
+  workflow_dispatch:
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: the tools the build needs
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils fonts-noto-core
+      - name: a build from the spec reproduces the published page and sheet
+        run: python3 scripts/check_build_reproduces.py
