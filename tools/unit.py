@@ -140,7 +140,9 @@ def build(s):
         DATE_PUB = m.group(1) if m else TODAY
     else:
         DATE_PUB = TODAY
-    DATE_MOD = s.get('date_modified', TODAY)
+    if not s.get('date_modified'):
+        raise SystemExit("spec %s has no date_modified: the page's own date is a fact the spec states, not the clock" % slug)
+    DATE_MOD = s['date_modified']
     PGW = {1:'صفحة واحدة',2:'صفحتان',3:'ثلاث صفحات',4:'أربع صفحات',5:'خمس صفحات',6:'ست صفحات'}.get(pages,'%d صفحات' % pages)
     # sheets = physical paper. Double-sided halves the count, single-sided keeps it.
     SHEET_DS = {1:'ورقة واحدة',2:'ورقتان',3:'ثلاث أوراق',4:'أربع أوراق',5:'خمس أوراق',6:'ست أوراق'}.get((pages+1)//2, '%d أوراق' % ((pages+1)//2))
@@ -174,6 +176,8 @@ def build(s):
     # grow a hand-edit and its own private key every time.
     inpage = ''.join('<p><a href="%s"><strong>%s</strong></a></p>' % (h, t)
                      for h, t in s.get('inpage_links', []))
+    if inpage:
+        inpage += '\n\n'
     faq_html = ''.join('<h3>%s</h3>\n<p>%s</p>' % (q, a) for q, a in s['faq'])
     srcs = ''.join('<li>%s</li>' % x for x in s['sources'])
     psec = ''
@@ -203,7 +207,6 @@ def build(s):
 %(lis)s
 </ol>
 %(inpage)s
-
 <h2>كيف تستخدم الملف</h2>
 <ul>
 %(howto)s

@@ -4,6 +4,7 @@ from unit import build
 S = {
  "css_extra": ".tight .card{padding:2.4mm 3.5mm;margin-bottom:2.4mm} .tight .dhikr{font-size:12.0pt;line-height:1.7} .tight .note p,.tight .note li{font-size:9.2pt;line-height:1.46}",
  "date_published": "2026-12-20",
+ "date_modified": "2026-12-26",
  "slug": "istiftah-dua",
  "title": "أدعية الاستفتاح في الصلاة PDF: أربع صيغ ثابتة",
  "desc": "ملف أدعية الاستفتاح PDF: «سبحانك اللهم وبحمدك»، و«اللهم باعد بيني وبين خطاياي»، و«وجهت وجهي للذي فطر السماوات والأرض»، و«الحمد لله حمدًا كثيرًا»، بنصها وتخريجها.",

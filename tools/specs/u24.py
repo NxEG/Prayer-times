@@ -4,6 +4,7 @@ from unit import build
 S = {
  "css_extra": ".tight .card{padding:2.4mm 3.5mm;margin-bottom:2.4mm} .tight .dhikr{font-size:12.0pt;line-height:1.7} .tight .note p,.tight .note li{font-size:9.2pt;line-height:1.46}",
  "date_published": "2026-12-21",
+ "date_modified": "2026-12-26",
  "slug": "jumua-surahs",
  "title": "ما يُقرأ في صلاة الجمعة PDF: السور الثلاث وصيغها",
  "desc": "ملف ما يُقرأ في صلاة الجمعة PDF: الجمعة والمنافقون، أو سبح والغاشية، أو الجمعة والغاشية، بتخريجها، مع الإكثار من الصلاة على النبي يوم الجمعة.",

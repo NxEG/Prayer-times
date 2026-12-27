@@ -3,6 +3,7 @@ import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.pat
 from unit import build
 S = {
  "date_published": "2026-12-17",
+ "date_modified": "2026-12-26",
  "slug": "adhkar-kusuf-hilal",
  "title": "أذكار الكسوف ورؤية الهلال PDF: ما يصح وما لا يصح",
  "desc": "ملف أذكار الكسوف ورؤية الهلال PDF: ما يُفعل عند الكسوف بالصيغ الثابتة، وبيان الصيغتين المشهورتين عند رؤية الهلال وضعفهما بتخريجهما.",

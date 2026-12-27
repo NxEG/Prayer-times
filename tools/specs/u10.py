@@ -3,6 +3,7 @@ import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.pat
 from unit import build
 S = {
  "date_published": "2026-12-17",
+ "date_modified": "2026-12-27",
  "slug": "adhkar-safar",
  "title": "أذكار السفر PDF: الوداع والنزول والرجوع",
  "desc": "ملف أذكار السفر PDF: دعاء الركوب، ووداع المسافر، والتكبير على المرتفعات، ودعاء نزول المنزل، ودعاء الرجوع، بنصها المشكول وتخريجها.",

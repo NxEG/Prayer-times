@@ -3,6 +3,7 @@ import os, sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from unit import build
 S = {
  "date_published": "2026-12-21",
+ "date_modified": "2026-12-24",
  "slug": "ruqya-sharia",
  "title": "الرقية الشرعية: النصوص الثابتة PDF",
  "desc": "ملف الرقية الشرعية PDF: النصوص الثابتة في رقية المريض بنصها وتخريجها ودرجتها، من البخاري ومسلم والسنن، مع بيان ما هو منقول عن النبي صلى الله عليه وسلم وما لم يرد.",

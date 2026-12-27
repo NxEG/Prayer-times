@@ -3,6 +3,7 @@ import os, sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from unit import build
 S = {
  "date_published": "2026-12-13",
+ "date_modified": "2026-12-24",
  "slug": "istikhara-dua",
  "title": "دعاء الاستخارة PDF: النص كاملًا وصفة الاستخارة في ملف للطباعة",
  "desc": "ملف دعاء الاستخارة PDF: نص الدعاء كاملًا بالتشكيل من صحيح البخاري (1166)، مع صفة الاستخارة كما في الحديث، في صفحات A4 جاهزة للطباعة.",

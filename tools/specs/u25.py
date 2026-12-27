@@ -3,6 +3,7 @@ import os, sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from unit import build
 S = {
  "date_published": "2026-12-21",
+ "date_modified": "2026-12-24",
  "slug": "salah-ala-nabi-sigha",
  "title": "الصلاة على النبي صلى الله عليه وسلم: الصيغ الخمس الثابتة PDF",
  "desc": "ملف الصلاة على النبي صلى الله عليه وسلم PDF: الصيغ الخمس التي علّمها النبي أصحابه حين سألوه كيف يصلّون عليه، بنصها وتخريجها كاملًا، وفضل الصلاة عليه، وتنبيه على ما لا يُشرع من تلفيق الصيغ.",

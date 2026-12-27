@@ -3,6 +3,7 @@ import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.pat
 from unit import build
 S = {
  "date_published": "2026-12-18",
+ "date_modified": "2026-12-27",
  "slug": "adhkar-mawlud",
  "title": "أذكار المولود والذرية PDF: أدعية القرآن للولد",
  "desc": "ملف أذكار المولود PDF: خمس أدعية للذرية من القرآن بنصها وموضعها، مع التحنيك والدعاء بالبركة، وبيان ما لا يثبت في أذن المولود.",
