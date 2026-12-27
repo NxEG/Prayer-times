@@ -289,6 +289,25 @@ python3 scripts/check_pdf_dates.py || fail "check_pdf_dates.py failed: a PDF's d
 #     cannot do this (pdftotext reorders the letters of a diacriticised line), so the
 #     check compares letter counts per card
 python3 scripts/check_pdf_text.py || fail "check_pdf_text.py failed: a PDF does not carry a card as written"
+# 3d) THE BUILD GATE. Every page and sheet here is generated, so a published page that its
+#     spec cannot reproduce is a page whose source is a decoration: on 27 Dec 2026 a promo
+#     line was hand-written into blog/adhkar-musiba.html and a rebuild dropped it silently.
+#
+#     Why the refusal lives here and not in a deploy job: GitHub Pages publishes this repo
+#     from branch main (legacy build), so every push is a deploy and no workflow can stand
+#     between the commit and the live site. The push is that moment, so the gate is here.
+#
+#     Bypass, when the red is a known false alarm and the reason is written down:
+#         PRAYER_ALLOW_BUILD_DRIFT="<why>" bash tools/pray_push.sh
+#     The bypass prints the reason and lets the drift through, so the log says who published
+#     a page that does not rebuild and why. Without the variable, nothing is published.
+if [ -n "${PRAYER_ALLOW_BUILD_DRIFT:-}" ]; then
+  echo "BUILD GATE BYPASSED: ${PRAYER_ALLOW_BUILD_DRIFT}"
+  python3 scripts/check_build_reproduces.py || echo "  (bypassed: the drift above is published anyway)"
+else
+  python3 scripts/check_build_reproduces.py || fail "check_build_reproduces.py failed: a published page or sheet is not what its spec builds"
+fi
+
 echo "guard passed"
 
 # the push happens here, after every check, and nowhere else
