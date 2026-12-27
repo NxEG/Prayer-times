@@ -23,6 +23,17 @@ question about the clock). It runs nightly and on any push that touches this dir
 Two hand-added lines on `adhkar-musiba` were the first things it found. Both are in the spec now:
 one through the general `inpage_links` field, one through `whatsin`.
 
+## Before you believe a number, check the tool reads what it names
+
+Three times on 27 Dec 2026 a guard reported a confident number while measuring something else:
+a base commit that compared a commit with itself, a scope pattern missing one currency word, and
+a build check reading a stale FETCH_HEAD so it compared the build against a branch where the
+output does not exist (140 "drifted" files, in a repo where nothing had drifted).
+
+The rule: a check must print the counts that prove it saw the thing it claims to see - built,
+published, identical, and the rest - not just the failing total. One number with no denominator
+is a claim, not a measurement.
+
 ## Run a unit
 ```
 cd /path/to/prayer
