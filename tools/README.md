@@ -10,6 +10,19 @@ Everything needed to rebuild a Prayer PDF unit and its page, kept outside /tmp s
 - `price_check.py` — pre-publish gate for price tables (not used by Prayer; used by SeoCraft).
 - `covers/` — cover generators (`gen.py`, `mk.py`) (`gen.py` is the shared one; `gen9.py`–`gen11.py` add SeoCraft illustrations, `mk.py` renders a Prayer cover from a spec).
 
+## The rule this toolchain lives by
+
+**A build must be able to reproduce what is published. If it cannot, the published file is the
+source and the build is decoration.** Every page and every PDF here comes out of a spec, so a
+correction made by hand in `blog/*.html` survives only until the next build - and on 27 Dec 2026
+exactly that happened: a hand-added promo line was dropped by a rebuild and nothing noticed,
+because nothing asked. `scripts/check_build_reproduces.py` now asks, for the page (byte for byte)
+and for the sheet (text and page count - Chrome stamps a creation time, so bytes would be a
+question about the clock). It runs nightly and on any push that touches this directory.
+
+Two hand-added lines on `adhkar-musiba` were the first things it found. Both are in the spec now:
+one through the general `inpage_links` field, one through `whatsin`.
+
 ## Run a unit
 ```
 cd /path/to/prayer
