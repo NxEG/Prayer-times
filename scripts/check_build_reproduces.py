@@ -96,11 +96,20 @@ def check(slugs):
     copy_repo(repo)
     work = os.path.join(tmp, "work")
     os.makedirs(work)
-    env = dict(os.environ, PRAYER_REPO=repo, PRAYER_WORK=work)
+    # Run the copy's spec, not this checkout's: tools/unit.py resolves its covers directory
+    # from __file__, so a spec executed from the original tree wrote tools/covers/*.html back
+    # into the working tree the guard was supposed to leave alone. On 27 Dec 2026 a clean
+    # `git status`, one guard run on a single unit, and ` M tools/covers/p-adhkar-musiba.html`
+    # was the proof.
+    env = dict(os.environ, PRAYER_REPO=repo, PRAYER_WORK=work,
+               PRAYER_COVERS=os.path.join(repo, "tools", "covers"))
     bad, ok = [], 0
     env_bad = []
     for slug, spec in slugs:
-        r = subprocess.run([sys.executable, spec], cwd=repo, env=env,
+        run_spec = os.path.join(repo, os.path.relpath(spec, ROOT))
+        if not os.path.exists(run_spec):
+            run_spec = spec
+        r = subprocess.run([sys.executable, run_spec], cwd=repo, env=env,
                            capture_output=True, text=True)
         if r.returncode != 0:
             tail = (r.stdout + r.stderr).strip().splitlines()[-1][:160]
