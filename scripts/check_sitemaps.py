@@ -175,10 +175,18 @@ def main():
         # the site - while the guard reported ok (23 Dec 2026).
         under = 0
         entries = 0
+        total = 0
+        no_lastmod = []
         for e in tree.getroot().findall(NS + "url"):
             loc = e.findtext(NS + "loc") or ""
             lm = (e.findtext(NS + "lastmod") or "").strip()
+            # Counted before any continue: a row that drops out here is still a row in the
+            # sitemap. On 27 Dec 2026 the same shape in qannas dropped three rows from the
+            # denominator and printed 161/161 (100%) over a file with 164 urls.
+            total += 1
             if not lm or not loc.startswith("https://prayertimessaudi.com"):
+                if not lm and loc.startswith("https://prayertimessaudi.com"):
+                    no_lastmod.append(loc)
                 continue
             rel = loc.replace("https://prayertimessaudi.com/", "") or "index.html"
             page = os.path.join(ROOT, rel)
@@ -232,6 +240,10 @@ def main():
         if entries:
             print("%s: %d/%d page(s) under the question (%.0f%% coverage)"
                   % (name, under, entries, 100.0 * under / entries))
+            if no_lastmod:
+                print("%s: %d of %d url(s) carry no lastmod and are outside the freshness "
+                      "question: %s" % (name, len(no_lastmod), total,
+                                         ", ".join(no_lastmod[:5]) + (" …" if len(no_lastmod) > 5 else "")))
         # A URL that was listed before and is gone now is a warning, not a failure:
         # deleting a page is sometimes right. But Ahmed's rule is that an indexed URL is
         # never removed silently, so every disappearance has to pass a person's eye.
