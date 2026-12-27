@@ -213,3 +213,20 @@ a visible line instead, so the checker counted them as unsupported when they are
 Reported as "9,259 unbacked by my measurement", named the two pages, and said why — the number
 is only usable with that sentence attached. A count with no statement of its blind spot reads
 as a fact about the site when it is a fact about the tool.
+
+## The cron is not a guarantee; the check is
+
+**الكرون مش ضمان — الويك هو الضمان، والكرون بيسرّع بس. أى مسار يومى لازم يكون عنده فحص بيسأل: اشتغلت النهاردة ولا لأ؟**
+
+Measured 27 Dec 2026 over 14 days. GitHub's scheduler fires late, sometimes not at all: the
+prayer nightly lands 3-4 hours after its cron (median 04:45 Riyadh, worst 05:52), and on
+22 Dec the qannas-books run due at 00:10Z never happened at all (4h46m late, then nothing).
+Schedule runs in that window, per repo: Prayer-times 26, SeoCraft 12, yes999-coupons 5,
+asafractions 3, qannas-aljadeed 2, nxeg.github.io 2.
+
+A scheduled workflow is only as good as the question asked about it afterwards. So every
+daily path needs one of these, named in its own repository:
+
+- a second trigger that is not the cron (a push, a `repository_dispatch` from another job, or
+  a dispatch another agent calls on a clock), or
+- a check that reads the last successful run and fails when today has none.
