@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Generic prayer-site PDF download builder: spec -> HTML -> PDF."""
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
 
 CSS = """
 @font-face { font-family:'Naskh'; src:url('file:///usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf') format('truetype'); font-weight:400; }
@@ -114,6 +114,15 @@ def make(spec):
     pdf = os.path.join(work, '%s.pdf' % spec['slug'])
     subprocess.run(['google-chrome','--headless','--disable-gpu','--no-sandbox','--no-pdf-header-footer',
                     '--print-to-pdf='+pdf,'file://'+hp], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    # Chrome stamps the build clock into the sheet: two builds of the same input differed by
+    # exactly four bytes, so every rebuild left 35 "changed" PDFs in git status and the noise
+    # hid the change someone was looking for. The stamp is not content. It is replaced in
+    # place, same length, so the file's own offsets stay valid and a rebuild produces the
+    # same bytes.
+    data = open(pdf, 'rb').read()
+    fixed = re.sub(rb"D:\d{14}[+\-]\d{2}'\d{2}'", b"D:20000101000000+00'00'", data)
+    if fixed != data:
+        open(pdf, 'wb').write(fixed)
     return pdf
 
 if __name__ == '__main__':
