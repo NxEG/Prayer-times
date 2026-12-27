@@ -216,7 +216,7 @@ as a fact about the site when it is a fact about the tool.
 
 ## The cron is not a guarantee; the check is
 
-**الكرون مش ضمان — الويك هو الضمان، والكرون بيسرّع بس. أى مسار يومى لازم يكون عنده فحص بيسأل: اشتغلت النهاردة ولا لأ؟**
+**الكرون مش ضمان — الويك هو الضمان، والكرون بيسرّع بس. أى مسار يومى لازم يكون عنده فحص بيسأل: اشتغلت النهاردة ولا لأ؟ وده يهم لما الكرون هو اللى بينشر: لو البناء على push، غياب الكرون بيوقف فحص مش نشر.**
 
 Measured 27 Dec 2026 over 14 days. GitHub's scheduler fires late, sometimes not at all: the
 prayer nightly lands 3-4 hours after its cron (median 04:45 Riyadh, worst 05:52), and on
