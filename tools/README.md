@@ -42,6 +42,20 @@ PRAYER_REPO=$PWD /path/to/build-prayer/pray_push.sh
 git push
 ```
 
+## Install the push gate (once per clone)
+```
+git config core.hooksPath .githooks
+```
+GitHub Pages publishes this repo from branch `main` (legacy build), so a push is a deploy:
+the build check has to run before it, and `.githooks/pre-push` is where. It checks only a
+push that touches `blog/`, `tools/` or the check itself, and a machine that cannot build
+(no Pillow, no poppler) passes with a warning rather than blocking on its own missing tool.
+A red that is a known false alarm is published with its reason written down:
+`PRAYER_ALLOW_BUILD_DRIFT="<why>" git push`.
+
+On 27 Dec 2026 this clone had `core.hooksPath` set to `/dev/null`: the hooks were switched
+off, not missing. If a hook seems not to fire, check that line before assuming a bug.
+
 ## Paths (environment driven)
 Nothing is hardcoded to /tmp any more. Run from the site checkout:
 

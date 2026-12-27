@@ -1,0 +1,60 @@
+#!/usr/bin/env bash
+# Refuse a push that would publish a page or a sheet its spec cannot reproduce.
+#
+# Install once per clone:   git config core.hooksPath .githooks
+#
+# This repo's Pages build is the legacy one: it publishes branch main on every push, so the
+# push IS the deploy and a check that runs after it is a complaint, not a gate. Hooks are
+# local, so anyone who never ran the line above pushes without this - that is why the
+# scheduled build-reproduces workflow exists as well. On 27 Dec 2026 this clone had
+# core.hooksPath set to /dev/null: the hooks were switched off, not missing, and a hook
+# nobody installs protects nothing.
+#
+# Only a push that touches a page, a sheet or the generator is checked: a guard-only commit
+# should not pay three minutes, and a push that cannot change a page cannot break this.
+#
+# A red that is a known false alarm is published with its reason written down:
+#     PRAYER_ALLOW_BUILD_DRIFT="<why>" git push
+set -uo pipefail
+
+if [ -n "${PRAYER_ALLOW_BUILD_DRIFT:-}" ]; then
+  echo "BUILD GATE BYPASSED (pre-push): ${PRAYER_ALLOW_BUILD_DRIFT}"
+  exit 0
+fi
+
+touched=""
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ -z "${local_sha:-}" ] && continue
+  case "$local_sha" in *[!0]*) ;; *) continue ;; esac
+  if [ -z "${remote_sha:-}" ] || [ "$remote_sha" = "0000000000000000000000000000000000000000" ]; then
+    base=$(git hash-object -t tree /dev/null)
+  else
+    base="$remote_sha"
+  fi
+  touched="$touched$(git diff --name-only "$base" "$local_sha" 2>/dev/null)
+"
+done
+
+if ! printf '%s' "$touched" | grep -qE '^(blog/|tools/|scripts/check_build_reproduces)'; then
+  exit 0
+fi
+
+python3 scripts/check_build_reproduces.py
+status=$?
+
+if [ "$status" -eq 0 ]; then
+  exit 0
+fi
+
+if [ "$status" -eq 3 ]; then
+  # The machine could not build (no Pillow, no poppler): that is not a page that failed to
+  # reproduce, and blocking a push on a missing local tool teaches people to bypass the hook.
+  echo "build check could not run on this machine (exit 3); pushing without it" >&2
+  exit 0
+fi
+
+echo "" >&2
+echo "REFUSING THE PUSH: a published page or sheet is not what its spec builds." >&2
+echo "Fix the spec or the generator, or publish with a written reason:" >&2
+echo '  PRAYER_ALLOW_BUILD_DRIFT="<why>" git push' >&2
+exit 1
