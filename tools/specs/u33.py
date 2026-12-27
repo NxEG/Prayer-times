@@ -4,6 +4,7 @@ from unit import build
 S = {
  "date_published": "2026-12-15",
  "date_modified": "2026-12-26",
+ "inpage_links": [("/blog/adua-qada-dayn.html", "أدعية قضاء الدين PDF")],
  "slug": "adhkar-hamm-karb",
  "title": "أذكار الهم والكرب PDF: أربع جمل عند الكرب والشدائد",
  "desc": "ملف أذكار الهم والكرب PDF: دعوة ذي النون، وذكر الكرب الذي كان يقوله النبي صلى الله عليه وسلم، وكلمات أسماء بنت عميس، بنصها المشكول وتخريجها.",

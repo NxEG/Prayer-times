@@ -4,6 +4,7 @@ from unit import build
 S = {
  "date_published": "2026-12-10",
  "date_modified": "2026-12-26",
+ "inpage_links": [("/blog/salah-adhkar.html", "أذكار بعد الصلاة PDF"), ("/blog/adhkar-bayt-dukhul-khuruj.html", "أذكار البيت PDF"), ("/blog/adhkar-itas.html", "أذكار العطاس PDF"), ("/blog/adua-rizq.html", "أدعية الرزق PDF")],
  "slug": "athkar-sabah-masaa",
  "title": "أذكار الصباح والمساء PDF: تحميل الملف جاهزًا للطباعة",
  "desc": "ملف أذكار الصباح والمساء PDF من 16 ذكرًا بنصها المشكول وتخريجها: {pages_word} بحجم A4، تحميل مباشر بلا تسجيل، والنصوص كاملة مكتوبة في الصفحة.",

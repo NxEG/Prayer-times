@@ -174,10 +174,12 @@ def build(s):
     # markup on adhkar-musiba until 27 Dec 2026, so a rebuild dropped it and the page could no
     # longer be reproduced from its source. One field serves any unit; a field per line would
     # grow a hand-edit and its own private key every time.
-    inpage = ''.join('<p><a href="%s"><strong>%s</strong></a></p>' % (h, t)
-                     for h, t in s.get('inpage_links', []))
+    inpage = '\n'.join('<p><a href="%s"><strong>%s</strong></a></p>' % (h, t)
+                       for h, t in s.get('inpage_links', []))
     if inpage:
-        inpage += '\n\n'
+        # the published pages put one blank line between </ol> and the link, and none
+        # between the link and the next heading
+        inpage = '\n' + inpage
     faq_html = ''.join('<h3>%s</h3>\n<p>%s</p>' % (q, a) for q, a in s['faq'])
     srcs = ''.join('<li>%s</li>' % x for x in s['sources'])
     psec = ''
