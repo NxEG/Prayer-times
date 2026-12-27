@@ -6,12 +6,12 @@
 # This repo's Pages build is the legacy one: it publishes branch main on every push, so the
 # push IS the deploy and a check that runs after it is a complaint, not a gate. Hooks are
 # local, so anyone who never ran the line above pushes without this - that is why the
-# scheduled build-reproduces workflow exists as well. On 27 Dec 2026 this clone had
-# core.hooksPath set to /dev/null: the hooks were switched off, not missing, and a hook
-# nobody installs protects nothing.
+# scheduled build-reproduces workflow exists as well.
 #
-# Only a push that touches a page, a sheet or the generator is checked: a guard-only commit
-# should not pay three minutes, and a push that cannot change a page cannot break this.
+# Cost is the reason a gate gets bypassed, so the check is sized to the push: the units whose
+# pages or specs this push touches, and nothing else. A push that touches the generator - the
+# builder, the page or PDF writer, the cover templates, this check - runs the whole set,
+# because it can change every page.
 #
 # A red that is a known false alarm is published with its reason written down:
 #     PRAYER_ALLOW_BUILD_DRIFT="<why>" git push
@@ -35,22 +35,45 @@ while read -r local_ref local_sha remote_ref remote_sha; do
 "
 done
 
-if ! printf '%s' "$touched" | grep -qE '^(blog/|tools/|scripts/check_build_reproduces)'; then
+if [ -z "$touched" ]; then
   exit 0
 fi
 
-python3 scripts/check_build_reproduces.py
-status=$?
+# The generator can change every page, so it gets every page checked.
+if printf '%s' "$touched" | grep -qE '^(tools/(unit|pagegen|pdfgen)\.py|tools/covers/|scripts/check_build_reproduces)'; then
+  echo "pre-push: the generator changed, checking every unit"
+  python3 scripts/check_build_reproduces.py
+  status=$?
+else
+  # The pages this push touches, plus the units whose spec it touches: a content change
+  # arrives as a spec edit and the page it builds.
+  from_pages=$(printf '%s' "$touched" | sed -n 's|^blog/\([^/]*\)\.html$|\1|p')
+  from_specs=$(printf '%s' "$touched" | sed -n 's|^tools/specs/\(.*\)\.py$|\1|p' | while read -r f; do
+    [ -z "$f" ] && continue
+    [ -f "tools/specs/$f.py" ] && sed -n "s/.*[\"']slug[\"'][[:space:]]*:[[:space:]]*[\"']\([^\"']*\)[\"'].*/\1/p" "tools/specs/$f.py" | head -1
+  done)
+  slugs=$(printf '%s\n%s\n' "$from_pages" "$from_specs" | sed '/^$/d' | sort -u | tr '\n' ' ')
+  if [ -z "$slugs" ]; then
+    exit 0
+  fi
+  echo "pre-push: checking $(printf '%s' "$slugs" | wc -w) unit(s): $slugs"
+  python3 scripts/check_build_reproduces.py $slugs
+  status=$?
+fi
 
 if [ "$status" -eq 0 ]; then
   exit 0
 fi
 
 if [ "$status" -eq 3 ]; then
-  # The machine could not build (no Pillow, no poppler): that is not a page that failed to
-  # reproduce, and blocking a push on a missing local tool teaches people to bypass the hook.
-  echo "build check could not run on this machine (exit 3); pushing without it" >&2
-  exit 0
+  # The machine could not build at all (no Pillow, no poppler). That is not a page that
+  # failed to reproduce, but it does mean this gate is off on this machine, and a silent
+  # pass would be the gate lying about itself.
+  echo "" >&2
+  echo "REFUSING THE PUSH: this machine cannot run the build check (missing tool)." >&2
+  echo "Install what the message above names, e.g.:" >&2
+  echo "  python3 -m pip install pillow   /   apt-get install poppler-utils" >&2
+  exit 1
 fi
 
 echo "" >&2

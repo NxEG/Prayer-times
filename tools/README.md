@@ -53,8 +53,11 @@ push that touches `blog/`, `tools/` or the check itself, and a machine that cann
 A red that is a known false alarm is published with its reason written down:
 `PRAYER_ALLOW_BUILD_DRIFT="<why>" git push`.
 
-On 27 Dec 2026 this clone had `core.hooksPath` set to `/dev/null`: the hooks were switched
-off, not missing. If a hook seems not to fire, check that line before assuming a bug.
+On 27 Dec 2026 `git config --show-origin core.hooksPath` answered `command line: /dev/null`: this
+environment injects `GIT_CONFIG_PARAMETERS=core.hookspath=/dev/null`, and a command-line
+setting beats the repo's own config. So the hook cannot fire there at all, whatever the clone
+says. If a hook seems not to fire, run that command first: `command line` means something
+outside the repo turned hooks off, `file:.git/config` means the clone never installed them.
 
 ## Paths (environment driven)
 Nothing is hardcoded to /tmp any more. Run from the site checkout:
