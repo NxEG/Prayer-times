@@ -1,0 +1,18 @@
+name: published urls
+# The guard reads every page path ever added in this repository's history, so the clone has
+# to carry that history: with the default fetch-depth of 1 the guard sees one commit, counts
+# almost nothing and passes without measuring - a green that means nothing.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  published-urls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: a page that was published and is gone is a 404 for its old URL
+        run: python3 scripts/check_published_urls.py --list
