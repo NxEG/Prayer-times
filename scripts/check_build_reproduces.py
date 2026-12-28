@@ -144,6 +144,21 @@ def check(slugs):
     return ok, bad, env_bad
 
 
+def changed_slugs():
+    """Slugs of the units whose page or sheet changed against the base commit."""
+    base = os.environ.get("BASE_REF") or "origin/main"
+    r = subprocess.run(["git", "-C", ROOT, "diff", "--name-only", base, "--", "blog", "blog/files"],
+                       capture_output=True, text=True)
+    files = r.stdout.split()
+    out = set()
+    for f in files:
+        m = re.match(r"blog/(?:files/)?([a-z0-9-]+)\.(?:html|pdf)$", f)
+        if m:
+            out.add(m.group(1))
+    known = {s for s, _ in specs()}
+    return sorted(out & known)
+
+
 def main():
     gaps = environment_gaps()
     if gaps:
@@ -152,6 +167,17 @@ def main():
         print("the build cannot run on this machine, so nothing was compared")
         return 3
     want = sys.argv[1:]
+    if want == ["--changed"]:
+        # Rebuild only the units this commit touches, twice, and compare those. Building the
+        # whole site twice takes minutes; on 28 Dec 2026 that overran the caller's timeout and
+        # the push went out with the guard never finishing, which is the same as not running
+        # it. The changed pages are the ones this commit can break; the whole site stays a
+        # nightly job.
+        want = changed_slugs()
+        if not want:
+            print("reproduce: no unit changed in this commit, nothing to rebuild")
+            return 0
+        print("reproduce: %d unit(s) changed in this commit: %s" % (len(want), ", ".join(sorted(want))))
     all_specs = specs()
     if want:
         all_specs = [(s, p) for s, p in all_specs if s in want]
