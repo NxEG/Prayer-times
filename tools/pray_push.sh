@@ -297,6 +297,7 @@ python3 scripts/check_specs.py || fail "check_specs.py failed: two specs share a
 #     built it: 24 live PDFs printed «تاريخ الأخذ» while every input said otherwise
 python3 scripts/check_pdf_dates.py || fail "check_pdf_dates.py failed: a PDF's dates do not match its page"
 python3 scripts/check_source_dates.py || fail "check_source_dates.py failed: a citation carries the page's own publication date"
+python3 scripts/check_date_moves.py || fail "check_date_moves.py failed: a page moved dateModified without a visible change"
 # 3c) and the texts inside the file must be the texts the unit wrote: a word comparison
 #     cannot do this (pdftotext reorders the letters of a diacriticised line), so the
 #     check compares letter counts per card
