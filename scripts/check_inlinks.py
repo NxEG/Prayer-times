@@ -25,6 +25,55 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
+def _spec_by_exec(path):
+    """Run a spec with unit.build stubbed out, and return the dict it would have built."""
+    import types
+    captured = {}
+    stub = types.ModuleType("unit")
+
+    def build(spec):
+        captured.update(spec)
+        return "stub"
+
+    stub.build = build
+    old = sys.modules.get("unit")
+    sys.modules["unit"] = stub
+    try:
+        code = compile(open(path, encoding="utf-8").read(), path, "exec")
+        exec(code, {"__name__": "__spec__", "__file__": path})
+    except Exception:
+        return None
+    finally:
+        if old is not None:
+            sys.modules["unit"] = old
+        else:
+            sys.modules.pop("unit", None)
+    return captured or None
+
+
+def every_spec_is_readable():
+    """No spec may be invisible to this guard.
+
+    A spec whose dict cannot be read contributes no row, so "0 broken links" could mean
+    "nothing was checked". On 28 Dec 2026 the three new units were invisible because their
+    dicts are built with a function call and ast.literal_eval refused them; the manifest said
+    32 rows and every link was fine — for 32 of 35 units.
+    """
+    missing = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "tools", "specs", "u*.py"))):
+        tree = ast.parse(open(f, encoding="utf-8").read())
+        spec = None
+        for node in tree.body:
+            if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", None) == "S":
+                try:
+                    spec = ast.literal_eval(node.value)
+                except ValueError:
+                    spec = _spec_by_exec(f)
+        if spec is None:
+            missing.append(os.path.basename(f))
+    return missing
+
+
 def manifest():
     rows = []
     active = sorted(glob.glob(os.path.join(ROOT, "tools", "specs", "u*.py")))
@@ -45,7 +94,13 @@ def manifest():
                 try:
                     spec = ast.literal_eval(node.value)
                 except ValueError:
-                    spec = None
+                    # A spec that computes its strings at build time (the religious-text units
+                    # slice them from the source file) is not a literal, so ast cannot read it.
+                    # Running it with the builder stubbed out gives the same dict without
+                    # writing a page. Without this, every such spec's in-link was invisible to
+                    # the manifest and its page stopped rebuilding (adhkar-mawlud and
+                    # ruqya-sharia, 28 Dec 2026).
+                    spec = _spec_by_exec(f)
         if not spec or "inlink" not in spec:
             continue
         key = (spec["inlink"], spec.get("slug"))
@@ -77,6 +132,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--live", action="store_true")
     args = ap.parse_args()
+    blind = every_spec_is_readable()
+    if blind:
+        print("FAIL: %d spec(s) cannot be read into the in-link manifest, so their links are "
+              "not checked at all: %s" % (len(blind), ", ".join(blind)))
+        return 1
     rows = manifest()
     missing = []
     for r in rows:
