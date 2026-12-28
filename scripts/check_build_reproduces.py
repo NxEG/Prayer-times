@@ -105,6 +105,14 @@ def check(slugs):
                PRAYER_COVERS=os.path.join(repo, "tools", "covers"))
     bad, ok = [], 0
     env_bad = []
+    # the build pipeline is the spec AND the in-link injection: a page that another unit
+    # links to is written by its spec and then has that link injected. Comparing the spec
+    # output alone reported every page that received a link today as "not what the spec
+    # builds". On 28 Dec 2026 that was adhkar-mawlud and ruqya-sharia.
+    def inject():
+        r = subprocess.run([sys.executable, os.path.join(repo, "scripts", "inject_inlinks.py"),
+                            "--all"], cwd=repo, env=env, capture_output=True, text=True)
+        return r.returncode == 0
     for slug, spec in slugs:
         run_spec = os.path.join(repo, os.path.relpath(spec, ROOT))
         if not os.path.exists(run_spec):
@@ -118,6 +126,7 @@ def check(slugs):
             else:
                 bad.append((slug, "the spec does not build: " + tail))
             continue
+        inject()
         published = os.path.join(ROOT, "blog", slug + ".html")
         built = os.path.join(repo, "blog", slug + ".html")
         if not os.path.exists(built):
