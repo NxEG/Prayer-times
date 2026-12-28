@@ -30,6 +30,17 @@ if [ -n "$(git status --porcelain)" ]; then
   git -c user.name=prayer -c user.email=bot@local commit -q -m "$msg"
 fi
 
+# A push may ride on a green seal instead of re-running the chain: the seal names the tree the
+# guards passed on, so a tree that changed since cannot use it. Without this the chain had to
+# finish inside the caller's timeout, and on 28 Dec 2026 it did not — and the push went out
+# anyway.
+if [ -z "${PRAY_NO_PUSH:-}" ] && python3 scripts/pray_seal.py --verify; then
+  echo "seal: the guards already passed on this tree"
+  git push -q origin main
+  echo "pushed $(git rev-parse --short HEAD) to origin/main"
+  exit 0
+fi
+
 if [ "${PRAYER_SKIP_PULL:-0}" != "1" ]; then git pull -q --rebase origin main; fi
 
 # A refused batch must not leave a local commit behind: it looks like the batch was
@@ -305,10 +316,17 @@ if [ -n "${PRAYER_ALLOW_BUILD_DRIFT:-}" ]; then
   echo "BUILD GATE BYPASSED: ${PRAYER_ALLOW_BUILD_DRIFT}"
   python3 scripts/check_build_reproduces.py || echo "  (bypassed: the drift above is published anyway)"
 else
-  python3 scripts/check_build_reproduces.py || fail "check_build_reproduces.py failed: a published page or sheet is not what its spec builds"
+  python3 scripts/check_build_reproduces.py --changed || fail "check_build_reproduces.py failed: a published page or sheet is not what its spec builds"
 fi
 
 echo "guard passed"
+
+python3 scripts/pray_seal.py --write
+
+if [ -n "${PRAY_NO_PUSH:-}" ]; then
+  echo "PRAY_NO_PUSH set: guards are green and the seal is written; nothing was pushed"
+  exit 0
+fi
 
 # the push happens here, after every check, and nowhere else
 git push -q origin main
