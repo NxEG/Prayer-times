@@ -12,6 +12,14 @@ Both halves are needed, or a page can claim freshness it never earned.
 
 Run: python3 scripts/check_date_moves.py [--base origin/main] [--root .]
 
+Known limit, written down so nobody re-opens it as a fresh bug: a page that changed and then
+went back to what it showed before keeps the date of the later change. adua-mayyit lost an
+in-link on 27 Dec and got it back on 28 Dec; the reader saw the same text both days, and the
+date says 28. Catching that needs the round trip judged at the commit that moved the date
+against one specific earlier state, and a first attempt at it flagged 91 legitimate daily
+pages (prayer-times-abha really did change: «أحد 27 ديسمبر» -> «اثنين 28 ديسمبر»). Left open
+on purpose rather than shipped as a rule that fails on clean pages.
+
 Proven on 28 Dec 2026: moving one page's dateModified to 2026-12-29 with its text untouched
 made it exit 1 and name the page; restoring the date made it exit 0 over 219 pages.
 """
