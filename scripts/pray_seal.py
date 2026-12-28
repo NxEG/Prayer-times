@@ -34,6 +34,7 @@ GUARDS = [
     "check_structured_data", "check_inlinks", "check_specs", "check_pdf_dates",
     "check_pdf_text", "check_build_reproduces_changed",
     "check_city_duplication",
+    "check_published_urls",
 ]
 
 
