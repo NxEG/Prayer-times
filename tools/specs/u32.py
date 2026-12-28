@@ -3,7 +3,7 @@ import os, sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from unit import build
 S = {
  "date_published": "2026-12-15",
- "date_modified": "2026-12-26",
+ "date_modified": '2026-12-28',
  "slug": "adhkar-bayt-dukhul-khuruj",
  "title": "أذكار دخول البيت والخروج منه PDF",
  "desc": "ملف أذكار البيت PDF: ما يقال عند دخول البيت والخروج منه، وقراءة سورة البقرة، ودعاء «اللهم إني ظلمت نفسي»، بنصها المشكول وتخريجها.",

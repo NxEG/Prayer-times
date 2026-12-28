@@ -61,6 +61,10 @@ def _ar_date(iso):
     return '%d %s %d' % (d.day, months[d.month-1], d.year)
 
 
+# «تاريخ النشر: 28 ديسمبر 2026» at the end of a citation, with the full stop before it.
+SRC_DATE = re.compile(r'\.?\s*تاريخ النشر\s*:?\s*\d{1,2}\s+\S+\s+\d{4}\s*$')
+
+
 def build(s):
     pagegen.TODAY = TODAY
     os.chdir(REPO)
@@ -181,7 +185,12 @@ def build(s):
         # between the link and the next heading
         inpage = '\n' + inpage
     faq_html = ''.join('<h3>%s</h3>\n<p>%s</p>' % (q, a) for q, a in s['faq'])
-    srcs = ''.join('<li>%s</li>' % x for x in s['sources'])
+    # The source list names the source; it does not date it. Each spec used to end its first
+    # source with «تاريخ النشر: {date}», which printed the article's own publish date inside
+    # the citation, so a fatwa looked as if it had been published that day. The date already
+    # stands in the article header; it is stripped here, in the builder, so every page gets it
+    # and no spec has to be edited by hand.
+    srcs = ''.join('<li>%s</li>' % SRC_DATE.sub('', x) for x in s['sources'])
     psec = ''
     if s.get('page_section'):
         _p = s['page_section']

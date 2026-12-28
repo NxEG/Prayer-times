@@ -4,7 +4,7 @@ from unit import build
 S = {
  "css_extra": ".tight .card{padding:2.3mm 3.4mm;margin-bottom:2.3mm} .tight .dhikr{font-size:11.9pt;line-height:1.68} .tight .note p,.tight .note li{font-size:9.0pt;line-height:1.44}",
  "date_published": "2026-12-21",
- "date_modified": "2026-12-26",
+ "date_modified": '2026-12-28',
  "slug": "tashahhud-sigha",
  "title": "صيغ التشهد PDF: ست صيغ ثابتة بتخريجها",
  "desc": "ملف صيغ التشهد PDF: ست صيغ للتشهد مروية عن الصحابة، تشهد ابن مسعود وابن عباس وأبي موسى الأشعري وعبد الرحمن بن عبد القاري عن عمر، واثنتان في الموطأ، بنص كل صيغة وتخريجها، مع بيان أن كلها صحيحة ويُختار منها واحدة.",

@@ -4,7 +4,7 @@ from unit import build
 S = {
  "css_extra": ".tight .card{padding:2.4mm 3.5mm;margin-bottom:2.4mm} .tight .dhikr{font-size:12.0pt;line-height:1.7} .tight .note p,.tight .note li{font-size:9.2pt;line-height:1.46}",
  "date_published": "2026-12-21",
- "date_modified": "2026-12-26",
+ "date_modified": '2026-12-28',
  "slug": "ruku-adhkar",
  "title": "أذكار الركوع PDF: ست صيغ ثابتة بتخريجها",
  "desc": "ملف أذكار الركوع PDF: «سبحان ربي العظيم»، و«سبوح قدوس»، و«سبحانك اللهم ربنا وبحمدك»، و«اللهم لك ركعت» بصيغته الثانية، بنصها وتخريجها في {pages_word}.",

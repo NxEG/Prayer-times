@@ -2,7 +2,7 @@
 import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from unit import build
 S = {'date_published': '2026-12-24',
- "date_modified": "2026-12-26",
+ "date_modified": '2026-12-28',
  'slug': 'dua-zawaj',
  'title': 'دعاء الزواج PDF: ما يُدعى به إذا تزوّج الرجل',
  'desc': 'ملف PDF فيه ثلاث جمل وردت في الدعاء عند الزواج، بنصها المشكول وتخريجها من أبي داود وابن ماجه والحاكم، مع بيان ما هو حديث وما هو أثر موقوف، جاهز للطباعة على A4.',

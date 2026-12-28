@@ -3,7 +3,7 @@ import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.pat
 from unit import build
 S = {
  "date_published": "2026-12-18",
- "date_modified": "2026-12-26",
+ "date_modified": '2026-12-28',
  "slug": "adhkar-zawaj",
  "title": "أذكار الزواج PDF: ما يقال للعروسين وعند البناء",
  "desc": "ملف أذكار الزواج PDF: دعاء التهنئة بالزواج، ودعاء الزوجة، ودعاء تأليف القلوب، وذكر البناء، بنصها المشكول وتخريجها.",

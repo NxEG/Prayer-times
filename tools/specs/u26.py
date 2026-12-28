@@ -4,7 +4,7 @@ from unit import build
 S = {
  "css_extra": ".tight .card{padding:2.4mm 3.5mm;margin-bottom:2.4mm} .tight .note p,.tight .note li{font-size:9.4pt;line-height:1.5} .tight .note{margin-top:2.4mm}",
  "date_published": "2026-12-21",
- "date_modified": "2026-12-24",
+ "date_modified": '2026-12-28',
  "slug": "talbiyah-sigha",
  "title": "التلبية: صيغها الثابتة وتخريجها PDF",
  "desc": "ملف التلبية PDF: صيغها الثلاث الثابتة بنصها وتخريجها كاملًا، وفضل التلبية، ومتى تبدأ ومتى تنتهي في الحج والعمرة، منسوبًا إلى مصادره.",

@@ -3,7 +3,7 @@ import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.pat
 from unit import build
 S = {
  "date_published": "2026-12-17",
- "date_modified": "2026-12-26",
+ "date_modified": '2026-12-28',
  "slug": "adhkar-ruya-ahlam",
  "title": "أذكار الرؤى والأحلام PDF: ما تفعله إذا رأيت ما تكره",
  "desc": "ملف أذكار الرؤى والأحلام PDF: النفث عن اليسار والتعوذ ثلاثًا إذا رأيت ما تكره، وحمد الله على الرؤيا الحسنة، ودعاء طلب الرؤيا الصالحة، بتخريجها.",

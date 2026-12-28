@@ -4,7 +4,7 @@ from unit import build
 S = {
  "css_extra": ".tight .card{padding:2.5mm 3.5mm;margin-bottom:2.5mm} .tight .dhikr{font-size:12.2pt;line-height:1.72} .tight .note p,.tight .note li{font-size:9.3pt;line-height:1.48}",
  "date_published": "2026-12-19",
- "date_modified": "2026-12-26",
+ "date_modified": '2026-12-28',
  "slug": "qunut-dua",
  "title": "أدعية القنوت في الوتر PDF: الثابت وما لم يثبت",
  "desc": "ملف أدعية القنوت PDF: «اللهم إني أعوذ برضاك من سخطك» أولًا، ودعاء المؤمنين، ثم «اللهم اهدني فيمن هديت» بحاله: صحته، وأن المصدر يقول إنه لم يثبت في قنوت الوتر.",
