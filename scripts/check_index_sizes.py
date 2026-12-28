@@ -61,7 +61,7 @@ def main():
         real = os.path.getsize(path)
         total += real
         real_kib = round(real / KIB)
-        if abs(claimed_kib - real_kib) > 1:
+        if abs(claimed_kib - real_kib) > 0:
             fails.append(
                 f"{r['pdf']}: index says {claimed_kib} ك.ب, file is {real} bytes "
                 f"({real_kib} KiB) — off by {abs(claimed_kib - real_kib)} KiB"
