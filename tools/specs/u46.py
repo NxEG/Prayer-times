@@ -100,6 +100,6 @@ S = {
  'card_desc': 'أربع جمل ثابتة عند المصيبة وموت القريب، بنصها المشكول وتخريجها.',
  'inlink': 'blog/adhkar-marid.html',
  'inlink_label': 'أذكار المصيبة PDF',
- 'inlink_after': 'كيف تستخدم الورقة',
+ 'inlink_after': 'كيف تستخدم الملف',
 }
 print(build(S))
