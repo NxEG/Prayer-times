@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """How much of a city page is the same text as another city page - and is that text content?
 
-Measured on 28 Dec 2026 the city pages shared 18.1% of their sentences of 40 characters or
-more, and the worst pair (abu-arish/bish) shared 33.3%. Almost all of it was not city content:
+Measured on 28 Dec 2026 the 73 city pages shared 18.1% of their sentences of 40 characters
+or more, and the worst pair (abu-arish/bish) shared 33.3%. Two files that match prayer-times-*
+are not city pages and are left out of the count by name: prayer-times-saudi-arabia.html (the
+country page) and prayer-times-monthly-pdf.html (the PDF landing page). Neither is a place, so
+comparing them to a city measures nothing. Almost all of it was not city content:
 the calendar-subscription instructions, the "other cities" navigation and the article links
-sit on all 75 pages by design, and two neighbouring cities genuinely share their Ramadan
+sit on every city page by design, and two neighbouring cities genuinely share their Ramadan
 numbers. Counting those as duplication is a measurement that reports a problem it did not find.
 
 So the blocks that every page carries are declared here by name. A sentence is chrome when it
