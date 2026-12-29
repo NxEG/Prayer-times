@@ -50,6 +50,8 @@ Before writing tomorrow's units, know that these were checked and rejected for d
 - **الأدعية القرآنية كاملة:** `adua-dhurriyya`, `adua-walidayn` and `dua-walidayn` quote ayat inside narrow topics, but there is no page collecting the Quranic duas as a set. Source must be the Quran text itself (King Saud University e-mushaf), not a fatwa quoting it.
 - **أدعية دخول المدينة أو البلد** — check whether anything covers it; `adhkar-safar` covers travel, not arrival at a place.
 
+**Published since this note (29 Dec):** `adua-matar` (rain, 5 texts) · `adua-quran` (4 Quranic duas) · `adhkar-rad-barq` (thunder and lightning, 3 texts). The rain, Quran and thunder gaps named above are now closed.
+
 ## قاعدة النقل القرآني (ملزمة، من 29 ديسمبر 2026)
 أي نص قرآني يُنقل في صفحة أو ملف يجب أن يقول صريحًا: **كامل أو مقتطع**.
 - **الكامل:** يُنقل من أول الآية إلى آخرها، والمرجع يقول «الآية N كاملة».
