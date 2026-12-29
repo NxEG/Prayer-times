@@ -21,6 +21,7 @@ import os
 import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
 from sizes import kb  # one rounding rule, shared with the page builder
+import glob
 import re
 import sys
 
@@ -80,6 +81,15 @@ def main():
                         f"{r['page']}: badge says نحو {claimed} كيلوبايت, "
                         f"{path} is {real} bytes ({real_kib} KiB)"
                     )
+
+    # الاتجاهان: كل ملف على القرص له صف، وكل صف له ملف.
+    # الحارس كان بيعدّ الصفوف ويقول "تمام" وفيه 3 ملفات منشورة مش في الصفحة.
+    listed = {r["pdf"].lstrip("/") for r in rows}
+    on_disk = set(glob.glob("blog/files/*.pdf"))
+    for missing_row in sorted(on_disk - listed):
+        fails.append(f"{missing_row}: the file is published but no row lists it")
+    for broken in sorted(listed - on_disk):
+        fails.append(f"{broken}: a row links to it but the file does not exist")
 
     counts = {int(c) for c in COUNT.findall(html)}
     if not counts:
