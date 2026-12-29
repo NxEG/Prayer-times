@@ -474,7 +474,10 @@ def year_block(slug):
             g = int(round(t["maghrib"] * 60)) % 1440
             s = int(round(t["sunrise"] * 60)) % 1440
             fa.append(f); mg.append(g); dl.append(g - s)
-        rows.append('<tr><th scope="row">%s %d</th><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>'
+        rows.append('<tr><th scope="row">%s %d</th>'
+                    '<td data-l="الفجر أبكر">%s</td><td data-l="الفجر أبطأ">%s</td>'
+                    '<td data-l="المغرب أبكر">%s</td><td data-l="المغرب أبطأ">%s</td>'
+                    '<td data-l="أطول نهار">%s</td></tr>'
                     % (ARM[m - 1], y,
                        f12("%02d:%02d" % divmod(min(fa), 60)), f12("%02d:%02d" % divmod(max(fa), 60)),
                        f12("%02d:%02d" % divmod(min(mg), 60)), f12("%02d:%02d" % divmod(max(mg), 60)),
@@ -521,7 +524,7 @@ def facts_block(slug):
                               _ar(abs(x), "دقيقة", "دقيقتين", "دقائق", "دقيقة"))
         _lnk = ('<a href="/prayer-times-%s.html">%s</a>' % (sl, m["name"])
                 if os.path.exists(os.path.join(ROOT, "prayer-times-%s.html" % sl)) else m["name"])
-        nrows.append('<tr><th scope="row">%s</th><td>%s</td><td>%s</td></tr>' % (_lnk, _w(df), _w(dm)))
+        nrows.append('<tr><th scope="row">%s</th><td data-l="الفجر">%s</td><td data-l="المغرب">%s</td></tr>' % (_lnk, _w(df), _w(dm)))
     html = ('<!--FACTS:START--><section id="city-facts"><h2>حقائق مواقيت الصلاة في %s</h2>'
             '<ul class="facts">'
             '<li><strong>اتجاه القبلة:</strong> %s درجة من الشمال، أي ناحية %s.</li>'
