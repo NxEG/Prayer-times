@@ -32,3 +32,20 @@ Western digits 0-9 everywhere on both sites: prices, counts, dates, headings, ta
 
 ## Keeping the text verbatim without retyping
 Strip the diacritics to locate start and end anchors, keep a plain-to-source index map, slice the original string, then extend the end past trailing diacritics. The five texts of `u36` were extracted this way from the source file, which is why they match the source character for character.
+
+## Coverage check done on 29 Dec (four fatwas checked, all already covered)
+Before writing tomorrow's units, know that these were checked and rejected for duplication, not for lack of text:
+
+| fatwa checked | what it contains | why it was rejected |
+|---|---|---|
+| 313450 أدعية من الكتاب والسنة للتداوي | rich: Bukhari/Muslim ruqya with المعوذات, «أذهب الباس رب الناس», دعاء يونس, and more | `blog/ruqya-sharia.html` and `blog/adua-shifa.html` already publish these |
+| 19900 أذكار وأدعية للشفاء | shifa texts | `blog/adua-shifa.html` + `blog/adhkar-marid.html` |
+| 22644 دعاء دخول السوق | market dua | `blog/dua-suq.html` |
+| 13606 ما يستحب عند قدوم المولود | newborn | `blog/adhkar-mawlud.html` + `blog/adua-dhurriyya.html` |
+
+**The lesson for the next unit:** the dua/adhkar space is now densely covered (49 pages). A fatwa having quotable text is no longer enough; check `blog/` titles first, then look for a topic that has no page at all.
+
+## Candidate gaps (unverified — confirm the page is absent AND the source has quotable text before writing)
+- **المطر والاستسقاء:** `adhkar-riyah-matar` covers wind only. A rain dua («اللهم صيبًا نافعًا») + istisqa page may be missing. The istisqa material on islamweb is a fiqh chapter, so any fiqh statement must stay attributed to the chapter, not written by us.
+- **الأدعية القرآنية كاملة:** `adua-dhurriyya`, `adua-walidayn` and `dua-walidayn` quote ayat inside narrow topics, but there is no page collecting the Quranic duas as a set. Source must be the Quran text itself (King Saud University e-mushaf), not a fatwa quoting it.
+- **أدعية دخول المدينة أو البلد** — check whether anything covers it; `adhkar-safar` covers travel, not arrival at a place.
