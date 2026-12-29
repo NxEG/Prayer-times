@@ -454,6 +454,49 @@ def _hm(m):
         return _ar(h, "ساعة", "ساعتين", "ساعات", "ساعة")
     return _ar(mi, "دقيقة", "دقيقتين", "دقائق", "دقيقة")
 
+def _dur(total):
+    return "%d:%02d" % (total // 60, total % 60)
+
+def year_block(slug):
+    """جدول 12 شهرًا لأرقام المدينة نفسها: أبكر وأبطأ أذان في كل شهر، وأطول نهار.
+    كل قيمة محسوبة من إحداثيات المدينة بطريقة أم القرى، ولا شيء منها منقول من موقع آخر."""
+    import calendar as _cal
+    c = META[slug]
+    rows = []
+    y, m = TODAY.year, TODAY.month
+    for _ in range(12):
+        fa, mg, dl = [], [], []
+        for day in range(1, _cal.monthrange(y, m)[1] + 1):
+            t = _times(y, m, day, c["lat"], c["lon"], 3)
+            if t["fajr"] is None or t["maghrib"] is None or t["sunrise"] is None:
+                raise SystemExit("no times for %s %s-%s day %s" % (slug, y, m, day))
+            f = int(round(t["fajr"] * 60)) % 1440
+            g = int(round(t["maghrib"] * 60)) % 1440
+            s = int(round(t["sunrise"] * 60)) % 1440
+            fa.append(f); mg.append(g); dl.append(g - s)
+        rows.append('<tr><th scope="row">%s %d</th><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>'
+                    % (ARM[m - 1], y,
+                       f12("%02d:%02d" % divmod(min(fa), 60)), f12("%02d:%02d" % divmod(max(fa), 60)),
+                       f12("%02d:%02d" % divmod(min(mg), 60)), f12("%02d:%02d" % divmod(max(mg), 60)),
+                       _dur(max(dl))))
+        m += 1
+        if m > 12:
+            m, y = 1, y + 1
+    return ('<h3>مواقيت %s على مدار 12 شهرًا</h3>'
+            '<div class="table-wrap"><table><caption>أبكر وأبطأ أذان في كل شهر، وأطول نهار، محسوبة من إحداثيات %s على تقويم أم القرى</caption>'
+            '<thead><tr><th scope="col">الشهر</th><th scope="col">الفجر أبكر</th><th scope="col">الفجر أبطأ</th>'
+            '<th scope="col">المغرب أبكر</th><th scope="col">المغرب أبطأ</th><th scope="col">أطول نهار (ساعة:دقيقة)</th></tr></thead>'
+            '<tbody>%s</tbody></table></div>'
+            '<p class="month-note">الجدول يبدأ بالشهر الحالي ويمتد 12 شهرًا. كل قيمة فيه محسوبة من إحداثيات المدينة نفسها بطريقة أم القرى، '
+            'و«أطول نهار» هو الفرق بين شروق الشمس والمغرب في أطول يوم بالشهر.</p>'
+            ) % (c["name"], c["name"], "".join(rows))
+
+def review_block():
+    return ('<p class="month-note">الأوقات محسوبة بطريقة أم القرى من إحداثيات المدينة نفسها، والطريقة مشروحة في '
+            '<a href="/methodology.html">صفحة المنهجية</a>. المراجعة النهائية ومسؤولية النشر: '
+            '<a href="/author.html">أحمد عاشور، مالك الموقع</a>. آخر تحديث للأوقات: %s. '
+            '<a href="/about.html">عن الموقع</a>.</p>' % greg)
+
 def facts_block(slug):
     c = META[slug]; n = c["name"]; days = DATA[slug]["days"]
     rows = []
@@ -499,6 +542,8 @@ def facts_block(slug):
         mg_lo[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(mg_lo[1], 60)),
         mg_hi[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(mg_hi[1], 60)),
         n, greg, n, "".join(nrows), n, c["lat"], c["lon"])
+    html = html.replace('</section><!--FACTS:END-->',
+                        year_block(slug) + review_block() + '</section><!--FACTS:END-->')
     return html
 
 facts_fixed = 0

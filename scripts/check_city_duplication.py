@@ -33,6 +33,9 @@ CHROME = {
     'other-cities-nav': ('أوقات الصلاة في مدن أخرى',),
     'qibla-articles': ('اتجاه القبلة من المدن السعودية',),
     'travel-prayer': ('الصلاة في السفر والعمل',),
+    'times-provenance': ('المراجعة النهائية ومسؤولية النشر',),
+    'times-method-link': ('الأوقات محسوبة بطريقة أم القرى من إحداثيات المدينة نفسها',),
+    'year-table-note': ('كل قيمة فيه محسوبة من إحداثيات المدينة نفسها',),
 }
 # A sentence repeated on this share of pages and matching no declared block is an undeclared
 # site-wide block, and the check fails on it.
