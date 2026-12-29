@@ -204,7 +204,7 @@ def build(s):
     BODY = '''
 <nav class="breadcrumb" aria-label="مسار التنقل"><ol><li><a href="/">الرئيسية</a></li><li><a href="/blog.html">المدونة</a></li><li aria-current="page">%(crumb)s</li></ol></nav>
 <article><h1>%(title)s</h1>
-<p class="date-line">تاريخ النشر: <time datetime="%(today)s">%(today)s</time> · التصنيف: الأذكار</p>
+<p class="date-line">تاريخ النشر: <time datetime="%(today)s">%(today)s</time> · التصنيف: %(cat)s</p>
 <p class="lead">%(lead)s</p>
 <figure class="city-photo"><img fetchpriority="high" decoding="async" src="%(cover)s" width="1200" height="630" alt="%(alt)s"><figcaption>%(figcap)s</figcaption></figure>
 
@@ -246,7 +246,8 @@ def build(s):
 ''' % dict(crumb=CRUMB, title=TITLE, today=DATE_PUB, lead=s['lead'], cover=cover, alt=ALT, figcap=s['figcap'],
            pdf=pdfrel, btn=s['btn'], pages=pages, kb=kb, whatsin=whatsin, lh2=s['lh2'], lintro=s['lintro'],
            lis=lis, howto=howto, notin=s['notin'], psec=psec, inpage=inpage,
-           methodul=''.join('<li>%s</li>' % x for x in s['method_ul']), faq=faq_html, srcs=srcs, rel=rel)
+           methodul=''.join('<li>%s</li>' % x for x in s['method_ul']), faq=faq_html, srcs=srcs, rel=rel,
+           cat=s.get('cat', 'الأذكار'))
 
     # json.dumps, never %-formatting: a quote or a tag inside a string used to
     # produce a broken block, and two pages shipped that way
