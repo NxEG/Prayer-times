@@ -1,0 +1,7 @@
+# Pages named here legitimately carry NO month table, so the guard does not count
+# them as a pass and does not fail them. They are listed by name on purpose: a page
+# that is neither in this list nor in month-table-pages.txt fails the run as
+# unclassified, so a new page cannot slip through by simply having no table.
+prayer-times-al-dawadmi.html
+prayer-times-monthly-pdf.html
+prayer-times-saudi-arabia.html

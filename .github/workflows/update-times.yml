@@ -136,6 +136,13 @@ jobs:
       # looked for it.
       - name: No page compares something with itself
         run: python scripts/check_zero_diffs.py
+      # Before the commit, not after: a guard that runs after the push has already
+      # published the page it was meant to stop. The pages it measures are named in
+      # scripts/month-table-pages.txt; pages with no table are named one by one in
+      # scripts/month-table-exempt.txt, so a page that simply has no table cannot
+      # pass as 'nothing to check'.
+      - name: Every month-table row says the same thing twice
+        run: python scripts/check_month_datetimes.py
       - name: Commit
         run: |
           git config user.name "prayer-times-bot"
