@@ -3,7 +3,7 @@ import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.pat
 from unit import build
 S = {
  "date_published": "2026-12-15",
- "date_modified": '2026-12-28',
+ "date_modified": '2026-12-29',
  "inpage_links": [("/blog/adua-qada-dayn.html", "أدعية قضاء الدين PDF")],
  "slug": "adhkar-hamm-karb",
  "title": "أذكار الهم والكرب PDF: أربع جمل عند الكرب والشدائد",
