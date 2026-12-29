@@ -83,7 +83,7 @@ def build_html(spec):
     chips = ''.join('<span>%s</span>' % c for c in spec['chips'])
     lst = ''.join('<div class="cl">%s</div>' % x for x in spec['cover_list'])
     return """<!doctype html>
-<html dir="rtl" lang="ar"><head><meta charset="utf-8"><style>%s%s</style></head><body class="%s">
+<html dir="rtl" lang="ar"><head><meta charset="utf-8"><title>%s</title><style>%s%s</style></head><body class="%s">
 <div class="cover">
   <div class="cover-top"><div class="brand">مواقيت الصلاة · <span dir="ltr">prayertimessaudi.com</span></div></div>
   <div class="cover-mid">
@@ -101,7 +101,8 @@ def build_html(spec):
 </div>
 %s
 %s
-</body></html>""" % (CSS, spec.get('css_extra',''), ' '.join(k for k in ('big','tight') if spec.get(k)), spec['cover_title'], spec['cover_sub'], chips, spec['cover_meta'], lst,
+</body></html>""" % (spec.get('pdf_title') or ('%s — مواقيت الصلاة' % spec['cover_title']),
+                     CSS, spec.get('css_extra',''), ' '.join(k for k in ('big','tight') if spec.get(k)), spec['cover_title'], spec['cover_sub'], chips, spec['cover_meta'], lst,
                      spec['warn'], '\n'.join(cards), extra + src)
 
 def make(spec):

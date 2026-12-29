@@ -49,3 +49,11 @@ Before writing tomorrow's units, know that these were checked and rejected for d
 - **المطر والاستسقاء:** `adhkar-riyah-matar` covers wind only. A rain dua («اللهم صيبًا نافعًا») + istisqa page may be missing. The istisqa material on islamweb is a fiqh chapter, so any fiqh statement must stay attributed to the chapter, not written by us.
 - **الأدعية القرآنية كاملة:** `adua-dhurriyya`, `adua-walidayn` and `dua-walidayn` quote ayat inside narrow topics, but there is no page collecting the Quranic duas as a set. Source must be the Quran text itself (King Saud University e-mushaf), not a fatwa quoting it.
 - **أدعية دخول المدينة أو البلد** — check whether anything covers it; `adhkar-safar` covers travel, not arrival at a place.
+
+## قاعدة النقل القرآني (ملزمة، من 29 ديسمبر 2026)
+أي نص قرآني يُنقل في صفحة أو ملف يجب أن يقول صريحًا: **كامل أو مقتطع**.
+- **الكامل:** يُنقل من أول الآية إلى آخرها، والمرجع يقول «الآية N كاملة».
+- **المقتطع:** يُعلَّم بعلامة قطع «…» في أوله، ويُكتب تحته سطر صريح «خاتمة الآية، وليست الآية كلها» مع أول الآية المحذوف، **والمرجع يقول «خاتمة الآية N» لا «الآية N»**.
+- **الغلاف:** أي عدد مكتوب عليه («أربعة أدعية») يجب أن يطابق عدد العناصر المعروضة تحته بالعدّ.
+- **عنوان ملف الـPDF (metadata):** يأتي من `spec['pdf_title']` وإلا من `cover_title`، ولا يكون اسم الملف. أُصلح في `tools/pdfgen.py` (29 ديسمبر). **الملفات القديمة تحمل اسم الملف كعنوان حتى يُعاد بناؤها** — يُعاد بناء كل وحدة عند أول تعديل عليها.
+- سبب القاعدة: صفحة قالت «بنصها» وكانت آيتان فيها مقتطعتين بلا علامة (مراجعة main، 29 ديسمبر). القرآن ليس موضع اختصار صامت.
