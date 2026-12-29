@@ -18,6 +18,9 @@ row BELOW it. A quick grep on this page produced twelve false mismatches that wa
 26 Dec 2026, minutes after the real ones were fixed; the row regex below is the fix.
 """
 import os
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+from sizes import kb  # one rounding rule, shared with the page builder
 import re
 import sys
 
@@ -60,7 +63,7 @@ def main():
             continue
         real = os.path.getsize(path)
         total += real
-        real_kib = round(real / KIB)
+        real_kib = kb(real)
         if abs(claimed_kib - real_kib) > 0:
             fails.append(
                 f"{r['pdf']}: index says {claimed_kib} ك.ب, file is {real} bytes "
