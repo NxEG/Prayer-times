@@ -538,9 +538,12 @@ def facts_block(slug):
     (fa_lo, fa_lo_days), (fa_hi, fa_hi_days) = _ext(fa)
     (mg_lo, mg_lo_days), (mg_hi, mg_hi_days) = _ext(mg)
     bearing, _compass = _qibla(c["lat"], c["lon"])
-    # only cities whose name and coordinates come from the official Umm al-Qura city list
-    near = sorted((( _dist((c["lat"], c["lon"]), (m["lat"], m["lon"])), sl, m) for sl, m in META.items()
-                   if sl != slug and PROV.get(sl, {}).get("tier") == "official"))[:3]
+    # a neighbour is listed only when its name and coordinates have a documented source
+    # (official Umm al-Qura city list, or two independent geocodes agreeing) and it is within 250 km
+    _ok_tier = ("official", "verified")
+    near = [(d, sl, m) for d, sl, m in sorted(
+                ((_dist((c["lat"], c["lon"]), (m["lat"], m["lon"])), sl, m) for sl, m in META.items()
+                 if sl != slug and PROV.get(sl, {}).get("tier") in _ok_tier)) if d <= 250][:3]
     t = DATA[slug]["t"]
     nrows = []
     for dist, sl, m in near:
@@ -553,17 +556,23 @@ def facts_block(slug):
         _lnk = ('<a href="/prayer-times-%s.html">%s</a>' % (sl, m["name"])
                 if os.path.exists(os.path.join(ROOT, "prayer-times-%s.html" % sl)) else m["name"])
         nrows.append('<tr><th scope="row">%s</th><td data-l="الفجر">%s</td><td data-l="المغرب">%s</td></tr>' % (_lnk, _w(df), _w(dm)))
+    if near:
+        near_head = ("فرق المواقيت بين %s وأقرب المدن (اليوم %s)" % (n, greg) if near[0][0] <= 80
+                     else "فرق المواقيت بين %s ومدن قريبة (اليوم %s)" % (n, greg))
+        near_html = ('<h3>%s</h3>'
+                     '<div class="table-wrap"><table><caption>الفروق بين كل مدينة و%s اليوم حسب تقويم أم القرى</caption>'
+                     '<thead><tr><th scope="col">المدينة</th><th scope="col">الفجر</th>'
+                     '<th scope="col">المغرب</th></tr></thead><tbody>%s</tbody></table></div>'
+                     ) % (near_head, n, "".join(nrows))
+    else:
+        near_html = ''
     html = ('<!--FACTS:START--><section id="city-facts"><h2>حقائق مواقيت الصلاة في %s</h2>'
             '<ul class="facts">'
             '<li><strong>اتجاه القبلة:</strong> %s درجة من الشمال، %s.</li>'
             '<li><strong>طول النهار هذا الشهر:</strong> أطول نهار %s (%s)، وأقصره %s (%s).</li>'
             '<li><strong>الفجر:</strong> أبكر أذان %s الساعة %s، وآخره %s الساعة %s.</li>'
             '<li><strong>المغرب:</strong> أبكر أذان %s الساعة %s، وآخره %s الساعة %s.</li>'
-            '</ul>'
-            '<h3>فرق المواقيت بين %s وأقرب المدن (اليوم %s)</h3>'
-            '<div class="table-wrap"><table><caption>الفروق بين كل مدينة و%s اليوم حسب تقويم أم القرى</caption>'
-            '<thead><tr><th scope="col">المدينة</th><th scope="col">الفجر</th>'
-            '<th scope="col">المغرب</th></tr></thead><tbody>%s</tbody></table></div>'
+            '</ul>%s'
             '<p class="month-note">أرقام %s محسوبة من إحداثياتها (%.4f شمالًا، %.4f شرقًا) على تقويم أم القرى، والفروق مع المدن المجاورة بتتغيّر شوية على مدار السنة.</p>'
             '</section><!--FACTS:END-->') % (
         n, ("%.1f" % bearing), _compass_plain(bearing),
@@ -572,7 +581,7 @@ def facts_block(slug):
         _span(fa_hi_days), f12("%02d:%02d" % divmod(fa_hi, 60)),
         _span(mg_lo_days), f12("%02d:%02d" % divmod(mg_lo, 60)),
         _span(mg_hi_days), f12("%02d:%02d" % divmod(mg_hi, 60)),
-        n, greg, n, "".join(nrows), n, c["lat"], c["lon"])
+        near_html, n, c["lat"], c["lon"])
     html = html.replace('</section><!--FACTS:END-->',
                         year_block(slug) + review_block() + '</section><!--FACTS:END-->')
     return html
