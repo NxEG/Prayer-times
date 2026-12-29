@@ -8,6 +8,7 @@ import json, os, re, sys, time, hashlib, subprocess, urllib.request, urllib.pars
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 META = json.load(open(os.path.join(ROOT, "scripts", "cities-meta.json"), encoding="utf-8"))
+PROV = json.load(open(os.path.join(ROOT, "scripts", "city-coordinates-provenance.json"), encoding="utf-8"))
 NOW = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=3)))  # Asia/Riyadh
 TODAY = NOW.date()
 ARM = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"]
@@ -454,6 +455,19 @@ def _hm(m):
         return _ar(h, "ساعة", "ساعتين", "ساعات", "ساعة")
     return _ar(mi, "دقيقة", "دقيقتين", "دقائق", "دقيقة")
 
+def _compass_plain(b):
+    """اتجاه القبلة بكلام يفهمه القارئ، لا باسم الدرجة الفلكي."""
+    cards = [(0, "الشمال"), (90, "الشرق"), (180, "الجنوب"), (270, "الغرب")]
+    b = b % 360
+    for i, (ang, name) in enumerate(cards):
+        diff = ((b - ang + 180) % 360) - 180
+        if abs(diff) <= 45:
+            if abs(diff) <= 8:
+                return "أي ناحية %s تقريبًا" % name
+            tilt = cards[(i - 1) % 4][1] if diff < 0 else cards[(i + 1) % 4][1]
+            return "أي ناحية %s، مايل ناحية %s شوية" % (name, tilt)
+    return ""
+
 def _dur(total):
     return "%d:%02d" % (total // 60, total % 60)
 
@@ -506,13 +520,27 @@ def facts_block(slug):
     for d in days:
         tm = d["timings"]
         rows.append((int(d["date"]["gregorian"]["day"]), {k: mins(tm[k][:5]) for k in KEYS}))
+    def _ext(vals):
+        lo = min(v for _, v in vals); hi = max(v for _, v in vals)
+        return (lo, [x for x, v in vals if v == lo]), (hi, [x for x, v in vals if v == hi])
+
+    def _span(days_):
+        ds = sorted(days_)
+        if len(ds) == 1:
+            return "يوم %d %s" % (ds[0], ARM[TODAY.month-1])
+        if ds == list(range(ds[0], ds[-1] + 1)):
+            return "من %d إلى %d %s" % (ds[0], ds[-1], ARM[TODAY.month-1])
+        return "في %s %s" % (" و".join(str(x) for x in ds), ARM[TODAY.month-1])
+
     dl = [(day, r["Maghrib"] - r["Sunrise"]) for day, r in rows]
-    lo_d, hi_d = min(dl, key=lambda x: x[1]), max(dl, key=lambda x: x[1])
     fa = [(day, r["Fajr"]) for day, r in rows]; mg = [(day, r["Maghrib"]) for day, r in rows]
-    fa_lo, fa_hi = min(fa, key=lambda x: x[1]), max(fa, key=lambda x: x[1])
-    mg_lo, mg_hi = min(mg, key=lambda x: x[1]), max(mg, key=lambda x: x[1])
-    bearing, compass = _qibla(c["lat"], c["lon"])
-    near = sorted((( _dist((c["lat"], c["lon"]), (m["lat"], m["lon"])), sl, m) for sl, m in META.items() if sl != slug))[:3]
+    (dl_lo, dl_lo_days), (dl_hi, dl_hi_days) = _ext(dl)
+    (fa_lo, fa_lo_days), (fa_hi, fa_hi_days) = _ext(fa)
+    (mg_lo, mg_lo_days), (mg_hi, mg_hi_days) = _ext(mg)
+    bearing, _compass = _qibla(c["lat"], c["lon"])
+    # only cities whose name and coordinates come from the official Umm al-Qura city list
+    near = sorted((( _dist((c["lat"], c["lon"]), (m["lat"], m["lon"])), sl, m) for sl, m in META.items()
+                   if sl != slug and PROV.get(sl, {}).get("tier") == "official"))[:3]
     t = DATA[slug]["t"]
     nrows = []
     for dist, sl, m in near:
@@ -527,10 +555,10 @@ def facts_block(slug):
         nrows.append('<tr><th scope="row">%s</th><td data-l="الفجر">%s</td><td data-l="المغرب">%s</td></tr>' % (_lnk, _w(df), _w(dm)))
     html = ('<!--FACTS:START--><section id="city-facts"><h2>حقائق مواقيت الصلاة في %s</h2>'
             '<ul class="facts">'
-            '<li><strong>اتجاه القبلة:</strong> %s درجة من الشمال، أي ناحية %s.</li>'
-            '<li><strong>طول النهار هذا الشهر:</strong> أطول نهار يوم %d %s (%s)، وأقصره يوم %d %s (%s).</li>'
-            '<li><strong>الفجر:</strong> أبكر أذان يوم %d %s الساعة %s، وآخره يوم %d %s الساعة %s.</li>'
-            '<li><strong>المغرب:</strong> أبكر أذان يوم %d %s الساعة %s، وآخره يوم %d %s الساعة %s.</li>'
+            '<li><strong>اتجاه القبلة:</strong> %s درجة من الشمال، %s.</li>'
+            '<li><strong>طول النهار هذا الشهر:</strong> أطول نهار %s (%s)، وأقصره %s (%s).</li>'
+            '<li><strong>الفجر:</strong> أبكر أذان %s الساعة %s، وآخره %s الساعة %s.</li>'
+            '<li><strong>المغرب:</strong> أبكر أذان %s الساعة %s، وآخره %s الساعة %s.</li>'
             '</ul>'
             '<h3>فرق المواقيت بين %s وأقرب المدن (اليوم %s)</h3>'
             '<div class="table-wrap"><table><caption>الفروق بين كل مدينة و%s اليوم حسب تقويم أم القرى</caption>'
@@ -538,12 +566,12 @@ def facts_block(slug):
             '<th scope="col">المغرب</th></tr></thead><tbody>%s</tbody></table></div>'
             '<p class="month-note">أرقام %s محسوبة من إحداثياتها (%.4f شمالًا، %.4f شرقًا) على تقويم أم القرى، والفروق مع المدن المجاورة بتتغيّر شوية على مدار السنة.</p>'
             '</section><!--FACTS:END-->') % (
-        n, ("%.1f" % bearing), compass,
-        hi_d[0], ARM[TODAY.month-1], _hm(hi_d[1]), lo_d[0], ARM[TODAY.month-1], _hm(lo_d[1]),
-        fa_lo[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(fa_lo[1], 60)),
-        fa_hi[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(fa_hi[1], 60)),
-        mg_lo[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(mg_lo[1], 60)),
-        mg_hi[0], ARM[TODAY.month-1], f12("%02d:%02d" % divmod(mg_hi[1], 60)),
+        n, ("%.1f" % bearing), _compass_plain(bearing),
+        _span(dl_hi_days), _hm(dl_hi), _span(dl_lo_days), _hm(dl_lo),
+        _span(fa_lo_days), f12("%02d:%02d" % divmod(fa_lo, 60)),
+        _span(fa_hi_days), f12("%02d:%02d" % divmod(fa_hi, 60)),
+        _span(mg_lo_days), f12("%02d:%02d" % divmod(mg_lo, 60)),
+        _span(mg_hi_days), f12("%02d:%02d" % divmod(mg_hi, 60)),
         n, greg, n, "".join(nrows), n, c["lat"], c["lon"])
     html = html.replace('</section><!--FACTS:END-->',
                         year_block(slug) + review_block() + '</section><!--FACTS:END-->')
