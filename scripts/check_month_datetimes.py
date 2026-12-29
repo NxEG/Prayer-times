@@ -49,6 +49,11 @@ def check(path):
     rows = re.findall(r"<tr[^>]*>(.*?)</tr>", sec, re.S)
     rows = [r for r in rows if "<time" in r]
     times = 0
+    if not rows:
+        # a table with no machine-readable row is the failure this file exists to
+        # catch; counting zero rows and calling it OK is how a guard lies.
+        return 0, 0, ["%s: the month table has no <time datetime> rows at all"
+                      % os.path.basename(path)]
     for r in rows:
         d = re.search(r'<th scope="row"><time datetime="(\d{4})-(\d{2})-(\d{2})">([^<]*)</time>', r)
         if not d:
