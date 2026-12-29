@@ -4,7 +4,7 @@ from unit import build
 S = {
  "css_extra": ".tight .card{padding:2.1mm 3.3mm;margin-bottom:2.1mm} .tight .dhikr{font-size:11.8pt;line-height:1.66} .tight .note p,.tight .note li{font-size:8.8pt;line-height:1.42} .tight .note h2{font-size:13.5pt;margin-bottom:1.8mm}",
  "date_published": "2026-12-19",
- "date_modified": '2026-12-28',
+ "date_modified": '2026-12-29',
  "slug": "adhkar-istighfar",
  "title": "أذكار الاستغفار PDF: عشر صيغ ثابتة بتخريجها",
  "desc": "ملف أذكار الاستغفار PDF: «أستغفر الله»، و«رب اغفر لي وتب علي»، و«اللهم اغفر لي ذنبي»، و«اغفر لي خطيئتي وجهلي»، وسيد الاستغفار، بنصها وتخريجها.",
