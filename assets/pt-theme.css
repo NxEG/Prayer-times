@@ -273,3 +273,13 @@ html:has(link[rel=canonical][href*="/blog/"]) main>article>img:first-of-type{wid
   html:has(link[rel=canonical][href*="/blog/"]) main>article .table-wrap table:has(thead th:nth-child(5)):not(:has(thead th:nth-child(7))) th,
   html:has(link[rel=canonical][href*="/blog/"]) main>article .table-wrap table:has(thead th:nth-child(5)):not(:has(thead th:nth-child(7))) td{padding-inline:6px;font-size:.88rem}
 }
+
+/* month table: a print button that removes itself from the printed sheet */
+.print-actions{margin:14px 0 0;text-align:center}
+.print-btn{font:inherit;font-weight:700;cursor:pointer;padding:10px 22px;border-radius:999px;border:1px solid var(--green,#1d6a4f);background:#fff;color:var(--green,#1d6a4f)}
+.print-btn:hover{background:var(--green,#1d6a4f);color:#fff}
+.print-btn:focus-visible{outline:3px solid var(--terra-d,#a4562f);outline-offset:2px}
+@media print{.print-actions{display:none!important}}
+/* the print button prints #month alone: every sibling of the section, and
+   everything beside <main>, is hidden only while the class is on */
+@media print{html.pt-print-month body>*:not(main){display:none!important}html.pt-print-month main>*:not(#month){display:none!important}html.pt-print-month #month{display:block!important;margin:0;padding:0}html.pt-print-month #month>h2{font-size:14pt;margin:0 0 6px}html.pt-print-month #month .table-wrap{box-shadow:none;border:0;overflow:visible}html.pt-print-month #month table{font-size:8.5pt}html.pt-print-month #month th,html.pt-print-month #month td{padding:1px 4px}html.pt-print-month #month thead th{background:#eee}@page{margin:8mm}}

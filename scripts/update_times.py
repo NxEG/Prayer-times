@@ -198,13 +198,37 @@ def today_rows(slug):
             out.append('<tr data-prayer="%s" data-name="%s" data-t="%sT%s:00+03:00"><th scope="row">%s</th>%s</tr>' % (k, AR[k], iso, t[k], label, cell))
     return "\n".join(out)
 
+def clock_minutes(text):
+    """Read f12()'s own output back to minutes. The guard that keeps <time datetime>
+    and the visible text from ever disagreeing: Google reads the attribute, the
+    visitor reads the text, and two different times on one row is worse than none."""
+    m = re.match(r"^(\d{1,2}):(\d{2}) (ص|م)$", text)
+    if not m:
+        raise SystemExit("month_rows: cannot read back %r" % text)
+    h, mi, half = int(m.group(1)), int(m.group(2)), m.group(3)
+    if h == 12:
+        h24 = 0 if half == "ص" else 12
+    else:
+        h24 = h + 12 if half == "م" else h
+    return h24 * 60 + mi
+
+
 def month_rows(slug):
     out = []
     for d in DATA[slug]["days"]:
-        day = int(d["date"]["gregorian"]["day"]); tm = d["timings"]
+        g = d["date"]["gregorian"]
+        day = int(g["day"]); tm = d["timings"]
+        iso = "%04d-%02d-%02d" % (int(g["year"]), int(g["month"]["number"]), day)
         cls = ' class="is-today"' if day == TODAY.day else ""
-        cells = "".join("<td>%s</td>" % f12(tm[k][:5]) for k in KEYS)
-        out.append("<tr%s><th scope=\"row\">%d %s</th>%s</tr>" % (cls, day, ARM[TODAY.month-1], cells))
+        cells = []
+        for k in KEYS:
+            raw, text = tm[k][:5], f12(tm[k][:5])
+            if clock_minutes(text) != mins(raw):
+                raise SystemExit("month_rows: %s %s %s text %r disagrees with %s"
+                                 % (slug, iso, k, text, raw))
+            cells.append('<td><time datetime="%s">%s</time></td>' % (raw, text))
+        out.append('<tr%s><th scope="row"><time datetime="%s">%d %s</time></th>%s</tr>'
+                   % (cls, iso, day, ARM[TODAY.month-1], "".join(cells)))
     return "\n".join(out)
 
 def swap(path, tag, new):
@@ -275,6 +299,25 @@ def faq_block(n, t):
     d3 = "<details><summary>كيف تُحسب مواقيت الصلاة في %s؟</summary><p>%s</p></details>" % (n, method_ans(n, t))
     return d1 + d2 + d3
 
+def stamp_asset_versions(path):
+    """Rewrite the ?v= on our own stylesheets to a hash of their bytes.
+
+    The literal in the head was a date, so it moved when nothing changed and stayed
+    put when the CSS did - which is how a print stylesheet can ship and never reach a
+    browser that already cached the old one.
+    """
+    s = open(path, encoding="utf-8").read()
+    out = s
+    for name in ("site.css", "pt-theme.css"):
+        f = os.path.join(ROOT, "assets", name)
+        if not os.path.exists(f):
+            continue
+        h = hashlib.sha256(open(f, "rb").read()).hexdigest()[:8]
+        out = re.sub(r'/assets/%s\?v=[^"]*' % re.escape(name), '/assets/%s?v=%s' % (name, h), out)
+    if out != s:
+        open(path, "w", encoding="utf-8").write(out)
+
+
 def refresh_head(path, desc=None):
     s = open(path, encoding="utf-8").read()
     if desc:
@@ -306,12 +349,16 @@ for slug, c in META.items():
              % (c["name"], c["name"], greg, today_rows(slug)))
     month = ('<section id="month"><h2>مواقيت الصلاة في %s لشهر %s %d</h2><div class="table-wrap"><table>'
              '<thead><tr><th scope="col">اليوم</th><th scope="col">الفجر</th><th scope="col">الشروق</th>'
-             '<th scope="col">الظهر</th><th scope="col">العصر</th><th scope="col">المغرب</th><th scope="col">العشاء</th></tr></thead><tbody>\n%s\n</tbody></table></div></section>'
+             '<th scope="col">الظهر</th><th scope="col">العصر</th><th scope="col">المغرب</th><th scope="col">العشاء</th></tr></thead><tbody>\n%s\n</tbody></table></div>'
+             '<p class="print-actions"><button type="button" class="print-btn" data-print="month">'
+             'طباعة جدول الشهر</button></p>'
+             '<script src="/assets/pt-print.js"></script></section>'
              % (c["name"], ARM[TODAY.month-1], TODAY.year, month_rows(slug)))
     ok1 = swap(p, "DAILY", daily); ok2 = swap(p, "MONTH", month); ok3 = swap(p, "FAQ", faq_block(c["name"], DATA[slug]["t"]))
     if ok1 and ok2:
         changed += 1
         refresh_head(p, city_desc(c["name"], DATA[slug]["t"]))
+        stamp_asset_versions(p)
         s = open(p, encoding="utf-8").read()
         s = re.sub(r'يؤذَّن للفجر في [^"<]*?ص، وتشرق الشمس الساعة [^"<]*?\.',
                    "يؤذَّن للفجر في %s اليوم %s الساعة %s، وتشرق الشمس الساعة %s." % (c["name"], greg, f12(DATA[slug]["t"]["Fajr"]), f12(DATA[slug]["t"]["Sunrise"])), s)
