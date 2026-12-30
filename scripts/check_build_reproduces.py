@@ -19,6 +19,7 @@ committed.
     python3 scripts/check_build_reproduces.py                # every unit
     python3 scripts/check_build_reproduces.py adhkar-musiba  # one unit
 """
+import difflib
 import os
 import re
 import shutil
@@ -89,6 +90,37 @@ def pdf_pages(path):
     return int(m.group(1)) if m else -1
 
 
+DIFF_LINES = 20
+
+
+def pdf_numbers(path):
+    if not os.path.exists(path):
+        return "missing"
+    return "%d pages, %d bytes" % (pdf_pages(path), os.path.getsize(path))
+
+
+def print_html_diff(published, built):
+    """Print the first DIFF_LINES lines of the real diff and how many lines differ.
+
+    A guard that says "not what the spec builds" and nothing else cannot be acted on:
+    on 30 Dec 2026 masjid-dua failed with three lines of output, and nothing in them
+    said whether the difference was a date, an injected link or a page count baked
+    into the page. The comparison already knows the answer; it has to say it.
+    """
+    a = open(published, encoding="utf-8", errors="replace").read().splitlines()
+    b = open(built, encoding="utf-8", errors="replace").read().splitlines()
+    d = list(difflib.unified_diff(a, b, "published", "built", lineterm="", n=1))
+    changed = sum(1 for l in d if (l[:1] in "+-") and not l.startswith(("+++", "---")))
+    print("  %d line(s) differ" % changed)
+    if not d:
+        print("  the bytes differ but no line differs (trailing newline or encoding)")
+        return
+    for l in d[:DIFF_LINES]:
+        print("  " + l)
+    if len(d) > DIFF_LINES:
+        print("  ... %d more diff line(s)" % (len(d) - DIFF_LINES))
+
+
 def check(slugs):
     tmp = tempfile.mkdtemp(prefix="prayer-build-")
     repo = os.path.join(tmp, "repo")
@@ -134,6 +166,11 @@ def check(slugs):
             continue
         if open(published, "rb").read() != open(built, "rb").read():
             bad.append((slug, "blog/%s.html is not what the spec builds" % slug))
+            print_html_diff(published, built)
+            pub_pdf0 = os.path.join(ROOT, "blog", "files", slug + ".pdf")
+            new_pdf0 = os.path.join(repo, "blog", "files", slug + ".pdf")
+            print("  pdf published: %s | built: %s"
+                  % (pdf_numbers(pub_pdf0), pdf_numbers(new_pdf0)))
             continue
         pub_pdf = os.path.join(ROOT, "blog", "files", slug + ".pdf")
         new_pdf = os.path.join(repo, "blog", "files", slug + ".pdf")
