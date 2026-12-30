@@ -2,7 +2,7 @@
 import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from unit import build
 S = {'date_published': '2026-12-14',
- "date_modified": '2026-12-28',
+ "date_modified": '2026-12-30',
  'slug': 'adhkar-taam-sharab',
  'title': 'أذكار الطعام والشراب PDF: التسمية قبل الأكل وأذكار ما بعد الفراغ بتخريجها',
  'desc': 'ملف PDF فيه عشرة نصوص: خمسة في التسمية قبل الأكل والشرب، وخمسة في الحمد بعد الفراغ منه، بنصها المشكول وتخريجها من البخاري ومسلم وأبي داود والنسائي، جاهز للطباعة على A4 وللقراءة على الجوال.',

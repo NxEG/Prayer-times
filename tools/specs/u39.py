@@ -2,7 +2,7 @@
 import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from unit import build
 S = {'date_published': '2026-12-24',
- "date_modified": '2026-12-28',
+ "date_modified": '2026-12-30',
  'slug': 'adhkar-nawm',
  'title': 'أذكار النوم PDF: ستة نصوص بما يُقال عند النوم',
  'desc': 'ملف PDF فيه ستة نصوص من أذكار النوم بنصها المشكول وتخريجها من البخاري ومسلم والترمذي، مع بيان أن الباب فيه غيرها، جاهز للطباعة على A4.',

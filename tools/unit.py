@@ -20,6 +20,50 @@ from zoneinfo import ZoneInfo as _ZI
 TODAY = _dt.datetime.now(_ZI('Asia/Riyadh')).date().isoformat()
 MONTH_AR = 'ديسمبر'
 
+# --- cover lines that quote the sheet's own text -------------------------------------------
+# The cover promises «النص عربي مشكول» on every download page. On 30 Dec 2026 a cover line
+# quoted Ala-Imran 147 with no vowel marks at all: the body was vocalised, the summary line on
+# the cover was typed by hand. So a cover line that opens with one of the sheet's own texts is
+# taken from that text instead of from the spec: the item text is copied from the source, so
+# the diacritics are the source's and nobody retypes scripture.
+_DIAC = re.compile(r"[\u064b-\u0652\u0670\u06d6-\u06ed]")
+_LETTERS = re.compile(r"[^\u0621-\u064a]+")
+
+
+def _norm_letters(t):
+    return _LETTERS.sub("", _DIAC.sub("", t))
+
+
+def _vocalised_prefix(line, items):
+    """The item text's own opening, cut where the cover line's letters end."""
+    n = _norm_letters(line)
+    if len(n) < 6:
+        return None
+    for text in items:
+        if not _norm_letters(text).startswith(n):
+            continue
+        seen, i = 0, 0
+        while i < len(text) and seen < len(n):
+            if not _DIAC.match(text[i]) and re.match(r"[\u0621-\u064a]", text[i]):
+                seen += 1
+            i += 1
+        while i < len(text) and _DIAC.match(text[i]):
+            i += 1                      # keep the vowel mark that sits on the last letter
+        return text[:i].rstrip(" ،.")
+    return None
+
+
+def _cover_lines(lines, items):
+    out = []
+    for line in lines:
+        if _DIAC.search(line):
+            out.append(line)
+            continue
+        pre = _vocalised_prefix(line, items)
+        out.append(pre if pre else line)
+    return out
+
+
 def _sections(s):
     secs = list(s.get('sections', []))
     ps = s.get('page_section')
@@ -86,7 +130,7 @@ def build(s):
     spec = {
       "slug": slug, "cover_title": s['cover_title'], "cover_sub": s['cover_sub'],
       "chips": s['chips'], "cover_meta": s['cover_meta'].replace('{date}', _AD),
-      "cover_list": s['cover_list'], "warn": s['warn'],
+      "cover_list": _cover_lines(s['cover_list'], [i.get("text", "") for i in s['items']]), "warn": s['warn'],
       "items": s['items'], "sections": _sections(s),
       "method_p": s['method_p'], "method_ul": _fd(s['method_ul']),
       # the PDF is often what ranks, so it has to point back at its own page

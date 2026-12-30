@@ -3,7 +3,7 @@ import os, sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from unit import build
 S = {
  "date_published": "2026-12-13",
- "date_modified": "2026-12-24",
+ "date_modified": "2026-12-30",
  "slug": "salah-adhkar",
  "title": "أذكار بعد الصلاة PDF: ثمانية نصوص ثابتة بتخريجها",
  "desc": "ملف أذكار بعد الصلاة PDF: الاستغفار و«اللهم أنت السلام»، و«لا إله إلا الله وحده لا شريك له» بصيغتيه، وآية الكرسي، والمعوذات، والتسبيح، و«رب قني عذابك»، بنصها وتخريجها.",
