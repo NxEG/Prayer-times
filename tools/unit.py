@@ -206,7 +206,6 @@ def build(s):
       # the PDF is often what ranks, so it has to point back at its own page
       "src_box": s['src_box'] + '<br>صفحة الملف: prayertimessaudi.com/blog/%s.html' % slug,
       "tight": True,
-      "vocalised": _band(s) == "full",
       "tashkeel_band": _band(s),
     }
     if s.get("css_extra"): spec["css_extra"] = s["css_extra"]
