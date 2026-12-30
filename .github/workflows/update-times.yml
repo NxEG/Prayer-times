@@ -50,6 +50,11 @@ jobs:
           python scripts/build_sunrise.py
           python scripts/build_ics.py
           python scripts/build_monthly_pdf.py
+        env:
+          # The check below must run under the same clock as this build. A guard that
+          # compares two things computed under different clocks is measuring the clocks,
+          # not the pages.
+          TZ: Asia/Riyadh
       # articles.xml was hand-maintained, so an article could go live and never enter
       # the sitemap. This derives the blog entries from the files themselves.
       - name: Add any new blog page to articles.xml
@@ -167,6 +172,8 @@ jobs:
           sudo apt-get install -y -qq poppler-utils fonts-noto-core >/dev/null 2>&1 || true
           python3 -m pip install --quiet pillow
           python3 scripts/check_build_reproduces.py
+        env:
+          TZ: Asia/Riyadh
       # The structured-data cron fires, but hours late: on 24 Dec 2026 the crons set at
       # 03:17-03:58 UTC produced runs at 10:36Z, 10:48Z and 11:09Z. So it cannot be the
       # guard's only clock - and on yes999-coupons none of its 46 runs between 22 and
