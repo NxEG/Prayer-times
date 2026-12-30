@@ -14,6 +14,7 @@ from unit import build
 S = {'date_published': '2026-12-16',
  'date_modified': '2026-12-30',
  'slug': 'adhkar-marid',
+ 'vocalised': False,  # source has no vowel marks: the page must not promise «مشكول»
  'pdf_title': 'أذكار المريض — مواقيت الصلاة',
  'title': 'أذكار المريض وزيارة المريض PDF: ثلاث جمل ثابتة',
  'desc': 'ملف أذكار المريض PDF: النفث بالمعوذات عند الوجع، ودعاء الوجع الذي يُقال سبع مرات، وما يقال عند زيارة المريض، بنصوصها المشكولة وتخريجها.',

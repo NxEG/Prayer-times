@@ -103,3 +103,35 @@ texts with no diacritics at all**. A cover line cut from an unvocalised text sta
 so these sheets claim «النص عربي مشكول» while neither the body nor the cover carries tashkeel.
 Fixing them means re-copying those texts from the source with their vowel marks — a content
 fix, not a formatting one — and it is the next thing to do on this list.
+
+## Result, 30 Dec 2026 (end of day)
+
+`python3 scripts/check_cover_tashkeel.py` now prints:
+
+```
+cover lines checked: 178 | quotations: 90 | quotations without tashkeel: 29
+units that declare their sheet is not vocalised: 13 — their pages drop the promise
+```
+
+Zero undeclared bare quotations, so the CI step is a blocking gate (no `continue-on-error`).
+
+The 29 remaining bare lines sit in 13 units whose source page carries no vowel marks at all.
+For those, the honest fix was not to add tashkeel but to stop the page claiming it: each spec
+declares `vocalised: False` and `tools/unit.py` prints «النص عربي» without «مشكول».
+
+Units that declare it (all 13 verified against their built page):
+adhkar-marid · adhkar-rad-barq · adua-ayn-hasad · adua-dhurriyya · adua-hawaij · adua-ilm ·
+adua-matar · adua-mayyit · adua-qada-dayn · adua-shifa · adua-thabat-iman · dua-suq ·
+salah-adhkar
+
+Source diacritic ratio (diacritics per Arabic letter) in `tools/sources/` for those units:
+0.01–0.20, i.e. none of them is a vocalised text. `adua-mayyit` is the one unit where a
+vocalised source exists for part of it (dorar.net/azkar/adhkar/468 renders the first du'a with
+its takhrij); the other four du'as in that sheet would have to come from elsewhere.
+
+### Limits of this guard
+
+* It judges the cover, not the body. A body line that lost its tashkeel still passes.
+* For a declared unit it trusts the declaration that the source is unvocalised; it verifies
+  only that the page dropped the promise. A unit wrongly declared silent would pass quietly.
+* A unit with no built page fails, so the guard must run after a build (CI builds first).

@@ -27,8 +27,9 @@ def cut(start, end):
 
 
 S = {'date_published': '2026-12-29',
- 'date_modified': '2026-12-29',
+ 'date_modified': '2026-12-30',
  'slug': 'adhkar-rad-barq',
+ 'vocalised': False,  # source has no vowel marks: the page must not promise «مشكول»
  'pdf_title': 'أذكار الرعد والبرق — مواقيت الصلاة',
  'title': 'أذكار الرعد والبرق PDF: ثلاثة نصوص بتخريجها',
  'desc': 'ملف PDF فيه ما يقال عند سماع الرعد والصواعق: «اللهم لا تقتلنا بغضبك» عند الترمذي، و«إذا سمعتم الرعد فسبحوا»، و«سبحان من يسبح الرعد بحمده»، بنصوصها وتخريجها كما في المصدر، جاهز للطباعة على A4.',

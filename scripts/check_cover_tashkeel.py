@@ -100,22 +100,48 @@ def main():
               "nothing is not a pass (wrong working directory, or the covers were not built)"
               % (checked, quotes))
         return 1
-    if bad and not show:
-        for slug, line, _ in bad[:12]:
-            print("%s %s: %s" % ("FAIL" if strict else "BARE", slug, line))
-        if len(bad) > 12:
-            print("... and %d more (run with --list)" % (len(bad) - 12))
-    if bad:
-        if strict:
-            print("FAIL: %d quotation(s) on covers carry no tashkeel, under pages that promise "
-                  "«النص عربي مشكول»" % len(bad))
-            return 1
-        print("WARN: %d quotation(s) on covers still carry no tashkeel. This step reports and "
-              "warns on purpose; it becomes a blocking gate when the count reaches zero "
-              "(TODO in .github/workflows/published-urls.yml). Run with --strict to fail on it."
-              % len(bad))
-        return 0
-    return 0
+    # A sheet whose source has no vowel marks may say so on its own page. The claim and the
+    # file have to agree, and both halves are read from what was actually produced: the
+    # declaration from the spec that built the page, the promise from the built HTML. A unit
+    # that declares «vocalised: false» may carry bare lines only once its page drops
+    # «النص عربي مشكول»; a unit that keeps the promise must carry no bare quotation.
+    bare_units = {slug for slug, _, _ in bad}
+    declared = {slug for slug, d in units() if d.get("vocalised") is False}
+    rc, msg = verdict(bare_units, declared, page_text)
+    if show:
+        for slug in sorted(declared):
+            print("%-28s declares vocalised: false" % slug)
+    print(msg)
+    return rc
+
+
+def page_text(slug):
+    """The served page, or None when it was not built — a missing page is not a pass."""
+    p = os.path.join(ROOT, "blog", slug + ".html")
+    try:
+        return open(p, encoding="utf-8").read()
+    except FileNotFoundError:
+        return None
+
+
+def verdict(bare_units, declared, read_page):
+    """(exit code, message). read_page(slug) -> built HTML, or None when it is missing."""
+    liars = sorted(set(bare_units) - set(declared))
+    if liars:
+        return 1, ("FAIL: %d unit(s) carry bare quotations while their page still promises "
+                   "«النص عربي مشكول»: %s" % (len(liars), ", ".join(liars)))
+    stale = []
+    for slug in sorted(declared):
+        html = read_page(slug)
+        if html is None:
+            stale.append("%s (page not built)" % slug)
+        elif "النص عربي مشكول" in html:
+            stale.append("%s (page still promises)" % slug)
+    if stale:
+        return 1, ("FAIL: %d unit(s) declare vocalised: false but their built page still "
+                   "promises «النص عربي مشكول»: %s" % (len(stale), ", ".join(stale)))
+    return 0, ("units that declare their sheet is not vocalised: %d — their pages drop the "
+               "promise" % len(declared))
 
 
 SELF_TEST = [
@@ -128,8 +154,22 @@ SELF_TEST = [
 ]
 
 
+SELF_TEST_VERDICT = [
+    # (bare units, declared units, page bodies, expected exit code)
+    ({"a"}, {"a"}, {"a": "النص عربي · بلا تسجيل"}, 0),          # declared, page dropped it: pass
+    ({"a"}, {"a"}, {"a": "النص عربي مشكول"}, 1),                # declared, page still promises: fail
+    ({"a"}, set(), {"a": "النص عربي مشكول"}, 1),                # not declared, bare: fail
+    ({"a"}, {"a"}, {}, 1),                                       # declared, page not built: fail
+]
+
+
 def self_test():
     bad = 0
+    for bare, declared, pages, want in SELF_TEST_VERDICT:
+        rc, msg = verdict(bare, declared, lambda s: pages.get(s))
+        ok = rc == want
+        print("%-5s verdict bare=%s declared=%s -> rc=%d (want %d)" % ("ok" if ok else "WRONG", sorted(bare), sorted(declared), rc, want))
+        bad += 0 if ok else 1
     for line, item, is_quote, has_tashkeel in SELF_TEST:
         q = classify(line, [item]) is not None
         d = bool(DIAC.search(line))
