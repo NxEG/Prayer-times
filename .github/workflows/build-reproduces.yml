@@ -25,6 +25,7 @@ on:
       - 'blog/**'
       - 'scripts/check_build_reproduces.py'
       - '.github/workflows/build-reproduces.yml'
+  pull_request:
   schedule:
     - cron: '17 23 * * *'   # nightly, after the times job, so the day's edits are covered
   workflow_dispatch:
@@ -32,6 +33,10 @@ on:
 jobs:
   rebuild:
     runs-on: ubuntu-latest
+    env:
+      # The build and the check must run under the same clock: a guard that compares two
+      # trees computed under two clocks measures the clocks. Same value as the times job.
+      TZ: Asia/Riyadh
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

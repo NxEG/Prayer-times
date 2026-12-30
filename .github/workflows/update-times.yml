@@ -161,19 +161,11 @@ jobs:
           git push
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      # The build check runs AFTER the times are pushed, never before. A red page must not
-      # stop a prayer-time update: the times are the most exact thing on this site, and a
-      # stale time is a worse failure than a page whose source drifted. What this step buys
-      # is speed - the job runs on a schedule, so drift is named on the next run instead of
-      # waiting for the alarm.
-      - name: Build drift check, after the times are pushed (never blocks them)
-        if: always()
-        run: |
-          sudo apt-get install -y -qq poppler-utils fonts-noto-core >/dev/null 2>&1 || true
-          python3 -m pip install --quiet pillow
-          python3 scripts/check_build_reproduces.py
-        env:
-          TZ: Asia/Riyadh
+      # The build check left this job on 31 Dec 2026 and lives in build-reproduces.yml,
+      # on push and pull_request. It rebuilt all 51 units every night - poppler, the Noto
+      # fonts, +2.5 minutes and a run in the queue - to ask a question that does not
+      # change overnight: the builder and the units change when someone pushes, not when
+      # the sun rises. The times job stays a times job.
       # The structured-data cron fires, but hours late: on 24 Dec 2026 the crons set at
       # 03:17-03:58 UTC produced runs at 10:36Z, 10:48Z and 11:09Z. So it cannot be the
       # guard's only clock - and on yes999-coupons none of its 46 runs between 22 and
@@ -182,6 +174,7 @@ jobs:
       # four different minutes (17/31/47/58) so one bad queue moment costs one site
       # instead of all four.
       - name: Dispatch the structured-data check on all four sites
+        if: always()
         env:
           TOKEN: ${{ secrets.CROSS_REPO_TOKEN }}
         run: |
