@@ -87,3 +87,18 @@ becomes a label that names the subject.
 - `sujud-adhkar` — سبحانك اللهم ربنا وبحمدك
 - `sujud-adhkar` — اللهم لك سجدت
 - `sujud-adhkar` — سبحان ذي الجبروت
+
+## Progress — 30 Dec 2026
+
+The builder (`tools/unit.py`) now cuts a cover line that opens with one of the sheet's own texts
+out of that text, so the diacritics come from the source and nobody retypes scripture. Two
+batches rebuilt: **73 → 41 quotations without tashkeel**. Page bodies were compared before and
+after: identical apart from the stated file size, which follows the file.
+
+## The part the builder cannot fix
+
+`adhkar-rad-barq`, `adua-hawaij`, `adua-matar` (and any unit in the same state) carry **item
+texts with no diacritics at all**. A cover line cut from an unvocalised text stays unvocalised,
+so these sheets claim «النص عربي مشكول» while neither the body nor the cover carries tashkeel.
+Fixing them means re-copying those texts from the source with their vowel marks — a content
+fix, not a formatting one — and it is the next thing to do on this list.
