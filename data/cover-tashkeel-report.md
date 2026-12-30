@@ -119,15 +119,28 @@ The 29 remaining bare lines sit in 13 units whose source page carries no vowel m
 For those, the honest fix was not to add tashkeel but to stop the page claiming it: each spec
 declares `vocalised: False` and `tools/unit.py` prints «النص عربي» without «مشكول».
 
-Units that declare it (all 13 verified against their built page):
+Units that declare it (all 12 verified against their built page):
 adhkar-marid · adhkar-rad-barq · adua-ayn-hasad · adua-dhurriyya · adua-hawaij · adua-ilm ·
-adua-matar · adua-mayyit · adua-qada-dayn · adua-shifa · adua-thabat-iman · dua-suq ·
-salah-adhkar
+adua-matar · adua-qada-dayn · adua-shifa · adua-thabat-iman · dua-suq · salah-adhkar
 
-Source diacritic ratio (diacritics per Arabic letter) in `tools/sources/` for those units:
-0.01–0.20, i.e. none of them is a vocalised text. `adua-mayyit` is the one unit where a
-vocalised source exists for part of it (dorar.net/azkar/adhkar/468 renders the first du'a with
-its takhrij); the other four du'as in that sheet would have to come from elsewhere.
+### adua-mayyit — re-sourced, 30 Dec 2026
+
+The one unit where a vocalised source existed was rebuilt from it, so the promise is back
+on that page and the declaration is gone.
+
+* Source: `https://dorar.net/azkar/adhkar/468` — «ثانيًا: ما يُدعى به للميت في صلاة
+  الجنازة» من الجامع الصحيح في الأذكار والأدعية. Text and takhrij taken from that page,
+  copied by `tools/specs/u40.py` at build time from `tools/sources/dorar-468-mayyit.txt`.
+* Diacritics per letter in the copied text: 0.44–0.66 (the twelve declared units sit at
+  0.01–0.20, which is why they are declared).
+* The sheet went from five du'as to four, because the Durar page carries four: the du'a of
+  'Awf ibn Malik (Muslim 963), of Wathila ibn al-Asqa' (Abu Dawud 3202), of Abu Hurayra
+  (Malik 2/319, mawquf), and of Ibn 'Umar (al-Jahdami 92). The fifth text the old sheet
+  carried — «اللهم اغفر لحينا وميتنا» — is described on that page as one of the well-known
+  weak du'as of the funeral prayer, with its chains listed; it was left out and the page's
+  note is quoted in the sheet rather than a ruling of our own.
+* Bracketed scholarly notes inside two of the du'as were dropped (they are not part of the
+  wording); nothing else was changed, and no tashkeel was added by hand.
 
 ### Limits of this guard
 
