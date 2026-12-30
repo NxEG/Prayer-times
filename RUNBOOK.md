@@ -40,7 +40,32 @@
 
 `scripts/check_cover_tashkeel.py` بيقرا **`data/specs/<slug>.json`** — النسخة اللي `tools/unit.py` بيكتبها من نفس الـspec اللي بيرسم منه الـPDF. `tools/work/` **مش متتبَّع** (فى `.gitignore`)، فحارس بيقرا منه على كلون نضيف بيشوف **صفر ملف**؛ وقبل ٣٠ ديسمبر كان بينجح على الصفر، وبعده بقى يفشل عليه («a guard that measures nothing is not a pass»).
 
-**والخطوة دلوقتى report-and-warn مش بوابة:** `continue-on-error: true` فى `published-urls.yml`، وبتطبع عددها كل run. بقت بوابة لما العدد يوصل **صفر** — الـTODO مكتوب فى الـworkflow نفسه، والـbacklog فى `data/cover-tashkeel-report.md`.
+**والخطوة بوابة حاجزة** (اتشال `continue-on-error` فى نفس الدفعة اللى وصلت بيها البوابة): بتمنع **الوعد الكاذب** — صفحة بتقول «النص عربي مشكول» وملفها مش مشكول. المقياس بقى **«الوعد مطابق للملف»**، مش «كل الأغلفة مشكولة»:
+
+| الحالة | اللي الصفحة بتقوله | الحارس |
+|---|---|---|
+| `full` (≥ ٠٫٤٠ تشكيل لكل حرف) | «النص عربي مشكول» | لازم الغلاف يبقى مشكول |
+| `partial` (بين ٠ و٠٫٤٠) | «النص عربي بتشكيل جزئي كما في المصدر» | بيقبل التشكيل الناقص المعلن |
+| `none` (`vocalised: False`) | «النص عربي» | بيقبل الغلاف العريان، بس ممنوع الصفحة توعد |
+
+**والـ`partial`/`none` طابور شغل، مش حالة مقبولة:** الرقم لازم يوصل صفر لأن دعاءً بلا تشكيل بيتقرا غلط. الحارس بيطبع العدد والأسماء كل run؛ الـbacklog فى `data/cover-tashkeel-report.md`.
+
+**إجراء دورى — إثبات إن البوابة بتمنع (مش واقعة، يتعمل مع أى تغيير على الحارس):**
+
+```bash
+git clone --depth 1 https://github.com/NxEG/Prayer-times /tmp/gate && cd /tmp/gate
+cp data/specs/adhkar-musiba.json /tmp/keep.json
+python3 - <<'EOF'
+import json; p='data/specs/adhkar-musiba.json'; d=json.load(open(p,encoding='utf-8'))
+d.pop('vocalised',None); d['cover_list']=["إنا لله وإنا إليه راجعون"]          # band full + bare cover
+json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False)
+EOF
+python3 scripts/check_cover_tashkeel.py   # لازم EXIT 1 ويسمّى adhkar-musiba
+cp /tmp/keep.json data/specs/adhkar-musiba.json
+python3 scripts/check_cover_tashkeel.py   # لازم EXIT 0
+```
+
+حارس مش بيتفشّل على عيب حقيقى = ديكور. الحالة دى بتتأكد كل مرة يتغيّر فيها الحارس أو شرط البوابة.
 
 ## ٥) اللي بيدوّر اليوم فعلاً: `workflow_dispatch` هو الأساسي، والكرون احتياطي
 
