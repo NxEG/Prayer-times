@@ -3,7 +3,7 @@ import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.pat
 from unit import build
 S = {
  "date_published": "2026-12-17",
- "date_modified": '2026-12-29',
+ "date_modified": '2026-12-30',
  "inpage_links": [("/blog/dua-suq.html", "دعاء دخول السوق PDF")],
  "slug": "adhkar-safar",
  "title": "أذكار السفر PDF: الوداع والنزول والرجوع",

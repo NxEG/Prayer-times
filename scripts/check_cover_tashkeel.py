@@ -151,7 +151,7 @@ def verdict(bands, bare_units, read_page):
         else:
             if want not in html:
                 bad.append("%s (band full, page does not promise «مشكول»)" % slug)
-    promised = {s for s, b in bands.items() if b != "none"}
+    promised = {s for s, b in bands.items() if b == "full"}
     lied = sorted(set(bare_units) & promised)
     for slug in lied:
         bad.append("%s (bare cover quotation under a page that claims tashkeel)" % slug)

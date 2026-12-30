@@ -55,36 +55,71 @@ def tashkeel_ratio(items):
     return (diac / letters) if letters else 0.0
 
 
-def _band(s):
-    """The band is measured from the texts. A spec cannot declare one that its text lacks.
-
-    full    >= 0.40 diacritics per letter
-    partial  >= 0.05 and < 0.40   (below 0.05 the marks are incidental: a bare text with a
-                                   stray shadda here and there is not «مشكول»)
-    none    < 0.05
-    """
-    r = tashkeel_ratio(s["items"])
+def item_band(text):
+    """One text's band, from its own diacritics per Arabic letter."""
+    diac = len(_DIACRE.findall(text))
+    letters = len(_ARRE.findall(text))
+    r = (diac / letters) if letters else 0.0
     if r >= 0.40:
         return "full"
     return "partial" if r >= 0.05 else "none"
 
 
+def _band(s):
+    """The sheet's band is the WEAKEST text in it, never the average.
+
+    full    every text >= 0.40 diacritics per letter
+    partial every text > 0.05 and at least one below 0.40
+    none    at least one text carries no marks at all
+
+    Decision of 30 Dec 2026: an average lets one bare text hide behind two vocalised ones on
+    the same sheet, and the reader reads the bare line, not the average.
+    """
+    order = {"none": 0, "partial": 1, "full": 2}
+    bands = [item_band(i.get("text", "")) for i in s["items"]] or ["none"]
+    return min(bands, key=lambda b: order[b])
+
+
 def _vocalised_prefix(line, items):
-    """The item text's own opening, cut where the cover line's letters end."""
+    """The source's own characters for this cover line, taken from the item text.
+
+    A cover line is the opening of one of the unit's texts, or a phrase from inside one
+    («من كل شيطان وهامة» continues «أعيذك بكلمات الله التامة»). Either way the letters are
+    matched against the item text and the characters returned are the item's own — the
+    tashkeel is the source's, never typed here. A parenthetical note inside the text
+    («بِاسْمِ اللهِ (ثلاثًا)، أَعُوذُ…») is skipped while matching and left out of the span,
+    because the cover quotes the du'a, not the repetition note.
+    """
     n = _norm_letters(line)
     if len(n) < 6:
         return None
     for text in items:
-        if not _norm_letters(text).startswith(n):
+        hay, pos = [], []
+        depth = 0
+        for i, ch in enumerate(text):
+            if ch in "(﴿【[":
+                depth += 1
+                continue
+            if ch in ")﴾】]":
+                depth = max(0, depth - 1)
+                continue
+            if depth or _DIAC.match(ch):
+                continue
+            if re.match(r"[\u0621-\u064a]", ch):
+                hay.append(ch)
+                pos.append(i)
+        start = "".join(hay).find(n)
+        if start < 0:
             continue
-        seen, i = 0, 0
-        while i < len(text) and seen < len(n):
-            if not _DIAC.match(text[i]) and re.match(r"[\u0621-\u064a]", text[i]):
-                seen += 1
-            i += 1
-        while i < len(text) and _DIAC.match(text[i]):
-            i += 1                      # keep the vowel mark that sits on the last letter
-        return text[:i].rstrip(" ،.")
+        i = pos[start]
+        end = pos[start + len(n) - 1] + 1
+        while end < len(text) and _DIAC.match(text[end]):
+            end += 1                    # keep the vowel mark that sits on the last letter
+        span = text[i:end]
+        # drop any parenthetical that fell inside the span
+        span = re.sub(r"\([^)]*\)", "", span)
+        span = re.sub(r"\s+", " ", span).strip(" ،")
+        return span
     return None
 
 

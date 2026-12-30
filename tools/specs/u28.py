@@ -3,7 +3,7 @@ import os, sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspa
 from unit import build
 S = {
  "date_published": "2026-12-10",
- "date_modified": "2026-12-29",
+ "date_modified": '2026-12-30',
  "inpage_links": [("/blog/salah-adhkar.html", "أذكار بعد الصلاة PDF"), ("/blog/adhkar-bayt-dukhul-khuruj.html", "أذكار البيت PDF"), ("/blog/adhkar-itas.html", "أذكار العطاس PDF"), ("/blog/adua-rizq.html", "أدعية الرزق PDF")],
  "slug": "athkar-sabah-masaa",
  "title": "أذكار الصباح والمساء PDF: تحميل الملف جاهزًا للطباعة",

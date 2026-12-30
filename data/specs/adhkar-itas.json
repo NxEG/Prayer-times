@@ -9,7 +9,7 @@
  "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ النشر: 16 ديسمبر 2026",
  "cover_list": [
   "الحَمدُ للهِ",
-  "الحمد لله رب العالمين",
+  "الحَمدُ للهِ رَبِّ العالَمينَ",
   "ما يقول العاطس وما يرد عليه",
   "زيادة «على كل حال»"
  ],
@@ -67,6 +67,6 @@
  ],
  "src_box": "للنسخة الإلكترونية من المواقيت في مدينتك: prayertimessaudi.com<br>هذه الورقة قابلة للطباعة والتوزيع بلا تعديل.<br>صفحة الملف: prayertimessaudi.com/blog/adhkar-itas.html",
  "tight": true,
- "vocalised": true,
- "tashkeel_band": "full"
+ "vocalised": false,
+ "tashkeel_band": "partial"
 }

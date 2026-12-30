@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from unit import build
 
 S = {'date_published': '2026-12-14',
- 'date_modified': '2026-12-29',
+ 'date_modified': '2026-12-30',
  'slug': 'adhkar-wudu-adhan',
  'pdf_title': 'أذكار الوضوء والأذان — مواقيت الصلاة',
  'title': 'أذكار الوضوء والأذان PDF: من الوضوء إلى إقامة الصلاة',

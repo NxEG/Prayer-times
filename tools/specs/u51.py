@@ -44,7 +44,6 @@ assert _bare(_V286) == _bare(_q['text_imlaei']), 'V286 does not match the mushaf
 S = {'date_published': '2026-12-28',
  'date_modified': '2026-12-30',
  'slug': 'adua-ayn-hasad',
- 'vocalised': False,  # source has no vowel marks: the page must not promise «مشكول»
  'title': 'أدعية العين والحسد PDF: الدعاء المأثور وما يُقرأ',
  'desc': 'ملف PDF فيه الدعاء المأثور في العين والحسد، وخواتم سورة البقرة، وما ذكره المصدر من السور التي تُقرأ في الرقية، جاهز للطباعة على A4.',
  'alt': 'غلاف صفحة تحميل أدعية العين والحسد PDF: عنوان الصفحة على خلفية كريمية بنقش نجمة إسلامي، وعلى اليسار قوس أزرق داكن فيه ورقة ملف وزر تحميل ذهبي',

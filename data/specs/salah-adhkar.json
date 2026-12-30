@@ -9,7 +9,7 @@
  "cover_meta": "النصوص منقولة بألفاظها من مصادرها<br>تاريخ النشر: 13 ديسمبر 2026",
  "cover_list": [
   "أستغفِرُ اللهَ",
-  "اللهم أنت السلام",
+  "اللَّهُمَّ أنتَ السَّلامُ",
   "لا إلَهَ إلَّا اللهُ وحدَه",
   "آية الكرسي",
   "التسبيح دبر كل صلاة"
@@ -92,6 +92,6 @@
  ],
  "src_box": "للنسخة الإلكترونية من المواقيت في مدينتك: prayertimessaudi.com<br>هذه الورقة قابلة للطباعة والتوزيع بلا تعديل.<br>صفحة الملف: prayertimessaudi.com/blog/salah-adhkar.html",
  "tight": true,
- "vocalised": true,
- "tashkeel_band": "full"
+ "vocalised": false,
+ "tashkeel_band": "none"
 }

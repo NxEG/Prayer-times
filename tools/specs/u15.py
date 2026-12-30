@@ -3,7 +3,7 @@ import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.pat
 from unit import build
 S = {
  "date_published": "2026-12-18",
- "date_modified": '2026-12-28',
+ "date_modified": '2026-12-30',
  "css_extra": ".tight .card{padding:2.2mm 3.4mm;margin-bottom:2.2mm} .tight .dhikr{font-size:12.2pt;line-height:1.72} .tight .note p,.tight .note li{font-size:9pt;line-height:1.45} .tight .note h2{font-size:14pt;margin-bottom:2mm}",
  "slug": "adhkar-majlis",
  "title": "أذكار المجلس PDF: السلام والذكر وكفارة الجلوس",
