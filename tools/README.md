@@ -6,6 +6,12 @@ Everything needed to rebuild a Prayer PDF unit and its page, kept outside /tmp s
 - `unit.py` — generic PDF-unit builder: `build(S)` writes the PDF, cover jpg, thumb webp, the download page, the blog card, the articles.xml entry and the in-link. Set `TODAY` at the top to the publish date before a run.
 - `specs/u*.py` — one spec per unit (`u13` marriage adhkar … `u18` qunut). Each file holds the page text, items with their takhrij, FAQ, sources and links, then calls `build(S)`.
 - `pagegen.py` — `add_card`, `add_xml`, `add_inlink`. A card for an existing slug is refreshed in place, never duplicated.
+- `secret_scan.sh` — pre-push secret scan: credential patterns over every tracked file, plus the repo's own
+  remote token searched across the tree and all history. `pray_push.sh` runs it; the local hook is
+  `.githooks/pre-push` (`git config core.hooksPath .githooks`, once per clone). **A green scan from a fresh
+  clone is not proof that the token is absent** — the value pass is skipped when the remote URL carries no
+  token, and it now says so loudly. **The scan reads itself:** a credential shape written into a comment or a
+  test is a hit, so assemble fixtures at runtime. Held by `tests/secret_scan_cases.py` (9 cases).
 - `pray_push.sh` — pre-push guard: refuses cities.xml/ramadan-1448.xml changes, allows only blog.html's lastmod to move in sitemap.xml, refuses URL loss in articles.xml, runs `scripts/check_sitemaps.py`. Run it with `PRAYER_REPO=/path/to/prayer`.
 - `price_check.py` — pre-publish gate for price tables (not used by Prayer; used by SeoCraft).
 - `covers/` — cover generators (`gen.py`, `mk.py`) (`gen.py` is the shared one; `gen9.py`–`gen11.py` add SeoCraft illustrations, `mk.py` renders a Prayer cover from a spec).
