@@ -1,0 +1,89 @@
+# Cover lines that quote a text and carry no tashkeel — 30 Dec 2026
+
+`python3 scripts/check_cover_tashkeel.py` reads every built cover, classifies a line as a
+quotation when its letters are the opening of one of the unit's own item texts, and fails
+when such a line carries no diacritics while the download page promises «النص عربي مشكول».
+
+Measured on the build of 30 Dec 2026: **86 quotations on covers, 73 of them without
+tashkeel**. Labels («آية الكرسي»، «خاتمة البقرة 286») are not quotations and are allowed
+bare — the exception is the line's own identity, not a list someone maintains.
+
+The fix is to take the cover line from the item text it summarises, which is itself copied
+from the source, so the diacritics are the source's. Where a line is not worth quoting, it
+becomes a label that names the subject.
+
+## The 73 lines
+
+- `adhkar-istighfar` — رب اغفر لي وتب علي
+- `adhkar-istighfar` — اللهم اغفر لي ذنبي
+- `adhkar-istighfar` — اللهم اغفر لي خطيئتي وجهلي
+- `adhkar-itas` — الحمد لله
+- `adhkar-khala` — اللهم إني أعوذ بك من الخبث والخبائث
+- `adhkar-khala` — غفرانك
+- `adhkar-majlis` — ذكر الله والصلاة على النبي
+- `adhkar-marid` — لا بأس، طهور إن شاء الله
+- `adhkar-nawm-istiyqaz` — سبحانك اللهم ربي، بك وضعت جنبي
+- `adhkar-nawm-istiyqaz` — اللهم باسمك أموت وأحيا
+- `adhkar-nawm` — باسمك اللهم أموت وأحيا
+- `adhkar-nawm` — اللهم قني عذابك
+- `adhkar-nawm` — الحمد لله الذي أطعمنا
+- `adhkar-rad-barq` — اللهم لا تقتلنا بغضبك
+- `adhkar-rad-barq` — إذا سمعتم الرعد فسبحوا
+- `adhkar-rad-barq` — سبحان من يسبح الرعد بحمده
+- `adhkar-siyam` — ذهب الظمأ وابتلت العروق
+- `adhkar-taam-sharab` — اللهم أطعمت وأسقيت
+- `adhkar-wudu-adhan` — سبحانك اللهم وبحمدك، أشهد أن لا إله إلا أنت
+- `adhkar-wudu-adhan` — اللهم رب هذه الدعوة التامة، والصلاة القائمة
+- `adua-ayn-hasad` — أعيذك بكلمات الله التامة
+- `adua-dhurriyya` — لا إله إلا أنت سبحانك
+- `adua-hawaij` — لا إله إلا أنت سبحانك
+- `adua-hawaij` — اللهم إني أسألك بأن لك الحمد
+- `adua-hawaij` — لا إله إلا الله الحليم الكريم
+- `adua-ilm` — اللهم انفعنا بما علمتنا
+- `adua-ilm` — اللهم ذكرني ما نسيت
+- `adua-matar` — اللهم صيبا نافعا
+- `adua-matar` — مطرنا بفضل الله ورحمته
+- `adua-matar` — اللهم حوالينا ولا علينا
+- `adua-mayyit` — اللهم إن فلان بن فلان في ذمتك
+- `adua-mayyit` — اللهم اغفر له وارحمه واعف عنه
+- `adua-mayyit` — اللهم اغفر لحينا وميتنا
+- `adua-mayyit` — اللهم أنت ربها وأنت خلقتها
+- `adua-mayyit` — اللهم إنه عبدك وابن عبدك
+- `adua-qada-dayn` — اللهم اكفني بحلالك عن حرامك
+- `adua-qada-dayn` — اللهم رب السماوات السبع
+- `adua-qada-dayn` — اللهم مالك الملك
+- `adua-qada-dayn` — اللهم إني أعوذ بك من الهم والحزن
+- `adua-rizq` — اللهم أصلح لي ديني ووسع علي في ذاتي
+- `adua-rizq` — اللهم اغفر لي واهدني وارزقني
+- `adua-shifa` — أذهب البأس رب الناس
+- `adua-shifa` — أعوذ بالله وقدرته
+- `adua-shifa` — ربنا الله الذي في السماء
+- `adua-thabat-iman` — اللهم يا مصرف القلوب
+- `adua-thabat-iman` — يا مقلب القلوب ثبت قلبي
+- `adua-thabat-iman` — اللهم إني أسالك الثبات
+- `athkar-sabah-masaa` — اللهم بك أصبحنا
+- `athkar-sabah-masaa` — سبحان الله وبحمده مئة مرة
+- `athkar-sabah-masaa` — أصبحنا على فطرة الإسلام
+- `dua-suq` — لا إله إلا الله وحده لا شريك له
+- `hajj-umrah-duas` — لبيك اللهم لبيك، لبيك لا شريك لك لبيك
+- `hajj-umrah-duas` — باسم الله، والله أكبر
+- `istiftah-dua` — سبحانك اللهم وبحمدك
+- `istiftah-dua` — اللهم باعد بيني وبين خطاياي
+- `istiftah-dua` — وجهت وجهي للذي فطر
+- `istikhara-dua` — اللهم إني أستخيرك بعلمك
+- `masjid-dua` — اللهم افتح لي أبواب رحمتك
+- `masjid-dua` — اللهم إني أسألك من فضلك
+- `qunut-dua` — اللهم إني أعوذ برضاك من سخطك
+- `ruku-adhkar` — سبحان ربي العظيم
+- `ruku-adhkar` — سبوح قدوس
+- `ruku-adhkar` — سبحانك اللهم ربنا وبحمدك
+- `ruku-adhkar` — اللهم لك ركعت
+- `ruku-adhkar` — سبحان ذي الجبروت
+- `salah-adhkar` — أستغفر الله
+- `salah-adhkar` — لا إله إلا الله وحده
+- `salah-adhkar` — آية الكرسي
+- `sujud-adhkar` — سبحان ربي الأعلى
+- `sujud-adhkar` — سبوح قدوس
+- `sujud-adhkar` — سبحانك اللهم ربنا وبحمدك
+- `sujud-adhkar` — اللهم لك سجدت
+- `sujud-adhkar` — سبحان ذي الجبروت
