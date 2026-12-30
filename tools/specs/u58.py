@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from unit import build
 
 S = {'date_published': '2026-12-16',
- 'date_modified': '2026-12-29',
+ 'date_modified': '2026-12-30',
  'slug': 'adhkar-marid',
  'pdf_title': 'أذكار المريض — مواقيت الصلاة',
  'title': 'أذكار المريض وزيارة المريض PDF: ثلاث جمل ثابتة',
