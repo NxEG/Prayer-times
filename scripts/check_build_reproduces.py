@@ -145,6 +145,7 @@ def check(slugs):
         r = subprocess.run([sys.executable, os.path.join(repo, "scripts", "inject_inlinks.py"),
                             "--all"], cwd=repo, env=env, capture_output=True, text=True)
         return r.returncode == 0
+    print("unit | pages | bytes   (what this machine builds)")
     for slug, spec in slugs:
         run_spec = os.path.join(repo, os.path.relpath(spec, ROOT))
         if not os.path.exists(run_spec):
@@ -159,6 +160,15 @@ def check(slugs):
                 bad.append((slug, "the spec does not build: " + tail))
             continue
         inject()
+        # Print the numbers every unit builds to, not only when one fails. The PDF is
+        # rendered by Chrome and paginated by a font, and on 30 Dec 2026 the same content
+        # took 150s, 145s and 827s on three runs - so the build itself is the thing that
+        # moves. 51 lines of slug|pages|bytes make two runs comparable without waiting for
+        # one of them to fail first.
+        _bpdf = os.path.join(repo, "blog", "files", slug + ".pdf")
+        print("  %s | %s | %s" % (slug,
+                                  pdf_pages(_bpdf) if os.path.exists(_bpdf) else "-",
+                                  os.path.getsize(_bpdf) if os.path.exists(_bpdf) else "-"))
         published = os.path.join(ROOT, "blog", slug + ".html")
         built = os.path.join(repo, "blog", slug + ".html")
         if not os.path.exists(built):

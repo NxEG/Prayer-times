@@ -42,6 +42,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+      # Chrome decides how the sheet paginates, and the runner's copy changes with the
+      # image. The published sheets were built with 157.0.8103.78; the guard pins it so a
+      # red build means the source drifted, not that the browser did.
+      - name: Pin Chrome to the version the published sheets were built with
+        id: chrome
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: '157.0.8103.78'
+      - name: google-chrome is the pinned binary
+        run: |
+          sudo ln -sf "${{ steps.chrome.outputs.chrome-path }}" /usr/local/bin/google-chrome
+          google-chrome --version
+          command -v google-chrome
       - name: the tools the build needs
         run: |
           sudo apt-get update -qq

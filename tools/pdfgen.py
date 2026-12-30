@@ -2,9 +2,18 @@
 """Generic prayer-site PDF download builder: spec -> HTML -> PDF."""
 import json, os, re, subprocess, sys
 
+# The sheet's font ships with the repo. It used to be read from
+# /usr/share/fonts/truetype/noto/, a file that belongs to the runner's fonts-noto-core
+# package and changes when that package does - so the same spec could paginate differently
+# on two machines, and on 30 Dec 2026 one unit came out "not what the spec builds" on the
+# runner while a local rebuild was byte-identical. The font is part of the build now.
+FONTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')
+_NASKH = {'__NASKH_400__': 'file://' + os.path.join(FONTS, 'NotoNaskhArabic-Regular.ttf'),
+          '__NASKH_700__': 'file://' + os.path.join(FONTS, 'NotoNaskhArabic-Bold.ttf')}
+
 CSS = """
-@font-face { font-family:'Naskh'; src:url('file:///usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf') format('truetype'); font-weight:400; }
-@font-face { font-family:'Naskh'; src:url('file:///usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf') format('truetype'); font-weight:700; }
+@font-face { font-family:'Naskh'; src:url('__NASKH_400__') format('truetype'); font-weight:400; }
+@font-face { font-family:'Naskh'; src:url('__NASKH_700__') format('truetype'); font-weight:700; }
 @page { size:A4; margin:16mm 14mm 14mm 14mm; }
 * { margin:0; padding:0; box-sizing:border-box; }
 body { font-family:'Naskh',serif; color:#241a12; direction:rtl; }
@@ -55,6 +64,8 @@ table.sch { width:100%; border-collapse:collapse; font-size:10.6pt; margin-top:2
 table.sch th, table.sch td { border:0.3mm solid #e2d9c9; padding:1.6mm 2mm; text-align:right; }
 table.sch th { background:#F8F6E7; color:#14513F; }
 """
+for _k, _v in _NASKH.items():
+    CSS = CSS.replace(_k, _v)
 
 def build_html(spec):
     cards = []
