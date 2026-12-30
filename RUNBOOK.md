@@ -46,9 +46,11 @@
 |---|---|---|
 | `full` (≥ ٠٫٤٠ تشكيل لكل حرف) | «النص عربي مشكول» | لازم الغلاف يبقى مشكول |
 | `partial` (بين ٠ و٠٫٤٠) | «النص عربي بتشكيل جزئي كما في المصدر» | بيقبل التشكيل الناقص المعلن |
-| `none` (`vocalised: False`) | «النص عربي» | بيقبل الغلاف العريان، بس ممنوع الصفحة توعد |
+| `none` (مفيش `tashkeel_band`، أو باند مش معروف) | «النص عربي» | بيقبل الغلاف العريان، بس ممنوع الصفحة توعد |
 
-**والـ`partial`/`none` طابور شغل، مش حالة مقبولة:** الرقم لازم يوصل صفر لأن دعاءً بلا تشكيل بيتقرا غلط. الحارس بيطبع العدد والأسماء كل run؛ الـbacklog فى `data/cover-tashkeel-report.md`.
+**التصريح الوحيد للباند هو `tashkeel_band` (`full` · `partial` · `none`). الحقل القديم `vocalised` اتشال من الـspecs فى `1780202` ومبقاش بيتقري خالص — كتابته بتدّى `none`، يعنى أضعف وعد، مش `full`. والحارس بيفشل مقفول: أى spec من غير باند، أو بباند مش معروف، بيتقرأ `none` — الوعد الأضعف اللى الحارس يقدر يدافع عنه.**
+
+**والـ`partial`/`none` طابور شغل، مش حالة مقبولة:** الرقم لازم يوصل صفر لأن دعاءً بلا تشكيل بيتقرا غلط. الحارس بيطبع العدد والأسماء كل run؛ الـbacklog فى `data/cover-tashkeel-report.md`. **وصفحتين برّه العدّاد بشكل معروف:** `ramadan-duas-pdf` و`safar-haja-pdf` مالهمش spec فى `tools/specs/`، فمش ممكن يتبنوا من جديد؛ الحارس بيطبعهم فى سطر لوحده («outside the pipeline …») **ومش داخلين فى الـ٣٢**. لو اتعمل لهم spec، بيرجعوا للعدّاد لوحدهم.
 
 **إجراء دورى — إثبات إن البوابة بتمنع (مش واقعة، يتعمل مع أى تغيير على الحارس):**
 
@@ -57,7 +59,7 @@ git clone --depth 1 https://github.com/NxEG/Prayer-times /tmp/gate && cd /tmp/ga
 cp data/specs/adhkar-musiba.json /tmp/keep.json
 python3 - <<'EOF'
 import json; p='data/specs/adhkar-musiba.json'; d=json.load(open(p,encoding='utf-8'))
-d.pop('vocalised',None); d['cover_list']=["إنا لله وإنا إليه راجعون"]          # band full + bare cover
+d['tashkeel_band']='full'; d['cover_list']=["إنا لله وإنا إليه راجعون"]           # band full + bare cover
 json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False)
 EOF
 python3 scripts/check_cover_tashkeel.py   # لازم EXIT 1 ويسمّى adhkar-musiba
@@ -66,6 +68,8 @@ python3 scripts/check_cover_tashkeel.py   # لازم EXIT 0
 ```
 
 حارس مش بيتفشّل على عيب حقيقى = ديكور. الحالة دى بتتأكد كل مرة يتغيّر فيها الحارس أو شرط البوابة.
+
+**وقاعدة ملزمة: أى حقل بيتشال من الكود بيتشال من الـRUNBOOK فى نفس الدفعة.** توثيق بيتأخر عن الكود بيكذّب: وثيقة بتعلّم حقل مش موجود، أو افتراضى معاكس للكود، أسوأ من مفيش وثيقة.
 
 ## ٥) اللي بيدوّر اليوم فعلاً: `workflow_dispatch` هو الأساسي، والكرون احتياطي
 
