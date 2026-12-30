@@ -98,5 +98,7 @@
  ],
  "src_box": "للنسخة الإلكترونية من المواقيت في مدينتك: prayertimessaudi.com<br>هذه الورقة قابلة للطباعة والتوزيع بلا تعديل.<br>صفحة الملف: prayertimessaudi.com/blog/adhkar-istighfar.html",
  "tight": true,
+ "vocalised": true,
+ "tashkeel_band": "full",
  "css_extra": ".tight .card{padding:2.1mm 3.3mm;margin-bottom:2.1mm} .tight .dhikr{font-size:11.8pt;line-height:1.66} .tight .note p,.tight .note li{font-size:8.8pt;line-height:1.42} .tight .note h2{font-size:13.5pt;margin-bottom:1.8mm}"
 }

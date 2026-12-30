@@ -68,5 +68,7 @@
   "النص مقابَل كلمة بكلمة بـ quran-simple من alquran.cloud بتاريخ 29 ديسمبر 2026، بعد تجريد التشكيل وتوحيد الهمزات، وعدد كلمات كل نص هنا مطابق للمرجع."
  ],
  "src_box": "للنسخة الإلكترونية من المواقيت في مدينتك: prayertimessaudi.com<br>هذه الورقة قابلة للطباعة والتوزيع بلا تعديل.<br>صفحة الملف: prayertimessaudi.com/blog/adua-quran.html",
- "tight": true
+ "tight": true,
+ "vocalised": true,
+ "tashkeel_band": "full"
 }
