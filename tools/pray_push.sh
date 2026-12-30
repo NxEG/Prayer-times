@@ -293,6 +293,10 @@ python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
 python3 scripts/check_structured_data.py || fail "check_structured_data.py failed"
 python3 scripts/check_inlinks.py || fail "check_inlinks.py failed: an injected internal link is missing"
 python3 scripts/check_specs.py || fail "check_specs.py failed: two specs share a slug, or a spec has no publish date"
+# 3a) every size the download index prints is the size of the file the row links to
+#     (30 Dec 2026: two cells and the total were stale while the checker was not in this list)
+python3 scripts/check_index_sizes.py || fail "check_index_sizes.py failed: the download index prints a size its file does not have"
+python3 tools/sync_index_sizes.py --check || fail "sync_index_sizes.py --check: the index is out of step with the files"
 # 3b) the dates must be read off the file a reader downloads, not off the spec that
 #     built it: 24 live PDFs printed «تاريخ الأخذ» while every input said otherwise
 python3 scripts/check_pdf_dates.py || fail "check_pdf_dates.py failed: a PDF's dates do not match its page"
