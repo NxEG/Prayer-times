@@ -90,28 +90,31 @@ def main():
             quotes += 1
             if not DIAC.search(line):
                 bad.append((slug, line, src))
+    declared = {slug for slug, d in units() if d.get("vocalised") is False}
+    bare_units = {slug for slug, _, _ in bad}
+    in_promise = len([1 for slug, _, _ in bad if slug not in declared])
     if show:
         for slug, line, src in bad:
             print("%-28s %s\n%28s (from) %s" % (slug, line, "", src[:90]))
-    print("cover lines checked: %d | quotations: %d | quotations without tashkeel: %d"
-          % (checked, quotes, len(bad)))
+        for slug in sorted(declared):
+            print("%-28s declares vocalised: false" % slug)
+    # Two numbers, both printed on every run. The first is the guard's verdict; the second is
+    # the backlog. A unit that drops the promise moves its bare lines out of the first number
+    # without the text being vocalised, so the first number alone would report progress that
+    # did not happen. The second is the one that has to reach zero.
+    print("cover lines checked: %d | quotations: %d" % (checked, quotes))
+    print("quotations without tashkeel, all units: %d" % len(bad))
+    print("quotations without tashkeel in units that promise «مشكول»: %d   <- must be 0"
+          % in_promise)
+    print("units declaring not-vocalised: %d   <- the number to drive to 0" % len(declared))
     if not checked or not quotes:
         print("FAIL: read %d cover lines and recognised %d quotations — a guard that measures "
               "nothing is not a pass (wrong working directory, or the covers were not built)"
               % (checked, quotes))
         return 1
-    # A sheet whose source has no vowel marks may say so on its own page. The claim and the
-    # file have to agree, and both halves are read from what was actually produced: the
-    # declaration from the spec that built the page, the promise from the built HTML. A unit
-    # that declares «vocalised: false» may carry bare lines only once its page drops
-    # «النص عربي مشكول»; a unit that keeps the promise must carry no bare quotation.
-    bare_units = {slug for slug, _, _ in bad}
-    declared = {slug for slug, d in units() if d.get("vocalised") is False}
     rc, msg = verdict(bare_units, declared, page_text)
-    if show:
-        for slug in sorted(declared):
-            print("%-28s declares vocalised: false" % slug)
-    print(msg)
+    if rc:
+        print(msg)
     return rc
 
 
@@ -176,7 +179,8 @@ def self_test():
         ok = (q == is_quote) and (d == has_tashkeel)
         print("%-5s %-58s quote=%s tashkeel=%s" % ("ok" if ok else "WRONG", line, q, d))
         bad += 0 if ok else 1
-    print("%d case(s) wrong" % bad if bad else "all %d self-test cases behave" % len(SELF_TEST))
+    total = len(SELF_TEST) + len(SELF_TEST_VERDICT)
+    print("%d case(s) wrong of %d" % (bad, total) if bad else "all %d self-test cases behave" % total)
     return 1 if bad else 0
 
 
