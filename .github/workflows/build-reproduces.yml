@@ -24,6 +24,12 @@ on:
       # to notice - the wrong order for the commit that broke it.
       - 'blog/**'
       - 'scripts/check_build_reproduces.py'
+      # Every script here can change a published page: inject_inlinks.py writes the related
+      # link into another unit's page, update_times.py rewrites 73 city pages, and the
+      # sitemap builders rewrite the xml that points at them. A script that is not measured
+      # is a page that can change with nobody asking whether it still builds. 150 seconds a
+      # push is cheap next to that.
+      - 'scripts/**'
       - '.github/workflows/build-reproduces.yml'
   pull_request:
   schedule:
