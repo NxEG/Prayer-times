@@ -34,6 +34,23 @@ def _norm_letters(t):
     return _LETTERS.sub("", _DIAC.sub("", t))
 
 
+# The download page makes one claim about the text inside the file, and the claim has to match
+# what the file actually carries (decision of 30 Dec 2026, main):
+#   full    >= 0.40 diacritics per Arabic letter -> «النص عربي مشكول»
+#   partial  > 0 and < 0.40                      -> «النص عربي بتشكيل جزئي كما في المصدر»
+#   none    no diacritics at all                 -> «النص عربي»
+# A unit declares its band with `tashkeel`, or with the older `vocalised: False` for `none`.
+_VOCAL_TEXT = {"full": " مشكول", "partial": " بتشكيل جزئي كما في المصدر", "none": ""}
+_BANDS = ("full", "partial", "none")
+
+
+def _band(s):
+    b = s.get("tashkeel")
+    if b in _BANDS:
+        return b
+    return "full" if s.get("vocalised", True) else "none"
+
+
 def _vocalised_prefix(line, items):
     """The item text's own opening, cut where the cover line's letters end."""
     n = _norm_letters(line)
@@ -136,7 +153,8 @@ def build(s):
       # the PDF is often what ranks, so it has to point back at its own page
       "src_box": s['src_box'] + '<br>صفحة الملف: prayertimessaudi.com/blog/%s.html' % slug,
       "tight": True,
-      "vocalised": bool(s.get("vocalised", True)),
+      "vocalised": _band(s) == "full",
+      "tashkeel_band": _band(s),
     }
     if s.get("css_extra"): spec["css_extra"] = s["css_extra"]
     if s.get('big'): spec['big'] = True
@@ -289,7 +307,7 @@ def build(s):
 </ul>
 <section><h2>مقالات أخرى</h2><ul class="links">%(rel)s</ul></section></article>
 ''' % dict(crumb=CRUMB, title=TITLE, today=DATE_PUB, lead=s['lead'], cover=cover, alt=ALT, figcap=s['figcap'],
-           pdf=pdfrel, btn=s['btn'], pages=pages, kb=kb, vocal=(' مشكول' if s.get('vocalised', True) else ''), whatsin=whatsin, lh2=s['lh2'], lintro=s['lintro'],
+           pdf=pdfrel, btn=s['btn'], pages=pages, kb=kb, vocal=_VOCAL_TEXT[_band(s)], whatsin=whatsin, lh2=s['lh2'], lintro=s['lintro'],
            lis=lis, howto=howto, notin=s['notin'], psec=psec, inpage=inpage,
            methodul=''.join('<li>%s</li>' % x for x in s['method_ul']), faq=faq_html, srcs=srcs, rel=rel,
            cat=s.get('cat', 'الأذكار'))

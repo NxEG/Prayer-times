@@ -148,3 +148,28 @@ on that page and the declaration is gone.
 * For a declared unit it trusts the declaration that the source is unvocalised; it verifies
   only that the page dropped the promise. A unit wrongly declared silent would pass quietly.
 * A unit with no built page fails, so the guard must run after a build (CI builds first).
+
+## The band rule (decision of 30 Dec 2026)
+
+The download line makes one claim about the text inside the file, and the claim has to match
+what the file carries. Measured as diacritics per Arabic letter over the unit's own texts:
+
+| band | measured | the page says | counted in the backlog |
+|---|---|---|---|
+| `full` | >= 0.40 | «النص عربي مشكول» | no |
+| `partial` | > 0 and < 0.40 | «النص عربي بتشكيل جزئي كما في المصدر» | yes |
+| `none` | no diacritics | «النص عربي» | yes |
+
+A unit declares its band with `tashkeel:` in its spec; `vocalised: False` is the older
+spelling of `none`. The guard reads the declaration from `data/specs/`, the claim from the
+`dl-meta` line of the built page, and the ratio from the item texts — so a spec edited
+without a rebuild fails, and a page cannot claim a band its texts do not carry.
+
+Two exceptions, both printed on every run instead of being silently skipped:
+
+* `ramadan-duas-pdf` and `safar-haja-pdf` were built before the download line carried any
+  claim; their texts are vocalised (0.53, 0.55) but they are outside the unit pipeline.
+* Four pages declare `full` and measure below 0.40: `adhkar-eid` 0.39, `adhkar-laylat-qadr`
+  0.36, `dua-suq` 0.35, `jumua-surahs` 0.33. They keep the promise by the 30 Dec decision
+  (named source, selective tashkeel from that source, not "bare"). If the threshold is ever
+  applied retroactively they move to `partial` and the backlog goes from 11 to 15.

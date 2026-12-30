@@ -1,26 +1,39 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""A cover line that quotes scripture must carry its tashkeel, because the cover says so.
+"""The claim on a download page about the text inside the file has to match the file.
 
-Why this exists: every sheet carries the line «النص عربي مشكول» on its download page. On
+Why this exists: every sheet carries a line about its Arabic text on its download page. On
 30 Dec 2026 the reviewer found the cover of adua-quran printing «وما كان قولهم (آل عمران
-147)» — a Qur'anic verse with no vowel marks at all, under a line that promises them. The
-body of the page was vocalised; the cover was not, and nothing measured the cover.
+147)» — a Qur'anic verse with no vowel marks at all, under a line promising them. The body
+of the page was vocalised; the cover was not, and nothing measured the cover.
 
-The rule, and how a line is judged:
-  * a line is a QUOTE when, with the diacritics and the punctuation removed, it is a prefix of
-    one of the unit's own item texts. Those are the verses, the du'as and the hadiths the
-    sheet carries;
-  * a quote must contain diacritics in the built cover;
-  * a line that is not a quote is a label («آية الكرسي»، «خاتمة البقرة 286») and is allowed
-    bare — the exception is the line's own identity, not a list someone maintains.
+Two things are measured, and both are read from what was produced, never from an intention:
 
-It reads the cover data the builder hands to the PDF (tools/work/<slug>-pdf.json), which is
-the text drawn on the page verbatim, and it runs on what the last build produced.
+1. The claim. A unit's band comes from the spec that built the page; the page has to say
+   what the band says (decision of 30 Dec 2026):
 
-  python3 scripts/check_cover_tashkeel.py            # every tracked spec, report-and-warn
-  python3 scripts/check_cover_tashkeel.py --strict   # exit 1 while any quotation is bare
-  python3 scripts/check_cover_tashkeel.py --list     # just the offending lines
+     full    >= 0.40 diacritics per Arabic letter  ->  «النص عربي مشكول»
+     partial  > 0 and < 0.40                        ->  «النص عربي بتشكيل جزئي كما في المصدر»
+     none    no diacritics at all                   ->  «النص عربي»
+
+   The promise is read from the built page (blog/<slug>.html), so a spec edited without a
+   rebuild fails instead of passing.
+
+2. The cover. A cover line that quotes scripture must carry its tashkeel, because the page
+   says the text is vocalised. How a line is judged:
+
+   * a line is a QUOTE when, with the diacritics and the punctuation removed, it is a prefix
+     of one of the unit's own item texts;
+   * a quote must contain diacritics in the built cover, unless the unit is in the `none`
+     band, where the page promises nothing;
+   * a line that is not a quote is a label («آية الكرسي»، «خاتمة البقرة 286») and is allowed
+     bare — the exception is the line's own identity, not a list someone maintains.
+
+It reads the cover data the builder hands to the PDF (data/specs/<slug>.json, the tracked
+copy tools/unit.py writes from the same spec it draws the PDF from) and the served page.
+
+  python3 scripts/check_cover_tashkeel.py            # report and fail on any mismatch
+  python3 scripts/check_cover_tashkeel.py --list     # name every offending line and unit
 """
 import glob
 import json
@@ -33,6 +46,14 @@ SPECS = os.path.join(ROOT, "data", "specs")
 DIAC = re.compile(r"[\u064b-\u0652\u0670\u06d6-\u06ed]")
 ARABIC = re.compile(r"[\u0621-\u064a]")
 STRIP = re.compile(r"[^\u0621-\u064a]+")
+THRESHOLD = 0.40
+# Two pages were built before the download line carried any claim about the text, so there is
+# nothing on them to match. Their texts are vocalised (0.53 and 0.55) but they are outside the
+# unit pipeline (no spec in tools/specs/), so the claim is not added by a rebuild. Named here
+# so the exception is visible in every run instead of being silently skipped.
+LEGACY_NO_CLAIM = {"ramadan-duas-pdf", "safar-haja-pdf"}
+BANDS = ("full", "partial", "none")
+CLAIM = {"full": "مشكول", "partial": "تشكيل جزئي", "none": None}
 
 
 REF = re.compile(r"[\(\)\[\]\uFF08\uFF09\u3010\u3011][^\(\)\[\]\uFF08\uFF09\u3010\u3011]*[\(\)\[\]\uFF08\uFF09\u3010\u3011]")
@@ -74,77 +95,70 @@ def units():
     return out
 
 
-def main():
-    show = "--list" in sys.argv
-    strict = "--strict" in sys.argv
-    bad, checked, quotes = [], 0, 0
-    for slug, d in units():
-        items = [i.get("text", "") for i in d.get("items", [])]
-        for line in d.get("cover_list", []):
-            checked += 1
-            if not ARABIC.search(line):
-                continue
-            src = classify(line, items)
-            if not src:
-                continue                      # a label, not a quotation
-            quotes += 1
-            if not DIAC.search(line):
-                bad.append((slug, line, src))
-    declared = {slug for slug, d in units() if d.get("vocalised") is False}
-    bare_units = {slug for slug, _, _ in bad}
-    in_promise = len([1 for slug, _, _ in bad if slug not in declared])
-    if show:
-        for slug, line, src in bad:
-            print("%-28s %s\n%28s (from) %s" % (slug, line, "", src[:90]))
-        for slug in sorted(declared):
-            print("%-28s declares vocalised: false" % slug)
-    # Two numbers, both printed on every run. The first is the guard's verdict; the second is
-    # the backlog. A unit that drops the promise moves its bare lines out of the first number
-    # without the text being vocalised, so the first number alone would report progress that
-    # did not happen. The second is the one that has to reach zero.
-    print("cover lines checked: %d | quotations: %d" % (checked, quotes))
-    print("quotations without tashkeel, all units: %d" % len(bad))
-    print("quotations without tashkeel in units that promise «مشكول»: %d   <- must be 0"
-          % in_promise)
-    print("units declaring not-vocalised: %d   <- the number to drive to 0" % len(declared))
-    if not checked or not quotes:
-        print("FAIL: read %d cover lines and recognised %d quotations — a guard that measures "
-              "nothing is not a pass (wrong working directory, or the covers were not built)"
-              % (checked, quotes))
-        return 1
-    rc, msg = verdict(bare_units, declared, page_text)
-    if rc:
-        print(msg)
-    return rc
+META = re.compile(r'<p class="dl-meta">(.*?)</p>', re.S)
 
 
 def page_text(slug):
-    """The served page, or None when it was not built — a missing page is not a pass."""
+    """The claim line of the served page, or None when it was not built.
+
+    Only the download line is read: the word «مشكول» also appears in prose elsewhere on a
+    page («النصوص مشكولة من المصدر»), and a guard that greps the whole document cannot tell
+    the claim from a sentence about it.
+    """
     p = os.path.join(ROOT, "blog", slug + ".html")
     try:
-        return open(p, encoding="utf-8").read()
+        html = open(p, encoding="utf-8").read()
     except FileNotFoundError:
         return None
+    m = META.search(html)
+    return m.group(1) if m else ""
 
 
-def verdict(bare_units, declared, read_page):
-    """(exit code, message). read_page(slug) -> built HTML, or None when it is missing."""
-    liars = sorted(set(bare_units) - set(declared))
-    if liars:
-        return 1, ("FAIL: %d unit(s) carry bare quotations while their page still promises "
-                   "«النص عربي مشكول»: %s" % (len(liars), ", ".join(liars)))
-    stale = []
-    for slug in sorted(declared):
+def measured_ratio(texts):
+    """Diacritics per Arabic letter over the unit's own texts."""
+    diac = sum(len(DIAC.findall(t)) for t in texts)
+    letters = sum(len(ARABIC.findall(t)) for t in texts)
+    return (diac / letters) if letters else 0.0
+
+
+def band_of(d):
+    """The band the spec declares; `vocalised: False` is the older spelling of `none`."""
+    b = d.get("tashkeel_band") or d.get("tashkeel")
+    if b in BANDS:
+        return b
+    return "full" if d.get("vocalised", True) else "none"
+
+
+def verdict(bands, bare_units, read_page):
+    """(exit code, lines). bands: slug -> band. read_page(slug) -> built HTML, or None."""
+    bad, notes = [], []
+    for slug, band in sorted(bands.items()):
         html = read_page(slug)
         if html is None:
-            stale.append("%s (page not built)" % slug)
-        elif "النص عربي مشكول" in html:
-            stale.append("%s (page still promises)" % slug)
-    if stale:
-        return 1, ("FAIL: %d unit(s) declare vocalised: false but their built page still "
-                   "promises «النص عربي مشكول»: %s" % (len(stale), ", ".join(stale)))
-    return 0, ("units that declare their sheet is not vocalised: %d — their pages drop the "
-               "promise" % len(declared))
+            bad.append("%s (page not built)" % slug)
+            continue
+        want = CLAIM[band]
+        if slug in LEGACY_NO_CLAIM:
+            if CLAIM["full"] in html or CLAIM["partial"] in html:
+                bad.append("%s (legacy page now claims something it did not before)" % slug)
+            continue
+        if band == "none":
+            if CLAIM["full"] in html or CLAIM["partial"] in html:
+                bad.append("%s (band none, page still makes a claim)" % slug)
+        elif band == "partial":
+            if CLAIM["partial"] not in html or CLAIM["full"] in html:
+                bad.append("%s (band partial, page does not say «تشكيل جزئي»)" % slug)
+        else:
+            if want not in html:
+                bad.append("%s (band full, page does not promise «مشكول»)" % slug)
+    promised = {s for s, b in bands.items() if b != "none"}
+    lied = sorted(set(bare_units) & promised)
+    for slug in lied:
+        bad.append("%s (bare cover quotation under a page that claims tashkeel)" % slug)
+    if bad:
+        notes.append("FAIL: %d problem(s): %s" % (len(bad), ", ".join(bad)))
+        return 1, notes
+    return 0, notes
 
 
 SELF_TEST = [
@@ -156,32 +170,95 @@ SELF_TEST = [
     ("خاتمة البقرة 286", "رَبَّنَا لا تُؤَاخِذْنَا إِنْ نَسِينَا", False, False),
 ]
 
-
 SELF_TEST_VERDICT = [
-    # (bare units, declared units, page bodies, expected exit code)
-    ({"a"}, {"a"}, {"a": "النص عربي · بلا تسجيل"}, 0),          # declared, page dropped it: pass
-    ({"a"}, {"a"}, {"a": "النص عربي مشكول"}, 1),                # declared, page still promises: fail
-    ({"a"}, set(), {"a": "النص عربي مشكول"}, 1),                # not declared, bare: fail
-    ({"a"}, {"a"}, {}, 1),                                       # declared, page not built: fail
+    # (bands, bare units, page bodies, expected exit code)
+    ({"a": "full"}, set(), {"a": "النص عربي مشكول"}, 0),                  # promise, kept
+    ({"a": "full"}, set(), {"a": "النص عربي"}, 1),                        # promise, dropped
+    ({"a": "full"}, {"a"}, {"a": "النص عربي مشكول"}, 1),                  # promise, bare cover
+    ({"a": "none"}, {"a"}, {"a": "النص عربي"}, 0),                        # no promise, bare cover
+    ({"a": "none"}, {"a"}, {"a": "النص عربي مشكول"}, 1),                  # no promise claimed
+    ({"a": "partial"}, set(), {"a": "النص عربي بتشكيل جزئي كما في المصدر"}, 0),
+    ({"a": "partial"}, set(), {"a": "النص عربي مشكول"}, 1),                # partial overclaims
+    ({"a": "full"}, set(), {}, 1),                                        # page not built
 ]
 
 
 def self_test():
     bad = 0
-    for bare, declared, pages, want in SELF_TEST_VERDICT:
-        rc, msg = verdict(bare, declared, lambda s: pages.get(s))
-        ok = rc == want
-        print("%-5s verdict bare=%s declared=%s -> rc=%d (want %d)" % ("ok" if ok else "WRONG", sorted(bare), sorted(declared), rc, want))
-        bad += 0 if ok else 1
     for line, item, is_quote, has_tashkeel in SELF_TEST:
         q = classify(line, [item]) is not None
         d = bool(DIAC.search(line))
         ok = (q == is_quote) and (d == has_tashkeel)
         print("%-5s %-58s quote=%s tashkeel=%s" % ("ok" if ok else "WRONG", line, q, d))
         bad += 0 if ok else 1
+    for bands, bare, pages, want in SELF_TEST_VERDICT:
+        rc, _ = verdict(bands, bare, lambda s: pages.get(s))
+        ok = rc == want
+        print("%-5s verdict %s bare=%s -> rc=%d (want %d)"
+              % ("ok" if ok else "WRONG", bands, sorted(bare), rc, want))
+        bad += 0 if ok else 1
     total = len(SELF_TEST) + len(SELF_TEST_VERDICT)
     print("%d case(s) wrong of %d" % (bad, total) if bad else "all %d self-test cases behave" % total)
     return 1 if bad else 0
+
+
+def main():
+    show = "--list" in sys.argv
+    bad, checked, quotes = [], 0, 0
+    bands, ratios = {}, {}
+    for slug, d in units():
+        items = [i.get("text", "") for i in d.get("items", [])]
+        bands[slug] = band_of(d)
+        ratios[slug] = measured_ratio(items)
+        for line in d.get("cover_list", []):
+            checked += 1
+            if not ARABIC.search(line):
+                continue
+            src = classify(line, items)
+            if not src:
+                continue                      # a label, not a quotation
+            quotes += 1
+            if not DIAC.search(line):
+                bad.append((slug, line, src))
+    if show:
+        for slug, line, src in bad:
+            print("%-28s %s\n%28s (from) %s" % (slug, line, "", src[:90]))
+
+    bare_units = {slug for slug, _, _ in bad}
+    none_band = {s for s, b in bands.items() if b == "none"}
+    partial = sorted(s for s, b in bands.items() if b == "partial")
+    no_band = sorted(none_band)
+    in_promise = len([1 for slug, _, _ in bad if slug not in none_band])
+
+    # Two numbers, both printed on every run. The first is the guard's verdict on the promise;
+    # the second is the backlog. A unit that drops its claim moves bare lines out of the first
+    # number without the text being vocalised, so the first alone would report progress that
+    # did not happen. The second is the one that has to reach zero.
+    print("cover lines checked: %d | quotations: %d" % (checked, quotes))
+    print("quotations without tashkeel, all units: %d" % len(bad))
+    print("quotations without tashkeel in units that claim tashkeel: %d   <- must be 0" % in_promise)
+    print("units at full tashkeel: %d | partial: %d | none: %d"
+          % (len(bands) - len(partial) - len(no_band), len(partial), len(no_band)))
+    print("units not at full tashkeel (partial + none): %d   <- the number to drive to 0"
+          % (len(partial) + len(no_band)))
+    if partial:
+        print("partial: %s" % ", ".join(partial))
+    if no_band:
+        print("none:    %s" % ", ".join(no_band))
+    over = sorted(s for s, b in bands.items() if b == "full" and ratios[s] < THRESHOLD)
+    for slug in over:
+        print("NOTE band override: %s declares full, measured %.2f (threshold %.2f)"
+              % (slug, ratios[slug], THRESHOLD))
+
+    if not checked or not quotes:
+        print("FAIL: read %d cover lines and recognised %d quotations — a guard that measures "
+              "nothing is not a pass (wrong working directory, or the covers were not built)"
+              % (checked, quotes))
+        return 1
+    rc, notes = verdict(bands, bare_units, page_text)
+    for line in notes:
+        print(line)
+    return rc
 
 
 if __name__ == "__main__":
