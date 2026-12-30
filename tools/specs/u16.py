@@ -4,7 +4,7 @@ from unit import build
 S = {
  "css_extra": ".tight .card{padding:2.6mm 3.6mm;margin-bottom:2.6mm} .tight .dhikr{font-size:12.8pt;line-height:1.78} .tight .note p,.tight .note li{font-size:9.5pt;line-height:1.5}",
  "date_published": "2026-12-19",
- "date_modified": '2026-12-28',
+ "date_modified": '2026-12-30',
  "slug": "adhkar-eid",
  "title": "أذكار العيد والتكبير PDF: ما يُقرأ في الصلاة وصيغة التكبير",
  "desc": "ملف أذكار العيد PDF: التكبيرات السبع والخمس في صلاة العيدين، وما كان النبي ﷺ يقرأ به في العيد والجمعة، بتخريجها، وأربع جمل في صفحتين.",

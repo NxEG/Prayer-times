@@ -165,11 +165,17 @@ spelling of `none`. The guard reads the declaration from `data/specs/`, the clai
 `dl-meta` line of the built page, and the ratio from the item texts — so a spec edited
 without a rebuild fails, and a page cannot claim a band its texts do not carry.
 
-Two exceptions, both printed on every run instead of being silently skipped:
+The band is measured by the builder from the unit's own texts (`tashkeel_ratio` in
+`tools/unit.py`); a spec cannot declare a band its text does not carry, so there is no
+override to print. Below 0.05 the marks are incidental and the band is `none`.
 
-* `ramadan-duas-pdf` and `safar-haja-pdf` were built before the download line carried any
-  claim; their texts are vocalised (0.53, 0.55) but they are outside the unit pipeline.
-* Four pages declare `full` and measure below 0.40: `adhkar-eid` 0.39, `adhkar-laylat-qadr`
-  0.36, `dua-suq` 0.35, `jumua-surahs` 0.33. They keep the promise by the 30 Dec decision
-  (named source, selective tashkeel from that source, not "bare"). If the threshold is ever
-  applied retroactively they move to `partial` and the backlog goes from 11 to 15.
+Applied retroactively on 30 Dec 2026, as decided: the four pages that promised «مشكول»
+while measuring under 0.40 moved to `partial` — `adhkar-eid` 0.39, `adhkar-laylat-qadr`
+0.36, `dua-suq` 0.35, `jumua-surahs` 0.33. The backlog went 11 -> 15: a queue of work, not a
+result.
+
+Still outside the rule: `ramadan-duas-pdf` (0.55) and `safar-haja-pdf` (0.53) were built
+before the download line carried any claim and have no spec in `tools/specs/`, so no rebuild
+can add one. They are named in the guard and print on every run until they are converted to
+full specs the way `adhkar-nawm-istiyqaz` and `hajj-umrah-duas` were.
+

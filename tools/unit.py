@@ -44,11 +44,29 @@ _VOCAL_TEXT = {"full": " مشكول", "partial": " بتشكيل جزئي كما 
 _BANDS = ("full", "partial", "none")
 
 
+_DIACRE = re.compile("[\u064b-\u0652\u0670\u06d6-\u06ed]")
+_ARRE = re.compile("[\u0621-\u064a]")
+
+
+def tashkeel_ratio(items):
+    """Diacritics per Arabic letter over the unit's own texts — measured, not declared."""
+    diac = sum(len(_DIACRE.findall(i.get("text", ""))) for i in items)
+    letters = sum(len(_ARRE.findall(i.get("text", ""))) for i in items)
+    return (diac / letters) if letters else 0.0
+
+
 def _band(s):
-    b = s.get("tashkeel")
-    if b in _BANDS:
-        return b
-    return "full" if s.get("vocalised", True) else "none"
+    """The band is measured from the texts. A spec cannot declare one that its text lacks.
+
+    full    >= 0.40 diacritics per letter
+    partial  >= 0.05 and < 0.40   (below 0.05 the marks are incidental: a bare text with a
+                                   stray shadda here and there is not «مشكول»)
+    none    < 0.05
+    """
+    r = tashkeel_ratio(s["items"])
+    if r >= 0.40:
+        return "full"
+    return "partial" if r >= 0.05 else "none"
 
 
 def _vocalised_prefix(line, items):

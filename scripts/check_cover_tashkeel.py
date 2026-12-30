@@ -245,10 +245,6 @@ def main():
         print("partial: %s" % ", ".join(partial))
     if no_band:
         print("none:    %s" % ", ".join(no_band))
-    over = sorted(s for s, b in bands.items() if b == "full" and ratios[s] < THRESHOLD)
-    for slug in over:
-        print("NOTE band override: %s declares full, measured %.2f (threshold %.2f)"
-              % (slug, ratios[slug], THRESHOLD))
 
     if not checked or not quotes:
         print("FAIL: read %d cover lines and recognised %d quotations — a guard that measures "
