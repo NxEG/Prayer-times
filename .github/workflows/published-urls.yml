@@ -16,3 +16,9 @@ jobs:
           fetch-depth: 0
       - name: a page that was published and is gone is a 404 for its old URL
         run: python3 scripts/check_published_urls.py --list
+      - name: a cover line that quotes a text carries its tashkeel
+        # Every download page promises «النص عربي مشكول». On 30 Dec 2026 a cover line quoted
+        # Ala-Imran 147 with no vowel marks at all under that promise. The guard reads the
+        # cover data the builder draws from, and fails when a line that opens with one of the
+        # sheet's own texts carries no diacritics.
+        run: python3 scripts/check_cover_tashkeel.py
