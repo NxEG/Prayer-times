@@ -92,7 +92,8 @@ becomes a label that names the subject.
 
 The builder (`tools/unit.py`) now cuts a cover line that opens with one of the sheet's own texts
 out of that text, so the diacritics come from the source and nobody retypes scripture. Two
-batches rebuilt: **73 → 41 quotations without tashkeel**. Page bodies were compared before and
+batches rebuilt: **73 → 43 quotations without tashkeel** (measured on `data/specs/`, the tracked
+copy the builder writes, at HEAD 5ef8161 on 30 Dec 2026: 178 cover lines, 90 quotations, 43 bare). Page bodies were compared before and
 after: identical apart from the stated file size, which follows the file.
 
 ## The part the builder cannot fix

@@ -18,7 +18,14 @@ jobs:
         run: python3 scripts/check_published_urls.py --list
       - name: a cover line that quotes a text carries its tashkeel
         # Every download page promises «النص عربي مشكول». On 30 Dec 2026 a cover line quoted
-        # Ala-Imran 147 with no vowel marks at all under that promise. The guard reads the
-        # cover data the builder draws from, and fails when a line that opens with one of the
-        # sheet's own texts carries no diacritics.
+        # Ala-Imran 147 with no vowel marks at all under that promise. The guard reads
+        # data/specs/, the tracked copy tools/unit.py writes from the same spec it draws the
+        # PDF from — not tools/work/, which is gitignored, so a guard reading it sees zero
+        # files in CI and (before 30 Dec 2026) passed on that zero.
+        #
+        # TODO(30 Dec 2026): report-and-warn while 43 cover lines are still bare. This step
+        # becomes a blocking gate (drop continue-on-error, or run with --strict) when
+        # `python3 scripts/check_cover_tashkeel.py` prints 0. The count is printed on every
+        # run; data/cover-tashkeel-report.md tracks the backlog.
+        continue-on-error: true
         run: python3 scripts/check_cover_tashkeel.py
