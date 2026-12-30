@@ -122,11 +122,27 @@ def measured_ratio(texts):
 
 
 def band_of(d):
-    """The band the spec declares; `vocalised: False` is the older spelling of `none`."""
-    b = d.get("tashkeel_band") or d.get("tashkeel")
-    if b in BANDS:
-        return b
-    return "full" if d.get("vocalised", True) else "none"
+    """The band stored in the built spec. A spec with no band fails CLOSED.
+
+    The old fallback read a missing field as `full` — the strongest promise — so a spec that
+    predated the field, or one written by hand, would be trusted to promise tashkeel it never
+    measured. A guard defaults to the weakest claim it can defend, never the strongest.
+    """
+    b = d.get("tashkeel_band")
+    return b if b in BANDS else "none"
+
+
+def piped_slugs():
+    """Slugs that have a spec in tools/specs/ and can therefore be rebuilt."""
+    out = set()
+    for f in glob.glob(os.path.join(ROOT, "tools", "specs", "u*.py")):
+        try:
+            src = open(f, encoding="utf-8").read()
+        except OSError:
+            continue
+        for m in re.finditer(r"""['"]slug['"]\s*:\s*['"]([^'"]+)['"]""", src):
+            out.add(m.group(1))
+    return out
 
 
 def verdict(bands, bare_units, read_page):
@@ -225,6 +241,11 @@ def main():
             print("%-28s %s\n%28s (from) %s" % (slug, line, "", src[:90]))
 
     bare_units = {slug for slug, _, _ in bad}
+    piped = piped_slugs()
+    unpiped = sorted(s for s in bands if s not in piped)
+    for s in unpiped:
+        bands.pop(s)
+        ratios.pop(s, None)
     none_band = {s for s, b in bands.items() if b == "none"}
     partial = sorted(s for s, b in bands.items() if b == "partial")
     no_band = sorted(none_band)
@@ -245,6 +266,9 @@ def main():
         print("partial: %s" % ", ".join(partial))
     if no_band:
         print("none:    %s" % ", ".join(no_band))
+    if unpiped:
+        print("outside the pipeline (no spec in tools/specs/, cannot be rebuilt): %d — %s"
+              % (len(unpiped), ", ".join(unpiped)))
 
     if not checked or not quotes:
         print("FAIL: read %d cover lines and recognised %d quotations — a guard that measures "
