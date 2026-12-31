@@ -50,6 +50,14 @@ jobs:
           TZ: Asia/Riyadh
       - name: Refresh today's times, month table, descriptions and FAQs
         run: python scripts/update_times.py
+      # Report only, never a gate: the month's PDFs are built above and the pages that
+      # link them are written above, so after this step every city page should point at
+      # a file that exists. It stays report-only until it has been green on a real run.
+      - name: Report whether the monthly PDF links point at real files
+        continue-on-error: true
+        run: python scripts/check_pdf_links.py
+        env:
+          TZ: Asia/Riyadh
       # The date the visitor lands on, compared with the clock. Every other guard in this
       # job compares the site with itself: the sitemap against the pages, the month-table
       # text against its own datetime. None of them can tell that the whole build ran a day
