@@ -292,6 +292,8 @@ python3 scripts/build_cities_sitemap.py || fail "build_cities_sitemap.py failed"
 python3 scripts/check_sitemaps.py || fail "scripts/check_sitemaps.py failed"
 python3 scripts/check_structured_data.py || fail "check_structured_data.py failed"
 python3 scripts/check_inlinks.py || fail "check_inlinks.py failed: an injected internal link is missing"
+# a page that links to a unit prints that unit's title; a retitled unit leaves it stale
+python3 scripts/check_inlink_titles.py || fail "check_inlink_titles.py failed: a page prints an old unit title"
 python3 scripts/check_specs.py || fail "check_specs.py failed: two specs share a slug, or a spec has no publish date"
 # 3a) every size the download index prints is the size of the file the row links to
 #     (30 Dec 2026: two cells and the total were stale while the checker was not in this list)

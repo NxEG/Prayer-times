@@ -3,7 +3,7 @@ import sys; import os; sys.path.insert(0, os.path.dirname(os.path.dirname(os.pat
 from unit import build
 S = {
  "date_published": "2026-12-14",
- "date_modified": '2026-12-29',
+ "date_modified": '2026-12-31',
  "slug": "adhkar-riyah-matar",
  "title": "أذكار الريح PDF: ما يقال عند هبوب الريح وشدتها",
  "desc": "ملف أذكار الريح PDF: أربع جمل ثابتة تُقال عند هبوب الريح وشدتها، بنصها المشكول وتخريجها، من البخاري ومسلم وسنن الترمذي.",
