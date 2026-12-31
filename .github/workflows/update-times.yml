@@ -36,6 +36,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # The month's PDFs must exist before the pages that link them are written.
+      # On 1 Jan 2027 the refresh ran first, wrote 73 download blocks with no January
+      # PDF to point at, and only the 17:00Z cron run an hour later added the links -
+      # the site was right by accident, because the day had two runs. One run has to
+      # be enough, so the PDFs are built here, before update_times.py touches a page.
+      - name: Build the month's PDFs before the pages that link them
+        run: |
+          export BUILD_TODAY=$(TZ=Asia/Riyadh date +%F)
+          echo "building the month's PDFs for $BUILD_TODAY (Asia/Riyadh)"
+          python scripts/build_monthly_pdf.py
+        env:
+          TZ: Asia/Riyadh
       - name: Refresh today's times, month table, descriptions and FAQs
         run: python scripts/update_times.py
       # The date the visitor lands on, compared with the clock. Every other guard in this
@@ -48,11 +60,11 @@ jobs:
       - name: The homepage's own date is today in Riyadh
         run: python scripts/check_page_date.py index.html
       # The nightly refresh used to stop at update_times.py, so the sunrise page kept
-      # yesterday's date, the .ics calendars ran out and the monthly PDFs stayed on
-      # the old month. All three builders are idempotent and skip work that is still
-      # current, so running them on every fire is cheap: the sunrise page is rewritten
-      # daily (it carries today's row), the PDFs once a month, the .ics once a month.
-      - name: Roll the sunrise page, the monthly PDFs and the .ics calendars
+      # yesterday's date and the .ics calendars ran out. Both builders are idempotent and
+      # skip work that is still current, so running them on every fire is cheap: the
+      # sunrise page is rewritten daily (it carries today's row), the .ics once a month.
+      # The month's PDFs are built earlier, before the pages that link them.
+      - name: Roll the sunrise page and the .ics calendars
         run: |
           # The runner's clock is UTC; every date these builders write must be Riyadh's,
           # or a run at 00:30 Riyadh (21:30 UTC) rebuilds yesterday's page under today's date.
@@ -60,7 +72,6 @@ jobs:
           echo "building for $BUILD_TODAY (Asia/Riyadh)"
           python scripts/build_sunrise.py
           python scripts/build_ics.py
-          python scripts/build_monthly_pdf.py
         env:
           # The check below must run under the same clock as this build. A guard that
           # compares two things computed under different clocks is measuring the clocks,
