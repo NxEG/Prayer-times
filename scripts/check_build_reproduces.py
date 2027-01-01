@@ -20,6 +20,7 @@ committed.
     python3 scripts/check_build_reproduces.py adhkar-musiba  # one unit
 """
 import difflib
+import json
 import os
 import re
 import shutil
@@ -135,6 +136,14 @@ def check(slugs):
     # was the proof.
     env = dict(os.environ, PRAYER_REPO=repo, PRAYER_WORK=work,
                PRAYER_COVERS=os.path.join(repo, "tools", "covers"))
+    # Replay the clock the published build used. A spec that carries no date_published falls
+    # back to the build clock, so without this the check compares today's build with a page
+    # written on another day and calls a correct page broken.
+    try:
+        with open(os.path.join(ROOT, "data", "build_now.json"), encoding="utf-8") as fh:
+            env["BUILD_NOW"] = json.load(fh)["today"]
+    except (OSError, KeyError, ValueError):
+        pass
     bad, ok = [], 0
     env_bad = []
     # the build pipeline is the spec AND the in-link injection: a page that another unit

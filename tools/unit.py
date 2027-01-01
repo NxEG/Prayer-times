@@ -16,8 +16,18 @@ os.makedirs(WORK, exist_ok=True)
 COVERS = os.environ.get('PRAYER_COVERS') or os.path.join(TOOLS, 'covers')
 import datetime as _dt
 from zoneinfo import ZoneInfo as _ZI
-# publish date in Riyadh time, so a late-evening run never stamps yesterday
-TODAY = _dt.datetime.now(_ZI('Asia/Riyadh')).date().isoformat()
+# publish date in Riyadh time, so a late-evening run never stamps yesterday.
+# A rebuild replays the clock the published build used (BUILD_NOW), and this build writes its
+# own clock down in data/build_now.json: a check that compares two builds made under two
+# different clocks measures the clocks, not the pages.
+_ENV_NOW = os.environ.get('BUILD_NOW')
+TODAY = _ENV_NOW or _dt.datetime.now(_ZI('Asia/Riyadh')).date().isoformat()
+BUILD_NOW_FILE = os.path.join(os.path.dirname(TOOLS), 'data', 'build_now.json')
+if not _ENV_NOW:
+    try:
+        json.dump({'today': TODAY}, open(BUILD_NOW_FILE, 'w', encoding='utf-8'), ensure_ascii=False)
+    except OSError:
+        pass
 MONTH_AR = 'ديسمبر'
 
 # --- cover lines that quote the sheet's own text -------------------------------------------
