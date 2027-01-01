@@ -50,7 +50,10 @@ def _end_of_next_month(d):
 START = _today()
 END = _end_of_next_month(START)
 DAYS = (END - START).days + 1
-STAMP = datetime.datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
+# DTSTAMP is the edition's own day, not the build's clock: two builds of the same edition
+# must produce the same bytes, or every nightly run rewrites 73 calendars that did not
+# change. SEQUENCE still moves per edition, which is what a subscriber's client reads.
+STAMP = datetime.datetime.combine(START, datetime.time(0, 0), tzinfo=datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 NAMES = [("fajr", "الفجر"), ("dhuhr", "الظهر"), ("asr", "العصر"),
          ("maghrib", "المغرب"), ("isha", "العشاء")]
 
