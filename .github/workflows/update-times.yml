@@ -50,11 +50,11 @@ jobs:
           TZ: Asia/Riyadh
       - name: Refresh today's times, month table, descriptions and FAQs
         run: python scripts/update_times.py
-      # Report only, never a gate: the month's PDFs are built above and the pages that
-      # link them are written above, so after this step every city page should point at
-      # a file that exists. It stays report-only until it has been green on a real run.
-      - name: Report whether the monthly PDF links point at real files
-        continue-on-error: true
+      # The month's PDFs are built above and the pages that link them are written above, so
+      # after this step every city page points at a file that exists. It ran report-only
+      # (continue-on-error) through the first real run of the reordered job, run 113 on
+      # 1 Jan 2027, and printed the line that closes: 73 = 73 ok + 0 + 0 + 0.
+      - name: Every city page's monthly PDF link points at a real file
         run: python scripts/check_pdf_links.py
         env:
           TZ: Asia/Riyadh

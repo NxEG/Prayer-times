@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Report whether each city page's monthly PDF link points at a file that exists.
 
-Report only: this script always exits 0. The workflow step that runs it carries
-continue-on-error until it has been green on a real run.
+Exits 1 when a page links a PDF that is not there, or a PDF for the month has no page
+linking it, so the workflow step fails the job instead of only printing.
 
 The order it protects: the month's PDFs are built before the pages that link them.
 If that order slips, a page links a PDF that is not in the repo yet, and the site
@@ -59,9 +59,9 @@ def main() -> int:
         print(line)
     if total != len(slugs):
         print(f"ARITHMETIC MISMATCH: counted {total} pages for {len(slugs)} cities")
-    verdict = "clean" if broken == 0 and orphan == 0 and neither == 0 else "not clean"
-    print(f"report only, this step never fails the job: {verdict}")
-    return 0
+    clean = broken == 0 and orphan == 0 and neither == 0
+    print(f"verdict: {'clean' if clean else 'not clean'}")
+    return 0 if clean else 1
 
 
 if __name__ == "__main__":
