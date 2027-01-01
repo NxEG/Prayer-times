@@ -142,8 +142,12 @@ def check(slugs):
     try:
         with open(os.path.join(ROOT, "data", "build_now.json"), encoding="utf-8") as fh:
             env["BUILD_NOW"] = json.load(fh)["today"]
-    except (OSError, KeyError, ValueError):
-        pass
+    except (OSError, KeyError, ValueError) as e:
+        # Fail closed: without the recorded clock this check compares today's build with a
+        # page written on another day, which is the bug it was written to avoid.
+        print("FAIL: data/build_now.json is missing or unreadable (%s) — rebuild one unit "
+              "without BUILD_NOW to write it, and commit it" % e)
+        return 1
     bad, ok = [], 0
     env_bad = []
     # the build pipeline is the spec AND the in-link injection: a page that another unit
